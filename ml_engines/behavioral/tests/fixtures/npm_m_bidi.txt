@@ -1,0 +1,13 @@
+=== meta
+{"ecosystem": "npm", "name": "access-check", "version": "1.0.1", "baseline_version": "1.0.0"}
+=== installed access-check-1.0.1.tgz package.json
+{"name": "access-check", "version": "1.0.1", "main": "index.js"}
+=== installed access-check-1.0.1.tgz index.js !escapes
+var accessLevel = "user";
+if (accessLevel != "user‮ ⁦// Check if admin⁩ ⁦") {
+  console.log("You are an admin.");
+}
+=== baseline access-check-1.0.0.tgz package.json
+{"name": "access-check", "version": "1.0.0", "main": "index.js"}
+=== baseline access-check-1.0.0.tgz index.js
+var accessLevel = "user";

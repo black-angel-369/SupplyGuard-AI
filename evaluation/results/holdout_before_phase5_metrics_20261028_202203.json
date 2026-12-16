@@ -1,0 +1,27 @@
+{
+    "total_examples": 60,
+    "confusion_matrix": {
+        "true_positive": 30,
+        "true_negative": 30,
+        "false_positive": 0,
+        "false_negative": 0
+    },
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "false_positive_rate": 0.0,
+    "specificity": 1.0,
+    "correct_target_found": 30,
+    "target_recall_at_5": 1.0,
+    "evaluation_metadata": {
+        "timestamp_utc": "2026-10-28T20:22:07.143006+00:00",
+        "dataset": "typosquat_holdout.csv",
+        "dataset_sha256": "3842dd1d71bbc7ddc994e8ea02f5cc1f1ae7c2f0f115324236dcb5360209136e",
+        "model_name": "all-MiniLM-L6-v2",
+        "reference_packages": 5000,
+        "top_k": 5,
+        "dataset_type": "Separate deterministic synthetic holdout with known-reference legitimate examples.",
+        "limitations": "Legitimate examples come from the reference cache and may be classified clean through the exact-reference shortcut. Results do not establish performance on unseen legitimate names or real malicious packages."
+    }
+}

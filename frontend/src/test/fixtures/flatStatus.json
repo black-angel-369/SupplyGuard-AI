@@ -1,0 +1,135 @@
+{
+ "scan_id": "73f0a2497b6e4dff8fbff7409c330765",
+ "status": "completed",
+ "created_at": "2026-10-29T11:24:16.242Z",
+ "updated_at": "2026-10-29T11:24:20.190Z",
+ "input_kind": "pypi",
+ "input_name": "Pipfile.lock",
+ "input_sha256": "d784b196c6e6ecceb0eb063ad0a9564f26274972f708b21be7f45adbaa5815b9",
+ "input_size": 1703,
+ "inputs": [
+  {
+   "name": "Pipfile.lock",
+   "ecosystem": "pypi",
+   "role": "lockfile",
+   "format": "Pipfile.lock",
+   "sha256": "d784b196c6e6ecceb0eb063ad0a9564f26274972f708b21be7f45adbaa5815b9",
+   "size": 1703
+  }
+ ],
+ "stages": [
+  {
+   "name": "validate",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.242Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "1 files, 1,703 bytes",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "parse",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "pypi: 4 packages",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "graph",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "pypi: 4 nodes, 0 edges",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "blast",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "pypi: 4 packages analyzed",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "typosquat",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": "2026-10-29T11:24:16.552Z",
+   "detail": "pypi: 4 names checked, 0 suspicious",
+   "duration_seconds": 0.296
+  },
+  {
+   "name": "package_metadata",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.552Z",
+   "finished_at": "2026-10-29T11:24:17.976Z",
+   "detail": "metadata 3/4",
+   "duration_seconds": 1.419
+  },
+  {
+   "name": "maintainer",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:17.976Z",
+   "finished_at": "2026-10-29T11:24:18.018Z",
+   "detail": "3/3 packages analyzed, 0 flagged",
+   "duration_seconds": 0.041
+  },
+  {
+   "name": "package_acquisition",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:18.018Z",
+   "finished_at": "2026-10-29T11:24:20.164Z",
+   "detail": "metadata 3/4, sources 0/3",
+   "duration_seconds": 2.151
+  },
+  {
+   "name": "behavioral",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.164Z",
+   "finished_at": "2026-10-29T11:24:20.176Z",
+   "detail": "0/3 packages analyzed, 0 findings",
+   "duration_seconds": 0.006
+  },
+  {
+   "name": "exposure",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.176Z",
+   "finished_at": "2026-10-29T11:24:20.178Z",
+   "detail": "pypi: unavailable: input format has no dependency graph",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "aggregate",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.178Z",
+   "finished_at": "2026-10-29T11:24:20.178Z",
+   "detail": "no ecosystem with a dependency graph",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "unified",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.178Z",
+   "finished_at": "2026-10-29T11:24:20.184Z",
+   "detail": "4/4 packages assessed, project high",
+   "duration_seconds": 0.005
+  },
+  {
+   "name": "serialize",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.184Z",
+   "finished_at": "2026-10-29T11:24:20.184Z",
+   "detail": "1 ecosystems serialized",
+   "duration_seconds": 0.0
+  }
+ ],
+ "error_detail": null,
+ "schema_version": "3.0",
+ "links": {
+  "self": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765",
+  "result": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/result",
+  "cancel": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/cancel",
+  "report_json": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/report.json",
+  "report_pdf": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/report.pdf"
+ }
+}

@@ -1,0 +1,28 @@
+=================================================================
+SUPPLYGUARD — REAL DEPENDENCY GRAPH EVALUATION
+=================================================================
+
+[+] Lockfile: package-lock.json
+[+] Installed instances: 82
+[+] Graph nodes: 82
+[+] Graph edges: 143
+[+] Skipped workspace entries: 0
+[+] Lockfile SHA-256: d4db12393e7dc9d58cdc3162eaa491022cfcba89d613c3e05fac42a4868f75fc
+
+[+] Comparing engine results with NetworkX...
+
+=================================================================
+REAL GRAPH EVALUATION RESULTS
+=================================================================
+Graph nodes   : 82
+Graph edges   : 143
+Total cases   : 164
+Passed        : 164
+Failed        : 0
+Status        : PASS
+
+Report saved:
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\real_graph_evaluation_20261026_225242_798306.json
+
+Report SHA-256:
+3249776607d758e02bb4b272914037fb548e3d8074eb502369148779845d0bb9

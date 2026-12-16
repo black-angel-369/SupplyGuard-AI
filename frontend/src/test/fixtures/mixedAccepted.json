@@ -1,0 +1,11 @@
+{
+ "scan_id": "e71e306cf9ad493cad6f5d92cf0a1a51",
+ "status": "queued",
+ "links": {
+  "self": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51",
+  "result": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/result",
+  "cancel": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/cancel",
+  "report_json": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/report.json",
+  "report_pdf": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/report.pdf"
+ }
+}

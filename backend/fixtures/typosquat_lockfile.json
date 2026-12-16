@@ -1,0 +1,38 @@
+{
+  "name": "typosquat-golden-app",
+  "version": "1.0.0",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {
+    "": {
+      "name": "typosquat-golden-app",
+      "version": "1.0.0",
+      "dependencies": {
+        "expresss": "1.0.0",
+        "lodahs": "1.0.0",
+        "crossenv": "1.0.0",
+        "axois": "1.0.0",
+        "reqeust": "1.0.0",
+        "lodash-utils": "1.0.0",
+        "rnoment": "1.0.0",
+        "react": "18.2.0",
+        "lodash": "4.17.21",
+        "react-dom": "18.2.0",
+        "lodash.merge": "4.6.2",
+        "chalk": "4.1.2"
+      }
+    },
+    "node_modules/expresss": {"version": "1.0.0", "resolved": "https://registry.npmjs.org/expresss/-/expresss-1.0.0.tgz"},
+    "node_modules/lodahs": {"version": "1.0.0", "resolved": "https://registry.npmjs.org/lodahs/-/lodahs-1.0.0.tgz"},
+    "node_modules/crossenv": {"version": "1.0.0", "resolved": "https://registry.npmjs.org/crossenv/-/crossenv-1.0.0.tgz"},
+    "node_modules/axois": {"version": "1.0.0", "resolved": "https://registry.npmjs.org/axois/-/axois-1.0.0.tgz"},
+    "node_modules/reqeust": {"version": "1.0.0", "resolved": "https://registry.npmjs.org/reqeust/-/reqeust-1.0.0.tgz"},
+    "node_modules/lodash-utils": {"version": "1.0.0", "resolved": "https://registry.npmjs.org/lodash-utils/-/lodash-utils-1.0.0.tgz"},
+    "node_modules/rnoment": {"version": "1.0.0", "resolved": "https://registry.npmjs.org/rnoment/-/rnoment-1.0.0.tgz"},
+    "node_modules/react": {"version": "18.2.0", "resolved": "https://registry.npmjs.org/react/-/react-18.2.0.tgz"},
+    "node_modules/lodash": {"version": "4.17.21", "resolved": "https://registry.npmjs.org/lodash/-/lodash-4.17.21.tgz"},
+    "node_modules/react-dom": {"version": "18.2.0", "resolved": "https://registry.npmjs.org/react-dom/-/react-dom-18.2.0.tgz"},
+    "node_modules/lodash.merge": {"version": "4.6.2", "resolved": "https://registry.npmjs.org/lodash.merge/-/lodash.merge-4.6.2.tgz"},
+    "node_modules/chalk": {"version": "4.1.2", "resolved": "https://registry.npmjs.org/chalk/-/chalk-4.1.2.tgz"}
+  }
+}

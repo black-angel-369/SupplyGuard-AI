@@ -1,0 +1,426 @@
+{
+    "evaluation": "Blast Radius Edge Cases",
+    "timestamp_utc": "2026-10-28T21:18:38.856348+00:00",
+    "scenario_count": 5,
+    "total_cases": 30,
+    "passed": 30,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "package": "A",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "B",
+                "C"
+            ],
+            "impacted_nodes": [
+                "B",
+                "C"
+            ],
+            "reach_percentage": 50.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "B",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "A",
+                "C"
+            ],
+            "impacted_nodes": [
+                "A",
+                "C"
+            ],
+            "reach_percentage": 50.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "C",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "A",
+                "B"
+            ],
+            "impacted_nodes": [
+                "A",
+                "B"
+            ],
+            "reach_percentage": 50.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "D",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "A",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "B",
+                "C"
+            ],
+            "impacted_nodes": [
+                "B",
+                "C"
+            ],
+            "reach_percentage": 50.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "B",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "A",
+                "C"
+            ],
+            "impacted_nodes": [
+                "A",
+                "C"
+            ],
+            "reach_percentage": 50.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "C",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "A",
+                "B"
+            ],
+            "impacted_nodes": [
+                "A",
+                "B"
+            ],
+            "reach_percentage": 50.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "D",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "cyclic_dependencies"
+        },
+        {
+            "package": "Application",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "A",
+                "B",
+                "C"
+            ],
+            "impacted_nodes": [],
+            "reach_percentage": 75.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "A",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "C"
+            ],
+            "impacted_nodes": [
+                "Application"
+            ],
+            "reach_percentage": 25.0,
+            "impact_percentage": 25.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "B",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "C"
+            ],
+            "impacted_nodes": [
+                "Application"
+            ],
+            "reach_percentage": 25.0,
+            "impact_percentage": 25.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "C",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [
+                "A",
+                "Application",
+                "B"
+            ],
+            "reach_percentage": 0.0,
+            "impact_percentage": 75.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "Application",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "A",
+                "B",
+                "C"
+            ],
+            "impacted_nodes": [],
+            "reach_percentage": 75.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "A",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "C"
+            ],
+            "impacted_nodes": [
+                "Application"
+            ],
+            "reach_percentage": 25.0,
+            "impact_percentage": 25.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "B",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "C"
+            ],
+            "impacted_nodes": [
+                "Application"
+            ],
+            "reach_percentage": 25.0,
+            "impact_percentage": 25.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "C",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [
+                "A",
+                "Application",
+                "B"
+            ],
+            "reach_percentage": 0.0,
+            "impact_percentage": 75.0,
+            "errors": [],
+            "scenario": "shared_dependency"
+        },
+        {
+            "package": "X",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "Y"
+            ],
+            "impacted_nodes": [],
+            "reach_percentage": 33.33,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "Y",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [
+                "X"
+            ],
+            "reach_percentage": 0.0,
+            "impact_percentage": 33.33,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "Z",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "Unknown",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "X",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "Y"
+            ],
+            "impacted_nodes": [],
+            "reach_percentage": 33.33,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "Y",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [
+                "X"
+            ],
+            "reach_percentage": 0.0,
+            "impact_percentage": 33.33,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "Z",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "Unknown",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "disconnected_and_unknown"
+        },
+        {
+            "package": "A",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "B"
+            ],
+            "impacted_nodes": [],
+            "reach_percentage": 50.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "self_loop"
+        },
+        {
+            "package": "B",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [
+                "A"
+            ],
+            "reach_percentage": 0.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "self_loop"
+        },
+        {
+            "package": "A",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [
+                "B"
+            ],
+            "impacted_nodes": [],
+            "reach_percentage": 50.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "self_loop"
+        },
+        {
+            "package": "B",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [
+                "A"
+            ],
+            "reach_percentage": 0.0,
+            "impact_percentage": 50.0,
+            "errors": [],
+            "scenario": "self_loop"
+        },
+        {
+            "package": "Unknown",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "empty_graph"
+        },
+        {
+            "package": "Unknown",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_nodes": [],
+            "impacted_nodes": [],
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": [],
+            "scenario": "empty_graph"
+        }
+    ],
+    "limitations": "Synthetic graph evaluation only. Structural reach and impact do not prove that a vulnerability exists."
+}

@@ -1,0 +1,121 @@
+{
+    "dataset_name": "SupplyGuard Synthetic Dependency Ground Truth",
+    "dataset_version": "1.0",
+    "description": "Hand-specified expected results for dependency reach and reverse impact.",
+    "graph_direction": "package_to_dependency",
+    "nodes": [
+        "Application",
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+    ],
+    "edges": [
+        [
+            "Application",
+            "A"
+        ],
+        [
+            "Application",
+            "B"
+        ],
+        [
+            "A",
+            "C"
+        ],
+        [
+            "B",
+            "C"
+        ],
+        [
+            "C",
+            "D"
+        ]
+    ],
+    "total_nodes": 6,
+    "denominator": "all_graph_nodes",
+    "exclude_selected_node": true,
+    "expected_results": [
+        {
+            "package": "Application",
+            "reachable_dependencies": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "dependency_reach_count": 4,
+            "dependency_reach_percentage": 66.67,
+            "impacted_dependents": [],
+            "reverse_impact_count": 0,
+            "reverse_impact_percentage": 0.0
+        },
+        {
+            "package": "A",
+            "reachable_dependencies": [
+                "C",
+                "D"
+            ],
+            "dependency_reach_count": 2,
+            "dependency_reach_percentage": 33.33,
+            "impacted_dependents": [
+                "Application"
+            ],
+            "reverse_impact_count": 1,
+            "reverse_impact_percentage": 16.67
+        },
+        {
+            "package": "B",
+            "reachable_dependencies": [
+                "C",
+                "D"
+            ],
+            "dependency_reach_count": 2,
+            "dependency_reach_percentage": 33.33,
+            "impacted_dependents": [
+                "Application"
+            ],
+            "reverse_impact_count": 1,
+            "reverse_impact_percentage": 16.67
+        },
+        {
+            "package": "C",
+            "reachable_dependencies": [
+                "D"
+            ],
+            "dependency_reach_count": 1,
+            "dependency_reach_percentage": 16.67,
+            "impacted_dependents": [
+                "A",
+                "Application",
+                "B"
+            ],
+            "reverse_impact_count": 3,
+            "reverse_impact_percentage": 50.0
+        },
+        {
+            "package": "D",
+            "reachable_dependencies": [],
+            "dependency_reach_count": 0,
+            "dependency_reach_percentage": 0.0,
+            "impacted_dependents": [
+                "A",
+                "Application",
+                "B",
+                "C"
+            ],
+            "reverse_impact_count": 4,
+            "reverse_impact_percentage": 66.67
+        },
+        {
+            "package": "E",
+            "reachable_dependencies": [],
+            "dependency_reach_count": 0,
+            "dependency_reach_percentage": 0.0,
+            "impacted_dependents": [],
+            "reverse_impact_count": 0,
+            "reverse_impact_percentage": 0.0
+        }
+    ]
+}

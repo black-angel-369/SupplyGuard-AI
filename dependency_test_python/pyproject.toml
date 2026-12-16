@@ -1,0 +1,14 @@
+[project]
+name = "dependency-test-python"
+version = "1.0.0"
+description = "SupplyGuard demo input: a small Python project whose dependencies all publish wheels."
+requires-python = ">=3.12"
+dependencies = [
+    "requests==2.32.5",
+    "flask==3.1.2",
+    "click==8.3.0",
+]
+
+[tool.uv]
+# Not an installable package: uv only resolves the dependencies.
+package = false

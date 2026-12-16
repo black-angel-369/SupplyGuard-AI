@@ -1,0 +1,14 @@
+{
+  "format": "compact",
+  "ecosystem": "pypi",
+  "note": "Stable project: wheels + sdist, PEP 740 attestations from one Trusted Publisher, same self-declared author.",
+  "name": "steadypy",
+  "series": [
+    {"count": 8, "start": "2022-01-01T00:00:00Z", "interval_days": 60, "version": "2.{i}.0",
+     "files": ["wheel", "sdist"], "provenance": true,
+     "publishers": [{"kind": "GitHub", "repository": "steady/steadypy", "workflow": "release.yml"}],
+     "requires": {"idna": "idna>=2.5"}, "repository": "https://github.com/steady/steadypy",
+     "declared": {"author": "Ann Lee", "author_names": ["Ann Lee"]}}
+  ],
+  "ownership": {"organization": null, "roles": [{"role": "Owner", "user": "annlee"}]}
+}

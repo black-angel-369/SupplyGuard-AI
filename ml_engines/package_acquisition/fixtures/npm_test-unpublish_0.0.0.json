@@ -1,0 +1,28 @@
+{
+ "documents": {
+  "packument": {
+   "dist-tags": {},
+   "maintainers": [],
+   "name": "test-unpublish",
+   "repository": null,
+   "time": {
+    "0.0.0": "2021-11-10T07:23:07.849Z",
+    "0.0.1": "2021-11-08T05:52:36.780Z",
+    "created": "2021-11-10T07:23:07.680Z",
+    "modified": "2021-11-10T07:33:29.166Z",
+    "unpublished": {
+     "time": "2021-11-10T07:33:29.166Z",
+     "versions": [
+      "0.0.0"
+     ]
+    }
+   },
+   "versions": {}
+  }
+ },
+ "ecosystem": "npm",
+ "exported_at": "2026-10-28T11:14:23+00:00",
+ "name": "test-unpublish",
+ "note": "Trimmed, email-free registry documents exported by evaluation/tools/seed_cache.py.",
+ "version": "0.0.0"
+}

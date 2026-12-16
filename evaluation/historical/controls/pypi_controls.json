@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "ecosystem": "pypi",
+  "selected_on": "2026-10-30",
+  "selection_rationale": "Chosen before any historical run. Widely used PyPI projects with ordinary upgrades, deliberately including projects that legitimately exhibit flagged capabilities: network clients (requests, urllib3), subprocess and file writes (setuptools), native binaries in platform wheels (psutil, charset-normalizer), a framework patch (Django), a pytest plugin reported to ship a .pth file (pytest-cov; whether the analyzed artifact contains it is read from the artifact, not assumed), and plain libraries. No pair is associated with a known incident.",
+  "pairs": [
+    {"control_id": "P01", "name": "requests", "baseline_version": "2.31.0", "version": "2.32.3", "rationale": "HTTP client minor upgrade (network is its purpose).", "capabilities": ["network"]},
+    {"control_id": "P02", "name": "urllib3", "baseline_version": "2.2.2", "version": "2.2.3", "rationale": "HTTP library patch (network, environment proxies).", "capabilities": ["network", "env"]},
+    {"control_id": "P03", "name": "setuptools", "baseline_version": "69.5.1", "version": "70.0.0", "rationale": "Build tooling with subprocess calls and file writes by design; major upgrade.", "capabilities": ["process", "fs writes", "install-time code"]},
+    {"control_id": "P04", "name": "psutil", "baseline_version": "5.9.8", "version": "6.0.0", "rationale": "System library shipping native extension binaries in platform wheels.", "capabilities": ["native binary", "process"]},
+    {"control_id": "P05", "name": "Django", "baseline_version": "4.2.15", "version": "4.2.16", "rationale": "Security patch release of a large web framework.", "capabilities": ["network", "fs", "dynamic import"]},
+    {"control_id": "P06", "name": "pytest-cov", "baseline_version": "5.0.0", "version": "6.0.0", "rationale": "pytest plugin; reported to install a pytest-cov.pth file for subprocess coverage (a legitimate .pth use) and to read environment variables.", "capabilities": [".pth (reported)", "env"]},
+    {"control_id": "P07", "name": "certifi", "baseline_version": "2024.7.4", "version": "2024.8.30", "rationale": "CA bundle data update (large data-file change).", "capabilities": ["none expected"]},
+    {"control_id": "P08", "name": "idna", "baseline_version": "3.7", "version": "3.8", "rationale": "Pure library with large generated tables.", "capabilities": ["none expected"]},
+    {"control_id": "P09", "name": "packaging", "baseline_version": "24.0", "version": "24.1", "rationale": "Pure parsing library minor release.", "capabilities": ["none expected"]},
+    {"control_id": "P10", "name": "python-dateutil", "baseline_version": "2.8.2", "version": "2.9.0.post0", "rationale": "Date library minor release (post release version form).", "capabilities": ["fs (zoneinfo data)"]},
+    {"control_id": "P11", "name": "charset-normalizer", "baseline_version": "3.3.2", "version": "3.4.0", "rationale": "Library shipping compiled extensions in platform wheels.", "capabilities": ["native binary"]},
+    {"control_id": "P12", "name": "click", "baseline_version": "8.1.7", "version": "8.1.8", "rationale": "CLI framework patch (environment and subprocess helpers).", "capabilities": ["env", "process"]}
+  ],
+  "notes": "Fetched from PyPI with hash verification (intake fetch-registry --controls); never installed, built or imported, setup.py never run."
+}

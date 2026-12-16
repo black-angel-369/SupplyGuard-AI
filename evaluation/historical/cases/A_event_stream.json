@@ -1,0 +1,148 @@
+{
+  "schema_version": "1.0",
+  "case_id": "A_event_stream",
+  "title": "event-stream / flatmap-stream (npm, 2018)",
+  "ecosystem": "npm",
+  "disclosure_date": "2018-11-26",
+  "references": [
+    {
+      "url": "https://github.com/dominictarr/event-stream/issues/116",
+      "description": "Disclosure issue thread (event-stream maintainer repository)",
+      "verified": "2026-10-29: the first post names event-stream@3.3.6 pulling in flatmap-stream@0.1.1 as the malicious version and the target as copay-related libraries; it does not state whether flatmap-stream@0.1.0 was clean."
+    },
+    {
+      "url": "https://github.com/advisories/GHSA-mh6f-8j2x-4483",
+      "description": "GitHub advisory GHSA-mh6f-8j2x-4483 (critical, event-stream and flatmap-stream)",
+      "verified": "2026-10-29 via the OSV record: event-stream affected version 3.3.6 (fixed 4.0.0), flatmap-stream affected from 0 with no version list; published 2018-11-26T23:58:21Z."
+    }
+  ],
+  "packages": [
+    {
+      "name": "event-stream",
+      "malicious_version": "3.3.6",
+      "baseline_version": "3.3.5",
+      "registry_fetch_allowed": true,
+      "version_verification": "3.3.6 per GHSA-mh6f-8j2x-4483 and issue #116; 3.3.5 is the preceding 3.3.x release.",
+      "artifact": {
+        "path": "A_event_stream/event-stream/3.3.6",
+        "source_description": "user-supplied archived tarball event-stream-3.3.6.tgz (removed from npm)"
+      },
+      "baseline_artifact": {
+        "path": "A_event_stream/event-stream/3.3.5",
+        "source_description": "npm registry (fetch-registry; integrity verified) if still published"
+      },
+      "metadata_snapshot": {
+        "path": "A_event_stream/event-stream/packument.json",
+        "as_of": "2018-11-25",
+        "source_description": "optional user-supplied archived packument; otherwise the live packument cached by snapshot-metadata (3.3.6 no longer listed)"
+      }
+    },
+    {
+      "name": "flatmap-stream",
+      "malicious_version": "0.1.1",
+      "baseline_version": "0.1.0",
+      "registry_fetch_allowed": false,
+      "version_verification": "0.1.1 per issue #116 (\"flatmap-stream@0.1.1\"); whether 0.1.0 was clean is not confirmed by the cited sources.",
+      "artifact": {
+        "path": "A_event_stream/flatmap-stream/0.1.1",
+        "source_description": "user-supplied archived tarball flatmap-stream-0.1.1.tgz (package removed from npm)"
+      },
+      "baseline_artifact": {
+        "path": "A_event_stream/flatmap-stream/0.1.0",
+        "source_description": "user-supplied archived tarball flatmap-stream-0.1.0.tgz (package removed from npm)"
+      },
+      "metadata_snapshot": {
+        "path": "A_event_stream/flatmap-stream/packument.json",
+        "as_of": "2018-11-25",
+        "source_description": "optional user-supplied archived packument (the package is no longer on npm)"
+      }
+    }
+  ],
+  "expected_indicators": [
+    {
+      "indicator_id": "A-M1",
+      "engine": "maintainer",
+      "category": "new_publisher_on_installed",
+      "package": "event-stream",
+      "description": "3.3.6 was published by an account that had not published earlier releases (S1).",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    },
+    {
+      "indicator_id": "A-M2",
+      "engine": "maintainer",
+      "category": "dependency_added_on_patch",
+      "package": "event-stream",
+      "description": "A dependency (flatmap-stream) was added in a patch release (S13).",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    },
+    {
+      "indicator_id": "A-M3",
+      "engine": "maintainer",
+      "category": "dormancy_then_release",
+      "package": "event-stream",
+      "description": "Release after a long period without releases (S4); the issue thread describes the package as unmaintained before the handover.",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    },
+    {
+      "indicator_id": "A-B1",
+      "engine": "behavioral",
+      "category": "dependency_change",
+      "package": "event-stream",
+      "introduced": true,
+      "description": "event-stream 3.3.6 adds the flatmap-stream dependency compared with 3.3.5.",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    },
+    {
+      "indicator_id": "A-B2",
+      "engine": "behavioral",
+      "category": "dynamic_code_execution",
+      "package": "flatmap-stream",
+      "introduced": true,
+      "description": "Introduced dynamic code execution / module compilation of the decrypted payload.",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    },
+    {
+      "indicator_id": "A-B3",
+      "engine": "behavioral",
+      "category": "obfuscation",
+      "package": "flatmap-stream",
+      "introduced": true,
+      "description": "Introduced encrypted / encoded payload (obfuscation).",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    },
+    {
+      "indicator_id": "A-B4",
+      "engine": "behavioral",
+      "category": "env_access",
+      "package": "flatmap-stream",
+      "introduced": true,
+      "description": "Introduced access to npm_package_description-type environment variables (used as the decryption key).",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    },
+    {
+      "indicator_id": "A-B5",
+      "engine": "behavioral",
+      "category": "combination",
+      "package": "flatmap-stream",
+      "introduced": true,
+      "rule_ids": ["combo.decode_execute"],
+      "description": "Decode-then-execute combination pattern (decrypted data flows into code execution).",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116",
+      "expected_note": "The payload was encrypted and only ran inside the targeted application, so at best this generic pattern surfaces, not the intent."
+    },
+    {
+      "indicator_id": "A-T1",
+      "engine": "typosquat",
+      "category": "typosquat",
+      "package": "flatmap-stream",
+      "polarity": "absent",
+      "description": "flatmap-stream is not a typosquat (attack vector was a maintainer handover), so no typosquat signal is expected.",
+      "source_reference": "https://github.com/dominictarr/event-stream/issues/116"
+    }
+  ],
+  "notes": "Malicious versions were removed from npm. Maintainer indicators need an archived packument (user-supplied) or are unavailable; metadata is never reconstructed from write-ups into fake packuments.",
+  "known_limitations": [
+    "The live npm packument no longer lists event-stream 3.3.6, and flatmap-stream is gone entirely: without an archived packument the maintainer indicators are unavailable.",
+    "The payload was AES-encrypted and keyed to the target application's package description; static analysis cannot reveal its intent."
+  ]
+}

@@ -1,0 +1,28 @@
+=== meta
+{"ecosystem": "npm", "name": "tiny-format", "version": "1.0.1", "baseline_version": "1.0.0"}
+=== installed tiny-format-1.0.1.tgz package.json
+{"name": "tiny-format", "version": "1.0.1", "description": "Format numbers", "main": "index.js"}
+=== installed tiny-format-1.0.1.tgz index.js
+'use strict';
+function pad(value, width) {
+  const text = String(value);
+  return text.length >= width ? text : '0'.repeat(width - text.length) + text;
+}
+function format(value) {
+  // 1.0.1: handle negative numbers
+  if (value < 0) return '-' + pad(-value, 2);
+  return pad(value, 2);
+}
+module.exports = { format, pad };
+=== baseline tiny-format-1.0.0.tgz package.json
+{"name": "tiny-format", "version": "1.0.0", "description": "Format numbers", "main": "index.js"}
+=== baseline tiny-format-1.0.0.tgz index.js
+'use strict';
+function pad(value, width) {
+  const text = String(value);
+  return text.length >= width ? text : '0'.repeat(width - text.length) + text;
+}
+function format(value) {
+  return pad(value, 2);
+}
+module.exports = { format, pad };

@@ -1,0 +1,362 @@
+{
+ "documents": {
+  "project": {
+   "info": {
+    "author": null,
+    "home_page": null,
+    "maintainer": null,
+    "name": "requests",
+    "project_urls": {
+     "Documentation": "https://requests.readthedocs.io",
+     "Source": "https://github.com/psf/requests"
+    },
+    "requires_dist": [
+     "charset_normalizer<4,>=2",
+     "idna<4,>=2.5",
+     "urllib3<3,>=1.26",
+     "certifi>=2023.5.7",
+     "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+     "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+    ],
+    "version": "2.34.2",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   "ownership": {
+    "organization": null,
+    "roles": [
+     {
+      "role": "Owner",
+      "user": "Lukasa"
+     },
+     {
+      "role": "Owner",
+      "user": "graffatcolmingov"
+     },
+     {
+      "role": "Owner",
+      "user": "nateprewitt"
+     }
+    ]
+   },
+   "releases": {
+    "2.34.0": [
+     {
+      "filename": "requests-2.34.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "917520a21b767485ce7c588f4ebb917c436b24a31231b44228715eaeb5a52c60",
+      "size": 73021,
+      "upload_time_iso_8601": "2026-05-11T19:29:49.923155Z",
+      "url": "https://files.pythonhosted.org/packages/ef/e6/e300fce5fe83c30520607a015dabd985df3251e188d234bfe9492e17a389/requests-2.34.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "requests-2.34.0.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "7d62fe92f50eb82c529b0916bb445afa1531a566fc8f35ffdc64446e771b856a",
+      "size": 142436,
+      "upload_time_iso_8601": "2026-05-11T19:29:51.717818Z",
+      "url": "https://files.pythonhosted.org/packages/43/b8/7a707d60fea4c49094e40262cc0e2ca6c768cca21587e34d3f705afec47e/requests-2.34.0.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ],
+    "2.34.0.dev1": [
+     {
+      "filename": "requests-2.34.0.dev1-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "c8749aeb3c4b204f80fd288f7507378c9afe66a3f189fb43fd77ea33e74d7564",
+      "size": 73077,
+      "upload_time_iso_8601": "2026-05-03T20:21:40.509155Z",
+      "url": "https://files.pythonhosted.org/packages/0c/53/ddb8b8fa96367976cf52bb0610ffd529bd7d2795b2e4c1724724d071718c/requests-2.34.0.dev1-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "requests-2.34.0.dev1.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "319ba4e42f1031737a08f3efc695c7dc436f22efb8d02630ca3a99cf23f752cd",
+      "size": 141686,
+      "upload_time_iso_8601": "2026-05-03T20:21:41.747826Z",
+      "url": "https://files.pythonhosted.org/packages/f5/37/b3032e92a7712e988c92df2ed408d6aec5b00838e6c06009ae695433915b/requests-2.34.0.dev1.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ],
+    "2.34.1": [
+     {
+      "filename": "requests-2.34.1-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "bf38a3ff993960d3dd819c08862c40b3c703306eb7c744fcd9f4ddbb95b548f0",
+      "size": 73085,
+      "upload_time_iso_8601": "2026-05-13T19:20:22.827819Z",
+      "url": "https://files.pythonhosted.org/packages/15/5a/4a949d170476de3c04ac036b5466422fbcbf348a917d8042eedf2cac7d1b/requests-2.34.1-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "requests-2.34.1.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "0fc5669f2b69704449fe1552360bd2a73a54512dfd03e65529157f1513322beb",
+      "size": 142783,
+      "upload_time_iso_8601": "2026-05-13T19:20:24.662635Z",
+      "url": "https://files.pythonhosted.org/packages/24/36/7180e7f077c38108945dbbdf60fe04db681c3feb6e96419f8c6dc8723741/requests-2.34.1.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ],
+    "2.34.2": [
+     {
+      "filename": "requests-2.34.2-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+      "size": 73075,
+      "upload_time_iso_8601": "2026-05-14T19:25:26.443000Z",
+      "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "requests-2.34.2.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed",
+      "size": 142856,
+      "upload_time_iso_8601": "2026-05-14T19:25:27.735762Z",
+      "url": "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  },
+  "provenance:requests-2.34.0-py3-none-any.whl": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "provenance:requests-2.34.0.dev1-py3-none-any.whl": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "provenance:requests-2.34.0.dev1.tar.gz": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "provenance:requests-2.34.0.tar.gz": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "provenance:requests-2.34.1-py3-none-any.whl": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "provenance:requests-2.34.1.tar.gz": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "provenance:requests-2.34.2-py3-none-any.whl": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "provenance:requests-2.34.2.tar.gz": {
+   "publishers": [
+    {
+     "environment": "publish",
+     "kind": "GitHub",
+     "repository": "psf/requests",
+     "workflow": "publish.yml"
+    }
+   ]
+  },
+  "simple": {
+   "api_version": "1.4",
+   "files": [
+    {
+     "filename": "requests-2.34.0.dev1-py3-none-any.whl",
+     "provenance": "https://pypi.org/integrity/requests/2.34.0.dev1/requests-2.34.0.dev1-py3-none-any.whl/provenance",
+     "sha256": "c8749aeb3c4b204f80fd288f7507378c9afe66a3f189fb43fd77ea33e74d7564",
+     "size": 73077,
+     "upload-time": "2026-05-03T20:21:40.509155Z",
+     "url": "https://files.pythonhosted.org/packages/0c/53/ddb8b8fa96367976cf52bb0610ffd529bd7d2795b2e4c1724724d071718c/requests-2.34.0.dev1-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "requests-2.34.0.dev1.tar.gz",
+     "provenance": "https://pypi.org/integrity/requests/2.34.0.dev1/requests-2.34.0.dev1.tar.gz/provenance",
+     "sha256": "319ba4e42f1031737a08f3efc695c7dc436f22efb8d02630ca3a99cf23f752cd",
+     "size": 141686,
+     "upload-time": "2026-05-03T20:21:41.747826Z",
+     "url": "https://files.pythonhosted.org/packages/f5/37/b3032e92a7712e988c92df2ed408d6aec5b00838e6c06009ae695433915b/requests-2.34.0.dev1.tar.gz",
+     "yanked": false
+    },
+    {
+     "filename": "requests-2.34.0-py3-none-any.whl",
+     "provenance": "https://pypi.org/integrity/requests/2.34.0/requests-2.34.0-py3-none-any.whl/provenance",
+     "sha256": "917520a21b767485ce7c588f4ebb917c436b24a31231b44228715eaeb5a52c60",
+     "size": 73021,
+     "upload-time": "2026-05-11T19:29:49.923155Z",
+     "url": "https://files.pythonhosted.org/packages/ef/e6/e300fce5fe83c30520607a015dabd985df3251e188d234bfe9492e17a389/requests-2.34.0-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "requests-2.34.0.tar.gz",
+     "provenance": "https://pypi.org/integrity/requests/2.34.0/requests-2.34.0.tar.gz/provenance",
+     "sha256": "7d62fe92f50eb82c529b0916bb445afa1531a566fc8f35ffdc64446e771b856a",
+     "size": 142436,
+     "upload-time": "2026-05-11T19:29:51.717818Z",
+     "url": "https://files.pythonhosted.org/packages/43/b8/7a707d60fea4c49094e40262cc0e2ca6c768cca21587e34d3f705afec47e/requests-2.34.0.tar.gz",
+     "yanked": false
+    },
+    {
+     "filename": "requests-2.34.1-py3-none-any.whl",
+     "provenance": "https://pypi.org/integrity/requests/2.34.1/requests-2.34.1-py3-none-any.whl/provenance",
+     "sha256": "bf38a3ff993960d3dd819c08862c40b3c703306eb7c744fcd9f4ddbb95b548f0",
+     "size": 73085,
+     "upload-time": "2026-05-13T19:20:22.827819Z",
+     "url": "https://files.pythonhosted.org/packages/15/5a/4a949d170476de3c04ac036b5466422fbcbf348a917d8042eedf2cac7d1b/requests-2.34.1-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "requests-2.34.1.tar.gz",
+     "provenance": "https://pypi.org/integrity/requests/2.34.1/requests-2.34.1.tar.gz/provenance",
+     "sha256": "0fc5669f2b69704449fe1552360bd2a73a54512dfd03e65529157f1513322beb",
+     "size": 142783,
+     "upload-time": "2026-05-13T19:20:24.662635Z",
+     "url": "https://files.pythonhosted.org/packages/24/36/7180e7f077c38108945dbbdf60fe04db681c3feb6e96419f8c6dc8723741/requests-2.34.1.tar.gz",
+     "yanked": false
+    },
+    {
+     "filename": "requests-2.34.2-py3-none-any.whl",
+     "provenance": "https://pypi.org/integrity/requests/2.34.2/requests-2.34.2-py3-none-any.whl/provenance",
+     "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0",
+     "size": 73075,
+     "upload-time": "2026-05-14T19:25:26.443000Z",
+     "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "requests-2.34.2.tar.gz",
+     "provenance": "https://pypi.org/integrity/requests/2.34.2/requests-2.34.2.tar.gz/provenance",
+     "sha256": "f288924cae4e29463698d6d60bc6a4da69c89185ad1e0bcc4104f584e960b9ed",
+     "size": 142856,
+     "upload-time": "2026-05-14T19:25:27.735762Z",
+     "url": "https://files.pythonhosted.org/packages/ac/c3/e2a2b89f2d3e2179abd6d00ebd70bff6273f37fb3e0cc209f48b39d00cbf/requests-2.34.2.tar.gz",
+     "yanked": false
+    }
+   ],
+   "versions": [
+    "2.34.0.dev1",
+    "2.34.0",
+    "2.34.1",
+    "2.34.2"
+   ]
+  },
+  "version:2.34.0": {
+   "info": {
+    "home_page": null,
+    "project_urls": {
+     "Documentation": "https://requests.readthedocs.io",
+     "Source": "https://github.com/psf/requests"
+    },
+    "requires_dist": [
+     "charset_normalizer<4,>=2",
+     "idna<4,>=2.5",
+     "urllib3<3,>=1.26",
+     "certifi>=2023.5.7",
+     "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+     "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+    ],
+    "version": "2.34.0",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  },
+  "version:2.34.0.dev1": {
+   "info": {
+    "home_page": null,
+    "project_urls": {
+     "Documentation": "https://requests.readthedocs.io",
+     "Source": "https://github.com/psf/requests"
+    },
+    "requires_dist": [
+     "charset_normalizer<4,>=2",
+     "idna<4,>=2.5",
+     "urllib3<3,>=1.26",
+     "certifi>=2023.5.7",
+     "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+     "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+    ],
+    "version": "2.34.0.dev1",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  },
+  "version:2.34.1": {
+   "info": {
+    "home_page": null,
+    "project_urls": {
+     "Documentation": "https://requests.readthedocs.io",
+     "Source": "https://github.com/psf/requests"
+    },
+    "requires_dist": [
+     "charset_normalizer<4,>=2",
+     "idna<4,>=2.5",
+     "urllib3<3,>=1.26",
+     "certifi>=2023.5.7",
+     "PySocks!=1.5.7,>=1.5.6; extra == \"socks\"",
+     "chardet<8,>=3.0.2; extra == \"use-chardet-on-py3\""
+    ],
+    "version": "2.34.1",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  }
+ },
+ "ecosystem": "pypi",
+ "exported_at": "2026-10-28T11:14:31+00:00",
+ "name": "requests",
+ "note": "Trimmed, email-free registry documents exported by evaluation/tools/seed_cache.py.",
+ "version": "2.34.2"
+}

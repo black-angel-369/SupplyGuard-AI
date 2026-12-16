@@ -1,0 +1,6 @@
+finding_id,case_id,mode,engine,category,package,version,title,label,notes
+2f3ead01384932bca4a72881c1840590aff8cc0b8923b935e42fe4e405c9f0ef,A_event_stream,retrospective,maintainer,deprecated_or_unpublished,event-stream,3.3.6,Post-disclosure: Deprecated or unpublished (3.3.6),,
+666e571506e90ad7967c29d0bc485c5695d5519bcdc92cf0c3540c3c3a9bfe00,A_event_stream,retrospective,maintainer,deprecated_or_unpublished,flatmap-stream,0.1.1,Post-disclosure: Deprecated or unpublished (0.1.1),,
+3415191ff0edb36d4f5d2e896df7e7de50d075b040728932b5dddeed2e78d90b,B2_node_ipc_peacenotwar,retrospective,maintainer,deprecated_or_unpublished,node-ipc,9.2.2,Post-disclosure: Deprecated or unpublished (9.2.2),,
+76e9ede5d4d09ceebd0eac00e5d643366730ff171b3e1e0523bbaef26a100349,B_node_ipc_protestware,retrospective,maintainer,deprecated_or_unpublished,node-ipc,10.1.1,Post-disclosure: Deprecated or unpublished (10.1.1),,
+07800b3e7f3ea83580a9859d8f499851cc9a7f8618bc77334e4e6a44e30a19ef,E_ultralytics,retrospective,maintainer,yanked_or_missing,ultralytics,8.3.41,Post-disclosure: Yanked or missing (8.3.41),,

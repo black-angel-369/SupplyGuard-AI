@@ -1,0 +1,1043 @@
+{
+  "schema_version": "1.0",
+  "artifacts": {
+    "A_event_stream/event-stream/3.3.5/event-stream-3.3.5.tgz": {
+      "sha256": "21debd071d386e46a1e83682df60bc98119bf33c2d7051e1a1769bd86f529f84",
+      "size": 13880,
+      "imported_at": "2026-10-29T19:35:42Z",
+      "source": "npm registry (integrity ok: sha512-vyibDcu5JL20Me1fP734QBH/kenBGLZap2n0+XXM7mvuUPzJ20Ydqj1aKcIeMdri1p+PU+4yAKugjN8KCVst+g==)",
+      "case_id": "A_event_stream",
+      "package": "event-stream",
+      "role": "baseline"
+    },
+    "B2_node_ipc_peacenotwar/node-ipc/9.2.1/node-ipc-9.2.1.tgz": {
+      "sha256": "10ac01262e7ba29d85dd4c07a1a50191f535389dd874fc982580064b7faac0aa",
+      "size": 28328,
+      "imported_at": "2026-10-29T19:35:43Z",
+      "source": "npm registry (integrity ok: sha512-mJzaM6O3xHf9VT8BULvJSbdVbmHUKRNOH7zDDkCrA1/T+CVjq2WVIDfLt0azZRXpgArJtl3rtmEozrbXPZ9GaQ==)",
+      "case_id": "B2_node_ipc_peacenotwar",
+      "package": "node-ipc",
+      "role": "baseline"
+    },
+    "B_node_ipc_protestware/node-ipc/10.1.0/node-ipc-10.1.0.tgz": {
+      "sha256": "3ae711f24ce5e31b696e4228452258954b1cbc0983fdb345b0755cd9e9366a2b",
+      "size": 36016,
+      "imported_at": "2026-10-29T19:35:43Z",
+      "source": "npm registry (integrity ok: sha512-JBHRlMU8xAoo1kPtcvlBAa/6OBi/FUZoO/NbZf63q5Fe8q2aDhVJFryBFSq5T3E7EM13NnAUyEYk1b0IF6QV3Q==)",
+      "case_id": "B_node_ipc_protestware",
+      "package": "node-ipc",
+      "role": "baseline"
+    },
+    "E_ultralytics/ultralytics/8.3.40/ultralytics-8.3.40-py3-none-any.whl": {
+      "sha256": "68eab78f4bdcd7ab2f62f5fe5a394958dd8507c47359a7f7930ab617ffba4302",
+      "size": 898463,
+      "imported_at": "2026-10-29T19:35:44Z",
+      "source": "pypi registry (integrity ok: sha512-qn/dcMCDyTLO67E1mUx9UH9PyNrjupWvdJ+Z4MTbnn1dhFDdeLbRyh+3hI2VlnegkOdgIfNaycNB7KaElQ0N8w==)",
+      "case_id": "E_ultralytics",
+      "package": "ultralytics",
+      "role": "baseline"
+    },
+    "E_ultralytics/ultralytics/8.3.40/ultralytics-8.3.40.tar.gz": {
+      "sha256": "bcf1a6a7232fbf84fee46ee3fc5948b4a6add82207db669e4ada7c051d1a8a7d",
+      "size": 778868,
+      "imported_at": "2026-10-29T19:35:43Z",
+      "source": "pypi registry (integrity ok: sha512-AvnUUW4Wm9BpnU2fbLWDsUjBubGuBZkSz/oTqIJSf3jJ7A//vl/bh8kMIPx1QPGySeBpKvOcrmolfUbyq/ObNQ==)",
+      "case_id": "E_ultralytics",
+      "package": "ultralytics",
+      "role": "baseline"
+    },
+    "E_ultralytics/ultralytics/8.3.41/ultralytics-8.3.41-py3-none-any.whl": {
+      "sha256": "6ea43f39d6d8590adb5a7f460923284c38941f68c1a74ac0827c134ca90f96fa",
+      "size": 899078,
+      "imported_at": "2026-11-06T21:08:06Z",
+      "case_id": "E_ultralytics",
+      "package": "ultralytics",
+      "role": "malicious",
+      "source": "reconstructed wheel: the 237 files of ultralytics 8.3.41 from the DataDog malicious-software-packages-dataset sample 2024-12-04-ultralytics-v8.3.41.zip, each verified against the wheel's own RECORD sha256; re-zipped, so the container bytes differ from the original PyPI wheel"
+    },
+    "controls/npm/axios/1.6.8/axios-1.6.8.tgz": {
+      "sha256": "6439f5ca623d4adbe2ce38c86676b23cb3e8bf77a5faba01b25d34ff8842bed3",
+      "size": 468374,
+      "imported_at": "2026-10-29T19:35:20Z",
+      "source": "npm registry (integrity ok: sha512-v/ZHtJDU39mDpyBoFVkETcd/uNdxrWRrg3bKpOKzXFA6Bvqopts6ALSMU3y6ijYxbw2B+wPrIv46egTzJXCLGQ==)",
+      "case_id": "controls",
+      "package": "axios",
+      "role": "control_baseline"
+    },
+    "controls/npm/axios/1.7.2/axios-1.7.2.tgz": {
+      "sha256": "ee0d6056e1ea34aef4979f1b68c64fb978d4f8f667cdc985d739ea70caeb6ba6",
+      "size": 533267,
+      "imported_at": "2026-10-29T19:35:20Z",
+      "source": "npm registry (integrity ok: sha512-2A8QhOMrbomlDuiLeK9XibIBzuHeRcqqNOHp0Cyp5EoJ1IFDh+XZH3A6BkXtv0K4gFGCI0Y4BM7B1wOEi0Rmgw==)",
+      "case_id": "controls",
+      "package": "axios",
+      "role": "control_upgrade"
+    },
+    "controls/npm/chalk/4.1.2/chalk-4.1.2.tgz": {
+      "sha256": "e84c643aa53e87ace6c3d368b3cddda24a2d1434a06b6dfbdb628ad2107df90a",
+      "size": 11577,
+      "imported_at": "2026-10-29T19:35:20Z",
+      "source": "npm registry (integrity ok: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==)",
+      "case_id": "controls",
+      "package": "chalk",
+      "role": "control_baseline"
+    },
+    "controls/npm/chalk/5.0.0/chalk-5.0.0.tgz": {
+      "sha256": "adf72284973550f25f782e73034a26dd6026dd52c542555db82e2c25b249b269",
+      "size": 13293,
+      "imported_at": "2026-10-29T19:35:20Z",
+      "source": "npm registry (integrity ok: sha512-/duVOqst+luxCQRKEo4bNxinsOQtMP80ZYm7mMqzuh5PociNL0PvmHFvREJ9ueYL2TxlHjBcmLCdmocx9Vg+IQ==)",
+      "case_id": "controls",
+      "package": "chalk",
+      "role": "control_upgrade"
+    },
+    "controls/npm/commander/11.0.0/commander-11.0.0.tgz": {
+      "sha256": "8c25995d85d87bbe2bcf75c7885f223b914cc48670f1e98dae5e88438fdc2bff",
+      "size": 45389,
+      "imported_at": "2026-10-29T19:35:23Z",
+      "source": "npm registry (integrity ok: sha512-9HMlXtt/BNoYr8ooyjjNRdIilOTkVJXB+GhxMTtOKwk0R4j4lS4NpjuqmRxroBfnfTSHQIHQB7wryHhXarNjmQ==)",
+      "case_id": "controls",
+      "package": "commander",
+      "role": "control_baseline"
+    },
+    "controls/npm/commander/11.1.0/commander-11.1.0.tgz": {
+      "sha256": "54cbc888e72368c77004e9fbb3065596910f5f9ffad23f01e78e31ad4da3d05e",
+      "size": 45767,
+      "imported_at": "2026-10-29T19:35:23Z",
+      "source": "npm registry (integrity ok: sha512-yPVavfyCcRhmorC7rWlkHn15b4wDVgVmBA7kV4QVBsF7kv/9TKJAbAXVTxvTnwP8HHKjRCJDClKbciiYS7p0DQ==)",
+      "case_id": "controls",
+      "package": "commander",
+      "role": "control_upgrade"
+    },
+    "controls/npm/cross-spawn/7.0.3/cross-spawn-7.0.3.tgz": {
+      "sha256": "11c58814090217e3effa2b4c28e0398683da87d6cb35441d846c2a38cf4a7205",
+      "size": 7477,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-iRDPJKUPVEND7dHPO8rkbOnPpyDygcDFtWjpeWNCgy8WP2rXcxXL8TskReQl6OrB2G7+UJrags1q15Fudc7G6w==)",
+      "case_id": "controls",
+      "package": "cross-spawn",
+      "role": "control_baseline"
+    },
+    "controls/npm/cross-spawn/7.0.5/cross-spawn-7.0.5.tgz": {
+      "sha256": "406ebc716356cf091ca9da7794ffa89bf26a5d22799a55397ab1d2f8e40a4744",
+      "size": 6262,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-ZVJrKKYunU38/76t0RMOulHOnUcbU9GbpWKAOZ0mhjr7CX6FVrH+4FrAapSOekrgFQ3f/8gwMEuIft0aKq6Hug==)",
+      "case_id": "controls",
+      "package": "cross-spawn",
+      "role": "control_upgrade"
+    },
+    "controls/npm/debug/4.3.4/debug-4.3.4.tgz": {
+      "sha256": "04922c9b2e37a6858df2b870a278d1d3a8aaad7ec4c3bd84427f0d53cbf28bcf",
+      "size": 13252,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-PRWFHuSU3eDtQJPvnNY7Jcket1j0t5OuOsFzPPzsekD52Zl8qUfFIPEiswXqIvHWGVHOgX+7G/vCNNhehwxfkQ==)",
+      "case_id": "controls",
+      "package": "debug",
+      "role": "control_baseline"
+    },
+    "controls/npm/debug/4.3.5/debug-4.3.5.tgz": {
+      "sha256": "c4929fdeaf8ec4c08ffbe88316b4db5e28080475f7cb90a494882d5b01bf3d1a",
+      "size": 13326,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-pt0bNEmneDIvdL1Xsd9oDQ/wrQRkXDT4AUWlNZNPKvW5x/jyO9VFXkJUP07vQ2upmw5PlaITaPKc31jK13V+jg==)",
+      "case_id": "controls",
+      "package": "debug",
+      "role": "control_upgrade"
+    },
+    "controls/npm/dotenv/16.0.3/dotenv-16.0.3.tgz": {
+      "sha256": "d37785edd11f287925ea57eb340e3fa21c5033b6777e4da67313a7381ba53de1",
+      "size": 12033,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-7GO6HghkA5fYG9TYnNxi14/7K9f5occMlp3zXAuSxn7CKCxt9xbNWG7yF8hTCSUchlfWSe3uLmlPfigevRItzQ==)",
+      "case_id": "controls",
+      "package": "dotenv",
+      "role": "control_baseline"
+    },
+    "controls/npm/dotenv/16.3.1/dotenv-16.3.1.tgz": {
+      "sha256": "2e4101233953ae94349e08a26df333a033972e8ba0abf5a80f4e441de188ca8b",
+      "size": 21340,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-IPzF4w4/Rd94bA9imS68tZBaYyBWSCE47V1RGuMrB94iyTOIEwRmVL2x/4An+6mETpLrKJ5hQkB8W4kFAadeIQ==)",
+      "case_id": "controls",
+      "package": "dotenv",
+      "role": "control_upgrade"
+    },
+    "controls/npm/esbuild/0.19.11/esbuild-0.19.11.tgz": {
+      "sha256": "7b52afdf60700d37a0491a5faf03bd8b795da00fd63a8bd52d7f5534e16e9948",
+      "size": 30009,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-HJ96Hev2hX/6i5cDVwcqiJBBtuo9+FeIJOtZ9W1kA5M6AMJRHUZlpYZ1/SbEwtO0ioNAW8rUooVpC/WehY2SfA==)",
+      "case_id": "controls",
+      "package": "esbuild",
+      "role": "control_baseline"
+    },
+    "controls/npm/esbuild/0.19.12/esbuild-0.19.12.tgz": {
+      "sha256": "cdbd0cba6bd625d07f480f4cfa4105935c7ec606f52861862a93cfd255ea8fbc",
+      "size": 30077,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-aARqgq8roFBj054KvQr5f1sFu0D65G+miZRCuJyJ0G13Zwx7vRar5Zhn2tkQNzIXcBrNVsv/8stehpj+GAjgbg==)",
+      "case_id": "controls",
+      "package": "esbuild",
+      "role": "control_upgrade"
+    },
+    "controls/npm/express/4.18.2/express-4.18.2.tgz": {
+      "sha256": "8a4a69997fb326bd5966256709dbce2acff6cd53e048fc017c28b8c85f91c37e",
+      "size": 55804,
+      "imported_at": "2026-10-29T19:35:20Z",
+      "source": "npm registry (integrity ok: sha512-5/PsL6iGPdfQ/lKM1UuielYgv3BUoJfz1aUwU9vHZ+J7gyvwdQXFEBIEIaxeGf0GIcreATNyBExtalisDbuMqQ==)",
+      "case_id": "controls",
+      "package": "express",
+      "role": "control_baseline"
+    },
+    "controls/npm/express/4.19.2/express-4.19.2.tgz": {
+      "sha256": "1b18c90e7e9fc4cb3e4dfe6b5f11c21b85509162e88ca5c6b63b9c6b5ca085bf",
+      "size": 56134,
+      "imported_at": "2026-10-29T19:35:20Z",
+      "source": "npm registry (integrity ok: sha512-5T6nhjsT+EOMzuck8JjBHARTHfMht0POzlA60WV2pMD3gyXw2LZnZ+ueGdNxG+0calOJcWKbpFcuzLZ91YWq9Q==)",
+      "case_id": "controls",
+      "package": "express",
+      "role": "control_upgrade"
+    },
+    "controls/npm/glob/10.3.10/glob-10.3.10.tgz": {
+      "sha256": "5fb5b9a7c7e498343d9f31851adb7112445f76d520d36d2ca9438e35c4e9e894",
+      "size": 68437,
+      "imported_at": "2026-10-29T19:35:23Z",
+      "source": "npm registry (integrity ok: sha512-fa46+tv1Ak0UPK1TOy/pZrIybNNt4HCv7SDzwyfiOZkvZLEbjsZkJBPtDHVshZjbecAoAGSC20MjLDG/qr679g==)",
+      "case_id": "controls",
+      "package": "glob",
+      "role": "control_baseline"
+    },
+    "controls/npm/glob/10.3.12/glob-10.3.12.tgz": {
+      "sha256": "c4aa933057edac26956c94f568c0d7bd6a6e6b86857798662d7f16cffc8d4bd2",
+      "size": 69306,
+      "imported_at": "2026-10-29T19:35:23Z",
+      "source": "npm registry (integrity ok: sha512-TCNv8vJ+xz4QiqTpfOJA7HvYv+tNIRHKfUWw/q+v2jdgN4ebz+KY9tGx5J4rHP0o84mNP+ApH66HRX8us3Khqg==)",
+      "case_id": "controls",
+      "package": "glob",
+      "role": "control_upgrade"
+    },
+    "controls/npm/lodash/4.17.20/lodash-4.17.20.tgz": {
+      "sha256": "d2aa8c6afc3c8591765785a37d1c5acae482a8eb3ab9729ed28922692454f2e2",
+      "size": 316680,
+      "imported_at": "2026-10-29T19:35:19Z",
+      "source": "npm registry (integrity ok: sha512-PlhdFcillOINfeV7Ni6oF1TAEayyZBoZ8bcshTHqOYJYlrqzRK5hagpagky5o4HfCzzd1TRkXPMFq6cKk9rGmA==)",
+      "case_id": "controls",
+      "package": "lodash",
+      "role": "control_baseline"
+    },
+    "controls/npm/lodash/4.17.21/lodash-4.17.21.tgz": {
+      "sha256": "6a087ac9e5702a0c9d60fbcd48696012646ec8df1491dea472b150e79fcaf804",
+      "size": 318961,
+      "imported_at": "2026-10-29T19:35:20Z",
+      "source": "npm registry (integrity ok: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==)",
+      "case_id": "controls",
+      "package": "lodash",
+      "role": "control_upgrade"
+    },
+    "controls/npm/minimist/1.2.7/minimist-1.2.7.tgz": {
+      "sha256": "29e8a4fda29e4fb148355ba5070c1f0499d234eefb5a01074fb2ac79ff19120e",
+      "size": 14468,
+      "imported_at": "2026-10-29T19:35:23Z",
+      "source": "npm registry (integrity ok: sha512-bzfL1YUZsP41gmu/qjrEk0Q6i2ix/cVeAhbCbqH9u3zYutS1cLg00qhrD0M2MVdCcx4Sc0UpP2eBWo9rotpq6g==)",
+      "case_id": "controls",
+      "package": "minimist",
+      "role": "control_baseline"
+    },
+    "controls/npm/minimist/1.2.8/minimist-1.2.8.tgz": {
+      "sha256": "350a76c115b393c19d24654834261e5dc9f0e8cc5e08f3937fa80140f3e4ce83",
+      "size": 15520,
+      "imported_at": "2026-10-29T19:35:23Z",
+      "source": "npm registry (integrity ok: sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==)",
+      "case_id": "controls",
+      "package": "minimist",
+      "role": "control_upgrade"
+    },
+    "controls/npm/node-fetch/2.6.12/node-fetch-2.6.12.tgz": {
+      "sha256": "00c47fe03fc62a2e3c0b8a87d3bdadd4316fea24f66bc0bbfa737d2b7efb5277",
+      "size": 44549,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-C/fGU2E8ToujUivIO0H+tpQ6HWo4eEmchoPIoXtxCrVghxdKq+QOHqEZW7tuP3KlV3bC8FRMO5nMCC7Zm1VP6g==)",
+      "case_id": "controls",
+      "package": "node-fetch",
+      "role": "control_baseline"
+    },
+    "controls/npm/node-fetch/2.6.13/node-fetch-2.6.13.tgz": {
+      "sha256": "b405bc99b2dab2f360bb1ac378cc9eccb28135692c129ed9194d7274bc04f175",
+      "size": 44636,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-StxNAxh15zr77QvvkmveSQ8uCQ4+v5FkvNTj0OESmiHu+VRi/gXArXtkWMElOsOUNLtUEvI4yS+rdtOHZTwlQA==)",
+      "case_id": "controls",
+      "package": "node-fetch",
+      "role": "control_upgrade"
+    },
+    "controls/npm/rimraf/3.0.1/rimraf-3.0.1.tgz": {
+      "sha256": "81caa300fdc4f94813a7017d2087d4a9cb00048ff83903e6a24936f04f4f30ff",
+      "size": 6514,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-IQ4ikL8SjBiEDZfk+DFVwqRK8md24RWMEJkdSlgNLkyyAImcjf8SWvU1qFMDOb4igBClbTQ/ugPqXcRwdFTxZw==)",
+      "case_id": "controls",
+      "package": "rimraf",
+      "role": "control_baseline"
+    },
+    "controls/npm/rimraf/3.0.2/rimraf-3.0.2.tgz": {
+      "sha256": "5876c20fd84707b7056ec61ccee1a71e80fec1657650010bd4dac828bb977f52",
+      "size": 6480,
+      "imported_at": "2026-10-29T19:35:21Z",
+      "source": "npm registry (integrity ok: sha512-JZkJMZkAGFFPP2YqXZXPbMlMBgsxzE8ILs4lMIX/2o0L9UBw9O/Y3o6wFw/i9YLapcUJWwqbi3kdxIPdC62TIA==)",
+      "case_id": "controls",
+      "package": "rimraf",
+      "role": "control_upgrade"
+    },
+    "controls/npm/semver/7.5.4/semver-7.5.4.tgz": {
+      "sha256": "12678d9c1198f4a2b5892baa8362c6d88b0a95390efaf69ad70490f4199ac1c0",
+      "size": 26879,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-1bCSESV6Pv+i21Hvpxp3Dx+pSD8lIPt8uVjRrxAUt/nbswYc+tK6Y2btiULjd4+fnq15PX+nqQDC7Oft7WkwcA==)",
+      "case_id": "controls",
+      "package": "semver",
+      "role": "control_baseline"
+    },
+    "controls/npm/semver/7.6.0/semver-7.6.0.tgz": {
+      "sha256": "49ef76bfe28857daa79115d5acc80bfbec8a7852f15dc3c2ac2e6b8777255c0f",
+      "size": 27204,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-EnwXhrlwXMk9gKu5/flx5sv/an57AkRplG3hTK68W7FRDN+k+OWBj65M7719OkA82XLBxrcX0KSHj+X5COhOVg==)",
+      "case_id": "controls",
+      "package": "semver",
+      "role": "control_upgrade"
+    },
+    "controls/npm/uuid/9.0.0/uuid-9.0.0.tgz": {
+      "sha256": "567f987accbdaf335dc77e9d387b296965dae6831e941b6bb29c0ba29c47634f",
+      "size": 23235,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-MXcSTerfPa4uqyzStbRoTgt5XIe3x5+42+q1sDuy3R5MDk66URdLMOZe5aPX/SQd+kuYAh0FdP/pO28IkQyTeg==)",
+      "case_id": "controls",
+      "package": "uuid",
+      "role": "control_baseline"
+    },
+    "controls/npm/uuid/9.0.1/uuid-9.0.1.tgz": {
+      "sha256": "9fa6f415a7d9f7f8ea48e45beeb567686261da85cd395901c54c3515589e3f7e",
+      "size": 23487,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-b+1eJOlsR9K8HJpow9Ok3fiWOWSIcIzXodvv0rQjVoOVNpWMpxf1wZNpt4y9h10odCNrqnYp1OBzRktckBe3sA==)",
+      "case_id": "controls",
+      "package": "uuid",
+      "role": "control_upgrade"
+    },
+    "controls/npm/ws/8.17.0/ws-8.17.0.tgz": {
+      "sha256": "27fb0ee9c7a7d205265e0db0496e3ac3c539260cfd03a75da90e10e837b2cb7a",
+      "size": 32914,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-uJq6108EgZMAl20KagGkzCKfMEjxmKvZHG7Tlq0Z6nOky7YF7aq4mOx6xK8TJ/i1LeK4Qus7INktacctDgY8Ow==)",
+      "case_id": "controls",
+      "package": "ws",
+      "role": "control_baseline"
+    },
+    "controls/npm/ws/8.17.1/ws-8.17.1.tgz": {
+      "sha256": "6e3bcca5e670f05232f8d86abdfe5c3accfc910fbf422a1ed941fe9567e393d3",
+      "size": 33140,
+      "imported_at": "2026-10-29T19:35:22Z",
+      "source": "npm registry (integrity ok: sha512-6XQFvXTkbfUOZOKKILFG1PDK2NDQs4azKQl26T0YS5CxqWLgXajbPZ+h4gZekJyRqFU8pvnbAbbs/3TgRPy+GQ==)",
+      "case_id": "controls",
+      "package": "ws",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/Django/4.2.15/Django-4.2.15-py3-none-any.whl": {
+      "sha256": "61ee4a130efb8c451ef3467c67ca99fdce400fedd768634efc86a68c18d80d30",
+      "size": 7992797,
+      "imported_at": "2026-10-29T19:35:32Z",
+      "source": "pypi registry (integrity ok: sha512-gVCW77ldGmRyzMaDwbAeNFKH/oKUmyE//u3jBFTb7kAB/cWRRilV4pccuT9XoXaxZb1O/0qELAfcMEJjMMqwRw==)",
+      "case_id": "controls",
+      "package": "Django",
+      "role": "control_baseline"
+    },
+    "controls/pypi/Django/4.2.15/Django-4.2.15.tar.gz": {
+      "sha256": "c77f926b81129493961e19c0e02188f8d07c112a1162df69bfab178ae447f94a",
+      "size": 10418066,
+      "imported_at": "2026-10-29T19:35:31Z",
+      "source": "pypi registry (integrity ok: sha512-jzNNyqNrO85RhN3xoVCL9CYUvmq0hsng2H6b/SElEcQwga1fsC0t17VPgjb8H37pzXt/b5SsjtwctS0cDGmIgA==)",
+      "case_id": "controls",
+      "package": "Django",
+      "role": "control_baseline"
+    },
+    "controls/pypi/Django/4.2.16/Django-4.2.16-py3-none-any.whl": {
+      "sha256": "1ddc333a16fc139fd253035a1606bb24261951bbc3a6ca256717fa06cc41a898",
+      "size": 7992936,
+      "imported_at": "2026-10-29T19:35:36Z",
+      "source": "pypi registry (integrity ok: sha512-4bvENoYnAHaon/0KPU7RMZBWaGkjcfXWzMnxtGcYkgVEOUiOHrxSg9CCNSUz5WIxgik3yH7o+NqYQxHxZmfqVw==)",
+      "case_id": "controls",
+      "package": "Django",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/Django/4.2.16/Django-4.2.16.tar.gz": {
+      "sha256": "6f1616c2786c408ce86ab7e10f792b8f15742f7b7b7460243929cb371e7f1dad",
+      "size": 10436023,
+      "imported_at": "2026-10-29T19:35:34Z",
+      "source": "pypi registry (integrity ok: sha512-pKvlma9xH3RfJKVZlD9noWjNQPbHNF8hiIF+dI+aRj5DTEY0JsqZuA/apVgEIySMNf9Pz9NfM2Sr31J5CU4/XA==)",
+      "case_id": "controls",
+      "package": "Django",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/certifi/2024.7.4/certifi-2024.7.4-py3-none-any.whl": {
+      "sha256": "c198e21b1289c2ab85ee4e67bb4b4ef3ead0892059901a8d5b622f24a1101e90",
+      "size": 162960,
+      "imported_at": "2026-10-29T19:35:38Z",
+      "source": "pypi registry (integrity ok: sha512-xQBXdZwpjLRbwoevu759bftQlvecxYHf5e18XXe8/n/p/plbxGrYk6q+CLlPkWMdhG9t6tAyVNvvsRCejeEK5w==)",
+      "case_id": "controls",
+      "package": "certifi",
+      "role": "control_baseline"
+    },
+    "controls/pypi/certifi/2024.7.4/certifi-2024.7.4.tar.gz": {
+      "sha256": "5a1e7645bc0ec61a09e26c36f6106dd4cf40c6db3a1fb6352b0244e7fb057c7b",
+      "size": 164065,
+      "imported_at": "2026-10-29T19:35:37Z",
+      "source": "pypi registry (integrity ok: sha512-oMOf8wRofuBQ4oBTlY66191YA7bEMZ+QgcNYCOKIRsQJzB7uptsLeO9xwefOVphemDuUXOzzhP+9wq2KlpMNBQ==)",
+      "case_id": "controls",
+      "package": "certifi",
+      "role": "control_baseline"
+    },
+    "controls/pypi/certifi/2024.8.30/certifi-2024.8.30-py3-none-any.whl": {
+      "sha256": "922820b53db7a7257ffbda3f597266d435245903d80737e34f8a45ff3e3230d8",
+      "size": 167321,
+      "imported_at": "2026-10-29T19:35:38Z",
+      "source": "pypi registry (integrity ok: sha512-RIcU7xdqNbbbxdSxUDGre7d5cggJB8KbDDCzQhYx0aGAWPhw6pPvC3iwXpHw75TVAG8Otl2DoWAeLurU/J5iug==)",
+      "case_id": "controls",
+      "package": "certifi",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/certifi/2024.8.30/certifi-2024.8.30.tar.gz": {
+      "sha256": "bec941d2aa8195e248a60b31ff9f0558284cf01a52591ceda73ea9afffd69fd9",
+      "size": 168507,
+      "imported_at": "2026-10-29T19:35:38Z",
+      "source": "pypi registry (integrity ok: sha512-lQzfAVxNEJ9BUT4hWd+Do09kdTP2GQ4xJuFhx0dCDrQ/pDV8E/o8hvZFijjSOOMg1d1Y40FaJ9Hl37/Q041hYg==)",
+      "case_id": "controls",
+      "package": "certifi",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/charset-normalizer/3.3.2/charset-normalizer-3.3.2.tar.gz": {
+      "sha256": "f30c3cb33b24454a82faecaf01b19c18562b1e89558fb6c56de4d9118a032fd5",
+      "size": 104809,
+      "imported_at": "2026-10-29T19:35:41Z",
+      "source": "pypi registry (integrity ok: sha512-In3ZSW4IAxCzJi/g/8MrXr7Rbls6KUh3VVwLBN7gywc6KgpPqNutMClwP/rxhXrPJNm4fKdNdfovC6j9NBPpxA==)",
+      "case_id": "controls",
+      "package": "charset-normalizer",
+      "role": "control_baseline"
+    },
+    "controls/pypi/charset-normalizer/3.3.2/charset_normalizer-3.3.2-py3-none-any.whl": {
+      "sha256": "3e4d1f6587322d2788836a99c69062fbb091331ec940e02d12d179c1d53e25fc",
+      "size": 48543,
+      "imported_at": "2026-10-29T19:35:41Z",
+      "source": "pypi registry (integrity ok: sha512-DWTqcwnxCBdWjF9PyvA1XI32hHjb95oHLZA3PTinM7e27ITj7TGXses0rBcv1hc7HCs20O36F99BRIowldVpUQ==)",
+      "case_id": "controls",
+      "package": "charset-normalizer",
+      "role": "control_baseline"
+    },
+    "controls/pypi/charset-normalizer/3.4.0/charset_normalizer-3.4.0-py3-none-any.whl": {
+      "sha256": "fe9f97feb71aa9896b81973a7bbada8c49501dc73e58a10fcef6663af95e5079",
+      "size": 49446,
+      "imported_at": "2026-10-29T19:35:41Z",
+      "source": "pypi registry (integrity ok: sha512-zfFKokiJoB2rfC68YLhmj7QVlkB+b/W9G0ICG1QPPXL0KEwxQvWrDeFfqkxd7NzLjeLce01MbIUPazrn4sAG+A==)",
+      "case_id": "controls",
+      "package": "charset-normalizer",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/charset-normalizer/3.4.0/charset_normalizer-3.4.0.tar.gz": {
+      "sha256": "223217c3d4f82c3ac5e29032b3f1c2eb0fb591b72161f86d93f5719079dae93e",
+      "size": 106620,
+      "imported_at": "2026-10-29T19:35:41Z",
+      "source": "pypi registry (integrity ok: sha512-e3CY04m/Sxgb0mA3+kOau0SBHuaLAbeL/TmbQhPMpzCdSHjpCgmD1qosVQw7mzVci1FX+ucxmB8+bkAoqRHRQw==)",
+      "case_id": "controls",
+      "package": "charset-normalizer",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/click/8.1.7/click-8.1.7-py3-none-any.whl": {
+      "sha256": "ae74fb96c20a0277a1d615f1e4d73c8414f5a98db8b799a7931d1582f3390c28",
+      "size": 97941,
+      "imported_at": "2026-10-29T19:35:42Z",
+      "source": "pypi registry (integrity ok: sha512-aH6oxGEZayNLDw2wY4uiEzBLlr3rnJxjNKbL149OmdqeBivKL0SciP16HefqJkPoDI6lcRA91LLFBCSm+9XV4A==)",
+      "case_id": "controls",
+      "package": "click",
+      "role": "control_baseline"
+    },
+    "controls/pypi/click/8.1.7/click-8.1.7.tar.gz": {
+      "sha256": "ca9853ad459e787e2192211578cc907e7594e294c7ccc834310722b41b9ca6de",
+      "size": 336121,
+      "imported_at": "2026-10-29T19:35:42Z",
+      "source": "pypi registry (integrity ok: sha512-xnFGrQES2vjtTbYqawoAZRCTMuuPoxlizkDWHific2AgoMrf690WVuLyPCApGwadOkCfr/6ZmgkH5tve93qgFA==)",
+      "case_id": "controls",
+      "package": "click",
+      "role": "control_baseline"
+    },
+    "controls/pypi/click/8.1.8/click-8.1.8-py3-none-any.whl": {
+      "sha256": "63c132bbbed01578a06712a2d1f497bb62d9c1c0d329b7903a866228027263b2",
+      "size": 98188,
+      "imported_at": "2026-10-29T19:35:42Z",
+      "source": "pypi registry (integrity ok: sha512-ABZ1G8lgo9J4s2fsPBg2nzTGLvPVmaL3wCTy4EY8n4w9+vdLGJ+DpozDoPi6vuWLslDq9eJfqLjAaZL6cnkoeg==)",
+      "case_id": "controls",
+      "package": "click",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/click/8.1.8/click-8.1.8.tar.gz": {
+      "sha256": "ed53c9d8990d83c2a27deae68e4ee337473f6330c040a31d4225c9574d16096a",
+      "size": 226593,
+      "imported_at": "2026-10-29T19:35:42Z",
+      "source": "pypi registry (integrity ok: sha512-lD4xoxNp6wnV2o79icyjQCKatuy7ScAtzavM4JAJlwW5tqG8EjgOybi6rNRpw1c+qDEbIZfFlOWR5XOKc16Stg==)",
+      "case_id": "controls",
+      "package": "click",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/idna/3.7/idna-3.7-py3-none-any.whl": {
+      "sha256": "82fee1fc78add43492d3a1898bfa6d8a904cc97d8427f683ed8e798d07761aa0",
+      "size": 66836,
+      "imported_at": "2026-10-29T19:35:38Z",
+      "source": "pypi registry (integrity ok: sha512-SIpDcZi88tMgmNmacUR6UUIS0o5hSdWXo0fYW2ONnBuKMozxkPK3hyp4afFXFgdU9WD9vKLyqboDVAHw6qmofQ==)",
+      "case_id": "controls",
+      "package": "idna",
+      "role": "control_baseline"
+    },
+    "controls/pypi/idna/3.7/idna-3.7.tar.gz": {
+      "sha256": "028ff3aadf0609c1fd278d8ea3089299412a7a8b9bd005dd08b9f8285bcb5cfc",
+      "size": 189575,
+      "imported_at": "2026-10-29T19:35:38Z",
+      "source": "pypi registry (integrity ok: sha512-tQ5a4Re2fHB2El1pQ+NDYgBnb4XX3RtaVBTiF+c5BO8HfwsRCNl4GrSv4qZvfJ4c6CYs5R7estKeTFBBR7bEzA==)",
+      "case_id": "controls",
+      "package": "idna",
+      "role": "control_baseline"
+    },
+    "controls/pypi/idna/3.8/idna-3.8-py3-none-any.whl": {
+      "sha256": "050b4e5baadcd44d760cedbd2b8e639f2ff89bbc7a5730fcc662954303377aac",
+      "size": 66894,
+      "imported_at": "2026-10-29T19:35:39Z",
+      "source": "pypi registry (integrity ok: sha512-cWryPwYwXK8Yh1k4VMxgNttx3pVyNeX9ryO5qG9E/wzoB2ln/C4aryqDfB6sAPeZ3iL6EmWt7pFxAiC48HC9jQ==)",
+      "case_id": "controls",
+      "package": "idna",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/idna/3.8/idna-3.8.tar.gz": {
+      "sha256": "d838c2c0ed6fced7693d5e8ab8e734d5f8fda53a039c0164afb0b82e771e3603",
+      "size": 189467,
+      "imported_at": "2026-10-29T19:35:39Z",
+      "source": "pypi registry (integrity ok: sha512-XqV6DiFiFyI3W4s7kIMcHjZ/c419ltJxQ5kNJe8m03S80waVanhevmKDRFZCw5uPZVq03ktAcFXjUNEQEqzbYg==)",
+      "case_id": "controls",
+      "package": "idna",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/packaging/24.0/packaging-24.0-py3-none-any.whl": {
+      "sha256": "2ddfb553fdf02fb784c234c7ba6ccc288296ceabec964ad2eae3777778130bc5",
+      "size": 53488,
+      "imported_at": "2026-10-29T19:35:39Z",
+      "source": "pypi registry (integrity ok: sha512-nSwxcBpNP+9VOSjABSikj54YVKtTM1KLUONYohTrqQAp1ofwObzaV2C2/fny3jvPN4SuIaY3TPKpeoRdM7Y2xg==)",
+      "case_id": "controls",
+      "package": "packaging",
+      "role": "control_baseline"
+    },
+    "controls/pypi/packaging/24.0/packaging-24.0.tar.gz": {
+      "sha256": "eb82c5e3e56209074766e6885bb04b8c38a0c015d0a30036ebe7ece34c9989e9",
+      "size": 147882,
+      "imported_at": "2026-10-29T19:35:39Z",
+      "source": "pypi registry (integrity ok: sha512-tq9wT5O8t2EaBusr+pTY3Eux5emJivfA64XmfPHr24WOJyyhgBm+TaqkOsP3Oxyy5pDYtQpCUjgKLcny0OA6WA==)",
+      "case_id": "controls",
+      "package": "packaging",
+      "role": "control_baseline"
+    },
+    "controls/pypi/packaging/24.1/packaging-24.1-py3-none-any.whl": {
+      "sha256": "5b8f2217dbdbd2f7f384c41c628544e6d52f2d0f53c6d0c3ea61aa5d1d7ff124",
+      "size": 53985,
+      "imported_at": "2026-10-29T19:35:39Z",
+      "source": "pypi registry (integrity ok: sha512-AgPsJVHEg2aWz6sLLJ//YDNS8D+jbnR24uHKfsV6OgwkvXkfzZLzQr+BfwiHhU2fBy4CccZD3ksxPYyVabqIEw==)",
+      "case_id": "controls",
+      "package": "packaging",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/packaging/24.1/packaging-24.1.tar.gz": {
+      "sha256": "026ed72c8ed3fcce5bf8950572258698927fd1dbda10a5e981cdf0ac37f4f002",
+      "size": 148788,
+      "imported_at": "2026-10-29T19:35:39Z",
+      "source": "pypi registry (integrity ok: sha512-+6i5TBeYw4DGryx/4hETf8xWabGvOw3lLWvLoFkH9bx0aT33QGdyE9bCMOjS20irnEuDCXUoE8Jc7ofxYi/Uqw==)",
+      "case_id": "controls",
+      "package": "packaging",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/psutil/5.9.8/psutil-5.9.8-cp27-cp27m-macosx_10_9_x86_64.whl": {
+      "sha256": "26bd09967ae00920df88e0352a91cff1a78f8d69b3ecabbfe733610c0af486c8",
+      "size": 248274,
+      "imported_at": "2026-10-29T19:35:28Z",
+      "source": "pypi registry (integrity ok: sha512-ojUtsz6el6tx6ewdcW1qsMktszpx3hL+D0eBYf6M/crIVVhe+DmU9kAxRzOuLGhLtxKURjnzO9nDgVex/ZMDXQ==)",
+      "case_id": "controls",
+      "package": "psutil",
+      "role": "control_baseline"
+    },
+    "controls/pypi/psutil/5.9.8/psutil-5.9.8.tar.gz": {
+      "sha256": "6be126e3225486dff286a8fb9a06246a5253f4c7c53b475ea5f5ac934e64194c",
+      "size": 503247,
+      "imported_at": "2026-10-29T19:35:28Z",
+      "source": "pypi registry (integrity ok: sha512-bd7tk3EZqTC7e5VW/zKfBU6UKbhFfJoV2ZyxBScSlxF6u6WHqXTQJ2C7i2skRzSXOmdr3/a1M6U85YeFjkjzNw==)",
+      "case_id": "controls",
+      "package": "psutil",
+      "role": "control_baseline"
+    },
+    "controls/pypi/psutil/6.0.0/psutil-6.0.0-cp27-cp27m-macosx_10_9_x86_64.whl": {
+      "sha256": "a021da3e881cd935e64a3d0a20983bda0bb4cf80e4f74fa9bfcb1bc5785360c6",
+      "size": 250527,
+      "imported_at": "2026-10-29T19:35:29Z",
+      "source": "pypi registry (integrity ok: sha512-99xAJdSdqLo8jxAgh5WfvYmOPAwVSme6iFzVQXxZO+QWptlVXO3HYkV3FB5unbVnEBqFm44xxYZmb1jNVRFmBw==)",
+      "case_id": "controls",
+      "package": "psutil",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/psutil/6.0.0/psutil-6.0.0.tar.gz": {
+      "sha256": "8faae4f310b6d969fa26ca0545338b21f73c6b15db7c4a8d934a5482faa818f2",
+      "size": 508067,
+      "imported_at": "2026-10-29T19:35:29Z",
+      "source": "pypi registry (integrity ok: sha512-eO8avhCcmFrT3Thl3ltKdoL7rQCF5cpbwfL5DwOFN3VVS2yBDNVFQ8t6Ejjv40Wz3Mn1GRJw4DvGovQIjdAHug==)",
+      "case_id": "controls",
+      "package": "psutil",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/pytest-cov/5.0.0/pytest-cov-5.0.0.tar.gz": {
+      "sha256": "5837b58e9f6ebd335b0f8060eecce69b662415b16dc503883a02f45dfeb14857",
+      "size": 63042,
+      "imported_at": "2026-10-29T19:35:37Z",
+      "source": "pypi registry (integrity ok: sha512-OERZyv24AHEbk1iZrMNxb1/LwotAvg4WjlgzNgOx3qR0u9epLwm2r74vncHOhZlminh8D5OITCY6+JT0QxGkpg==)",
+      "case_id": "controls",
+      "package": "pytest-cov",
+      "role": "control_baseline"
+    },
+    "controls/pypi/pytest-cov/5.0.0/pytest_cov-5.0.0-py3-none-any.whl": {
+      "sha256": "4f0764a1219df53214206bf1feea4633c3b558a2925c8b59f144f682861ce652",
+      "size": 21990,
+      "imported_at": "2026-10-29T19:35:37Z",
+      "source": "pypi registry (integrity ok: sha512-k9oAv199aO35dc+rQYVcbwXKPkeKcPpFWf3wk2KytAM1VTctPzeO7167GZgCHSaX9DZSF99aLM1JkOoxBxJN+A==)",
+      "case_id": "controls",
+      "package": "pytest-cov",
+      "role": "control_baseline"
+    },
+    "controls/pypi/pytest-cov/6.0.0/pytest-cov-6.0.0.tar.gz": {
+      "sha256": "fde0b595ca248bb8e2d76f020b465f3b107c9632e6a1d1705f17834c89dcadc0",
+      "size": 66945,
+      "imported_at": "2026-10-29T19:35:37Z",
+      "source": "pypi registry (integrity ok: sha512-KUegMkF9YIZ1lbtlYwlC/12KYVI69SmOPxaUILKIgvm0JW2JmAqcvojDT5t/p1n0T9ZNORrYbBSRpV+acCgr8A==)",
+      "case_id": "controls",
+      "package": "pytest-cov",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/pytest-cov/6.0.0/pytest_cov-6.0.0-py3-none-any.whl": {
+      "sha256": "eee6f1b9e61008bd34975a4d5bab25801eb31898b032dd55addc93e96fcaaa35",
+      "size": 22949,
+      "imported_at": "2026-10-29T19:35:37Z",
+      "source": "pypi registry (integrity ok: sha512-eH1AmnNtjCxmKIjEtPw/e2eg9GFm8j0fhKmFrzDU5pZzkRBXddfdgREL6cDHix3SjESMg22JT9rTvw1mO5XM3A==)",
+      "case_id": "controls",
+      "package": "pytest-cov",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/python-dateutil/2.8.2/python-dateutil-2.8.2.tar.gz": {
+      "sha256": "0123cacc1627ae19ddf3c27a5de5bd67ee4586fbdd6440d9748f8abb483d3e86",
+      "size": 357324,
+      "imported_at": "2026-10-29T19:35:40Z",
+      "source": "pypi registry (integrity ok: sha512-ZTiFjko+LR3hvyW22LJeOo0gv2D7heMtB6xJHJDOGT4mi7VkE3G4p5+w8DOhhLrJiWs7xkPBrKnunGR4KGrCDA==)",
+      "case_id": "controls",
+      "package": "python-dateutil",
+      "role": "control_baseline"
+    },
+    "controls/pypi/python-dateutil/2.8.2/python_dateutil-2.8.2-py2.py3-none-any.whl": {
+      "sha256": "961d03dc3453ebbc59dbdea9e4e11c5651520a876d0f4db161e8674aae935da9",
+      "size": 247702,
+      "imported_at": "2026-10-29T19:35:40Z",
+      "source": "pypi registry (integrity ok: sha512-qly/MswgRlqUpIthVuyH6/OgtUPBa2j6NG/ea0gby8B8NCm0FxvfzEXy7u+ZM+G7A7399FP0rtI3zIjMRSMXww==)",
+      "case_id": "controls",
+      "package": "python-dateutil",
+      "role": "control_baseline"
+    },
+    "controls/pypi/python-dateutil/2.9.0.post0/python-dateutil-2.9.0.post0.tar.gz": {
+      "sha256": "37dd54208da7e1cd875388217d5e00ebd4179249f90fb72437e91a35459a0ad3",
+      "size": 342432,
+      "imported_at": "2026-10-29T19:35:40Z",
+      "source": "pypi registry (integrity ok: sha512-92Ui3g/yFUcyfq9pZugKFcV/j5JYjVIOq9NUpzLlxLUdnDrF7/2eqm3UUdG84ymlSj9Ma/TxvQj/BrAwXJlOWg==)",
+      "case_id": "controls",
+      "package": "python-dateutil",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/python-dateutil/2.9.0.post0/python_dateutil-2.9.0.post0-py2.py3-none-any.whl": {
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427",
+      "size": 229892,
+      "imported_at": "2026-10-29T19:35:40Z",
+      "source": "pypi registry (integrity ok: sha512-xprK7qbDO0xQ+8acnsPomHD8VcNmjaB1ru82TV6cP52t5tGp+K+ISeemPrrUfA5ftmh2sZLR+T4Pj1wiNvbI3A==)",
+      "case_id": "controls",
+      "package": "python-dateutil",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/requests/2.31.0/requests-2.31.0-py3-none-any.whl": {
+      "sha256": "58cd2187c01e70e6e26505bca751777aa9f2ee0b7f4300988b709f44e013003f",
+      "size": 62574,
+      "imported_at": "2026-10-29T19:35:25Z",
+      "source": "pypi registry (integrity ok: sha512-t5Wrsmui8E8a/PsZbyH2OAFLJsgYb49IjxwtkejgIgli+9JZ28nDh1Ii60f8lcc/wGBqqmYCuevFJICcm6NQHw==)",
+      "case_id": "controls",
+      "package": "requests",
+      "role": "control_baseline"
+    },
+    "controls/pypi/requests/2.31.0/requests-2.31.0.tar.gz": {
+      "sha256": "942c5a758f98d790eaed1a29cb6eefc7ffb0d1cf7af05c3d2791656dbd6ad1e1",
+      "size": 110794,
+      "imported_at": "2026-10-29T19:35:24Z",
+      "source": "pypi registry (integrity ok: sha512-zlDWSXN1L0z398fJFAFmmFS1XGbXRlvqNol3L66Ka2Rs9nINhKKYS75v14/Iuc4Ko3fykfttfCDHwqS+gZOs3Q==)",
+      "case_id": "controls",
+      "package": "requests",
+      "role": "control_baseline"
+    },
+    "controls/pypi/requests/2.32.3/requests-2.32.3-py3-none-any.whl": {
+      "sha256": "70761cfe03c773ceb22aa2f671b4757976145175cdfca038c02654d061d6dcc6",
+      "size": 64928,
+      "imported_at": "2026-10-29T19:35:25Z",
+      "source": "pypi registry (integrity ok: sha512-z5EutcSt9q5KUSST7O+bo9ZVIJJbidk93Ac7R+bHzA7O7wrFNTlzkILaeTuEWyqo/LMogk1w9eu7GlEdV2myAQ==)",
+      "case_id": "controls",
+      "package": "requests",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/requests/2.32.3/requests-2.32.3.tar.gz": {
+      "sha256": "55365417734eb18255590a9ff9eb97e9e1da868d4ccd6402399eaf68af20a760",
+      "size": 131218,
+      "imported_at": "2026-10-29T19:35:25Z",
+      "source": "pypi registry (integrity ok: sha512-INQTWX/0gDpiFWraJe8uil7dDU2/fXnMf82I1Rp24Bmn2s9B18PVRjBvN8UG7eaPFrmv6lfJGNtk5wI4KxrkIA==)",
+      "case_id": "controls",
+      "package": "requests",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/setuptools/69.5.1/setuptools-69.5.1-py3-none-any.whl": {
+      "sha256": "c636ac361bc47580504644275c9ad802c50415c7522212252c033bd15f301f32",
+      "size": 894566,
+      "imported_at": "2026-10-29T19:35:27Z",
+      "source": "pypi registry (integrity ok: sha512-0hLt0hq5n1DC2vYIDGijzA7u1WbxDpH4V+fuuGUT8z6c3iW5ddsQMBEMOxcUz7/U08nik3tKX/K7iXHmBezuhQ==)",
+      "case_id": "controls",
+      "package": "setuptools",
+      "role": "control_baseline"
+    },
+    "controls/pypi/setuptools/69.5.1/setuptools-69.5.1.tar.gz": {
+      "sha256": "6c1fccdac05a97e598fb0ae3bbed5904ccb317337a51139dcd51453611bbb987",
+      "size": 2291314,
+      "imported_at": "2026-10-29T19:35:27Z",
+      "source": "pypi registry (integrity ok: sha512-gfSlGEl2oNSqBwJhu1ZFjFTsakeXhvpGnpjLM26aFpGyga53Gr5BvFOY+sFbLdA5wHzwFO4AVy9GkIzmgw/Lag==)",
+      "case_id": "controls",
+      "package": "setuptools",
+      "role": "control_baseline"
+    },
+    "controls/pypi/setuptools/70.0.0/setuptools-70.0.0-py3-none-any.whl": {
+      "sha256": "54faa7f2e8d2d11bcd2c07bed282eef1046b5c080d1c32add737d7b5817b1ad4",
+      "size": 863432,
+      "imported_at": "2026-10-29T19:35:28Z",
+      "source": "pypi registry (integrity ok: sha512-/eAaDB73fnqgVEZj9E03Na0RQwurV5BgJ+GiYMDY4NC4c/zvrvlWwdOZKHm1kIOEt1l0LktyaATULMaB2jdKew==)",
+      "case_id": "controls",
+      "package": "setuptools",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/setuptools/70.0.0/setuptools-70.0.0.tar.gz": {
+      "sha256": "f211a66637b8fa059bb28183da127d4e86396c991a942b028c6650d4319c3fd0",
+      "size": 2265182,
+      "imported_at": "2026-10-29T19:35:28Z",
+      "source": "pypi registry (integrity ok: sha512-E6WsCUARZdw20qNlwOojbAEVM3TAArBixLQDpTcVfOhlk4SOk+PCb1yB9Xg+Q+aqltgT+aOaVXMuo5Ed3Fwzeg==)",
+      "case_id": "controls",
+      "package": "setuptools",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/urllib3/2.2.2/urllib3-2.2.2-py3-none-any.whl": {
+      "sha256": "a448b2f64d686155468037e1ace9f2d2199776e17f0a46610480d311f73e3472",
+      "size": 121444,
+      "imported_at": "2026-10-29T19:35:26Z",
+      "source": "pypi registry (integrity ok: sha512-CHcTbXX4vX8++ANidUVot9J7nIuPMlqw7Zcdys9NGo+klkVfKPraem5bdZfwstLZQVY35OUEVQaPkE0n6dtg0w==)",
+      "case_id": "controls",
+      "package": "urllib3",
+      "role": "control_baseline"
+    },
+    "controls/pypi/urllib3/2.2.2/urllib3-2.2.2.tar.gz": {
+      "sha256": "dd505485549a7a552833da5e6063639d0d177c04f23bc3864e41e5dc5f612168",
+      "size": 292266,
+      "imported_at": "2026-10-29T19:35:25Z",
+      "source": "pypi registry (integrity ok: sha512-mGlbzzfncqEiDMBWeep5nYKgnHMRVxdmjJDauTd2kN0Jb2SNYKwHWaI89l8rG282PsaCb2adQpm/oKIDpF3ODw==)",
+      "case_id": "controls",
+      "package": "urllib3",
+      "role": "control_baseline"
+    },
+    "controls/pypi/urllib3/2.2.3/urllib3-2.2.3-py3-none-any.whl": {
+      "sha256": "ca899ca043dcb1bafa3e262d73aa25c465bfb49e0bd9dd5d59f1d0acba2f8fac",
+      "size": 126338,
+      "imported_at": "2026-10-29T19:35:26Z",
+      "source": "pypi registry (integrity ok: sha512-YPnroqT0CzVQvh1B5hphO0fohSNNug1xUOar5ot5HkjGap4/ijT8qhtLj4Dwgq9gclxn3cjAaD74bj9Vdw0mLQ==)",
+      "case_id": "controls",
+      "package": "urllib3",
+      "role": "control_upgrade"
+    },
+    "controls/pypi/urllib3/2.2.3/urllib3-2.2.3.tar.gz": {
+      "sha256": "e7d814a81dad81e6caf2ec9fdedb284ecc9c73076b62654547cc64ccdcae26e9",
+      "size": 300677,
+      "imported_at": "2026-10-29T19:35:26Z",
+      "source": "pypi registry (integrity ok: sha512-9GHMlZ1nW4sTwvQPSwIcqwHMs6UDMUP1w+rj/OdIYRWZTRmMeNue81P85HwXsl4OywEPvevBuHMdT9cIBUs5zA==)",
+      "case_id": "controls",
+      "package": "urllib3",
+      "role": "control_upgrade"
+    }
+  },
+  "metadata_snapshots": {
+    "npm:axios": {
+      "captured_at": "2026-10-29T19:33:34Z",
+      "status": "available",
+      "versions_listed": {
+        "1.6.8": true,
+        "1.7.2": true
+      }
+    },
+    "npm:chalk": {
+      "captured_at": "2026-10-29T19:33:36Z",
+      "status": "available",
+      "versions_listed": {
+        "4.1.2": true,
+        "5.0.0": true
+      }
+    },
+    "npm:commander": {
+      "captured_at": "2026-10-29T19:33:37Z",
+      "status": "available",
+      "versions_listed": {
+        "11.0.0": true,
+        "11.1.0": true
+      }
+    },
+    "npm:cross-spawn": {
+      "captured_at": "2026-10-29T19:33:38Z",
+      "status": "available",
+      "versions_listed": {
+        "7.0.3": true,
+        "7.0.5": true
+      }
+    },
+    "npm:debug": {
+      "captured_at": "2026-10-29T19:33:40Z",
+      "status": "available",
+      "versions_listed": {
+        "4.3.4": true,
+        "4.3.5": true
+      }
+    },
+    "npm:dotenv": {
+      "captured_at": "2026-10-29T19:33:41Z",
+      "status": "available",
+      "versions_listed": {
+        "16.0.3": true,
+        "16.3.1": true
+      }
+    },
+    "npm:esbuild": {
+      "captured_at": "2026-10-29T19:33:42Z",
+      "status": "available",
+      "versions_listed": {
+        "0.19.11": true,
+        "0.19.12": true
+      }
+    },
+    "npm:event-stream": {
+      "captured_at": "2026-10-29T19:33:45Z",
+      "status": "available",
+      "versions_listed": {
+        "3.3.5": true,
+        "3.3.6": false
+      }
+    },
+    "npm:express": {
+      "captured_at": "2026-10-29T19:33:45Z",
+      "status": "available",
+      "versions_listed": {
+        "4.18.2": true,
+        "4.19.2": true
+      }
+    },
+    "npm:flatmap-stream": {
+      "captured_at": "2026-10-29T19:33:46Z",
+      "status": "available",
+      "versions_listed": {
+        "0.1.0": false,
+        "0.1.1": false
+      }
+    },
+    "npm:glob": {
+      "captured_at": "2026-10-29T19:33:47Z",
+      "status": "available",
+      "versions_listed": {
+        "10.3.10": true,
+        "10.3.12": true
+      }
+    },
+    "npm:lodash": {
+      "captured_at": "2026-10-29T19:33:49Z",
+      "status": "available",
+      "versions_listed": {
+        "4.17.20": true,
+        "4.17.21": true
+      }
+    },
+    "npm:minimist": {
+      "captured_at": "2026-10-29T19:33:50Z",
+      "status": "available",
+      "versions_listed": {
+        "1.2.7": true,
+        "1.2.8": true
+      }
+    },
+    "npm:node-fetch": {
+      "captured_at": "2026-10-29T19:33:50Z",
+      "status": "available",
+      "versions_listed": {
+        "2.6.12": true,
+        "2.6.13": true
+      }
+    },
+    "npm:node-ipc": {
+      "captured_at": "2026-10-29T19:33:52Z",
+      "status": "available",
+      "versions_listed": {
+        "10.1.0": true,
+        "10.1.1": false,
+        "9.2.1": true,
+        "9.2.2": false
+      }
+    },
+    "npm:rimraf": {
+      "captured_at": "2026-10-29T19:33:53Z",
+      "status": "available",
+      "versions_listed": {
+        "3.0.1": true,
+        "3.0.2": true
+      }
+    },
+    "npm:semver": {
+      "captured_at": "2026-10-29T19:33:55Z",
+      "status": "available",
+      "versions_listed": {
+        "7.5.4": true,
+        "7.6.0": true
+      }
+    },
+    "npm:uuid": {
+      "captured_at": "2026-10-29T19:33:56Z",
+      "status": "available",
+      "versions_listed": {
+        "9.0.0": true,
+        "9.0.1": true
+      }
+    },
+    "npm:ws": {
+      "captured_at": "2026-10-29T19:33:58Z",
+      "status": "available",
+      "versions_listed": {
+        "8.17.0": true,
+        "8.17.1": true
+      }
+    },
+    "pypi:Django": {
+      "captured_at": "2026-10-29T19:34:06Z",
+      "status": "available",
+      "versions_listed": {
+        "4.2.15": true,
+        "4.2.16": true
+      }
+    },
+    "pypi:certifi": {
+      "captured_at": "2026-10-29T19:34:11Z",
+      "status": "available",
+      "versions_listed": {
+        "2024.7.4": true,
+        "2024.8.30": true
+      }
+    },
+    "pypi:charset-normalizer": {
+      "captured_at": "2026-10-29T19:34:17Z",
+      "status": "available",
+      "versions_listed": {
+        "3.3.2": true,
+        "3.4.0": true
+      }
+    },
+    "pypi:click": {
+      "captured_at": "2026-10-29T19:34:22Z",
+      "status": "available",
+      "versions_listed": {
+        "8.1.7": true,
+        "8.1.8": true
+      }
+    },
+    "pypi:ctx": {
+      "captured_at": "2026-10-29T19:34:23Z",
+      "status": "unavailable: not_found"
+    },
+    "pypi:idna": {
+      "captured_at": "2026-10-29T19:34:28Z",
+      "status": "available",
+      "versions_listed": {
+        "3.7": true,
+        "3.8": true
+      }
+    },
+    "pypi:packaging": {
+      "captured_at": "2026-10-29T19:34:33Z",
+      "status": "available",
+      "versions_listed": {
+        "24.0": true,
+        "24.1": true
+      }
+    },
+    "pypi:psutil": {
+      "captured_at": "2026-10-29T19:34:38Z",
+      "status": "available",
+      "versions_listed": {
+        "5.9.8": true,
+        "6.0.0": true
+      }
+    },
+    "pypi:pytest-cov": {
+      "captured_at": "2026-10-29T19:34:43Z",
+      "status": "available",
+      "versions_listed": {
+        "5.0.0": true,
+        "6.0.0": true
+      }
+    },
+    "pypi:python-dateutil": {
+      "captured_at": "2026-10-29T19:34:48Z",
+      "status": "available",
+      "versions_listed": {
+        "2.8.2": true,
+        "2.9.0.post0": true
+      }
+    },
+    "pypi:requests": {
+      "captured_at": "2026-10-29T19:34:52Z",
+      "status": "available",
+      "versions_listed": {
+        "2.31.0": true,
+        "2.32.3": true
+      }
+    },
+    "pypi:setuptools": {
+      "captured_at": "2026-10-29T19:34:58Z",
+      "status": "available",
+      "versions_listed": {
+        "69.5.1": true,
+        "70.0.0": true
+      }
+    },
+    "pypi:ultralytics": {
+      "captured_at": "2026-10-29T19:35:04Z",
+      "status": "available",
+      "versions_listed": {
+        "8.3.40": true,
+        "8.3.41": false
+      }
+    },
+    "pypi:urllib3": {
+      "captured_at": "2026-10-29T19:35:08Z",
+      "status": "available",
+      "versions_listed": {
+        "2.2.2": true,
+        "2.2.3": true
+      }
+    }
+  }
+}

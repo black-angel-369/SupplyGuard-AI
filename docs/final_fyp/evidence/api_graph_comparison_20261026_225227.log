@@ -1,0 +1,24 @@
+=================================================================
+SUPPLYGUARD — EXACT API GRAPH COMPARISON
+=================================================================
+[PASS] Input file hashes verified.
+
+===== EXACT GRAPH COMPARISON =====
+Expected nodes     : 82
+API nodes          : 82
+Expected edges     : 143
+API edges          : 143
+Missing nodes      : 0
+Extra nodes        : 0
+Missing edges      : 0
+Extra edges        : 0
+Node metrics tested: 82
+Unresolved dependencies: 0
+Total mismatches   : 0
+Status             : PASS
+
+Report saved:
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\api_graph_comparison_20261026_225242_824658.json
+
+Report SHA-256:
+99c9dd41567a5ae72b89933b9c2cc2b67a00e5fc0b3a3c4a0ed8d91c1b01dfdb

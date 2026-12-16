@@ -1,0 +1,15 @@
+{
+  "format": "compact",
+  "ecosystem": "pypi",
+  "note": "Earlier releases shipped wheels; the installed release is sdist-only (build code runs at install).",
+  "name": "wheelypkg",
+  "series": [
+    {"count": 6, "start": "2022-01-01T00:00:00Z", "interval_days": 45, "version": "1.{i}.0",
+     "files": ["wheel", "sdist"], "provenance": false, "requires": {},
+     "repository": "https://github.com/wheely/wheelypkg"}
+  ],
+  "versions": [
+    {"version": "1.6.0", "time": "2022-10-01T00:00:00Z", "files": ["sdist"], "provenance": false, "requires": {},
+     "repository": "https://github.com/wheely/wheelypkg"}
+  ]
+}

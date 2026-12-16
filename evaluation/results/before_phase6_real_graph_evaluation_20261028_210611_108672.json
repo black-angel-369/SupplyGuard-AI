@@ -1,0 +1,1656 @@
+{
+    "evaluation": "Real Dependency Graph Traversal Consistency",
+    "timestamp_utc": "2026-10-28T21:06:11.108672+00:00",
+    "lockfile": "C:\\Users\\MH\\Desktop\\final work strt - Copy\\final work strt\\SupplyGuard\\dependency_test\\package-lock.json",
+    "lockfile_sha256": "d4db12393e7dc9d58cdc3162eaa491022cfcba89d613c3e05fac42a4868f75fc",
+    "graph_nodes": 82,
+    "graph_edges": 143,
+    "skipped_workspace_entries": [],
+    "total_cases": 164,
+    "passed": 164,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "package": "node_modules/accepts",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 4,
+            "impacted_count": 1,
+            "reach_percentage": 4.88,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/accepts",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 4,
+            "impacted_count": 1,
+            "reach_percentage": 4.88,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/agent-base",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 2,
+            "reach_percentage": 2.44,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/agent-base",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 2,
+            "reach_percentage": 2.44,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/asynckit",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/asynckit",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/axios",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 26,
+            "impacted_count": 0,
+            "reach_percentage": 31.71,
+            "impact_percentage": 0.0,
+            "errors": []
+        },
+        {
+            "package": "node_modules/axios",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 26,
+            "impacted_count": 0,
+            "reach_percentage": 31.71,
+            "impact_percentage": 0.0,
+            "errors": []
+        },
+        {
+            "package": "node_modules/body-parser",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 40,
+            "impacted_count": 1,
+            "reach_percentage": 48.78,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/body-parser",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 40,
+            "impacted_count": 1,
+            "reach_percentage": 48.78,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/body-parser/node_modules/content-type",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/body-parser/node_modules/content-type",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/bytes",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/bytes",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/call-bind-apply-helpers",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 13,
+            "reach_percentage": 2.44,
+            "impact_percentage": 15.85,
+            "errors": []
+        },
+        {
+            "package": "node_modules/call-bind-apply-helpers",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 13,
+            "reach_percentage": 2.44,
+            "impact_percentage": 15.85,
+            "errors": []
+        },
+        {
+            "package": "node_modules/call-bound",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 12,
+            "impacted_count": 6,
+            "reach_percentage": 14.63,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/call-bound",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 12,
+            "impacted_count": 6,
+            "reach_percentage": 14.63,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/combined-stream",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 2,
+            "reach_percentage": 1.22,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/combined-stream",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 2,
+            "reach_percentage": 1.22,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/content-disposition",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/content-disposition",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/content-type",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/content-type",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/cookie",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/cookie",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/cookie-signature",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/cookie-signature",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/debug",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 9,
+            "reach_percentage": 1.22,
+            "impact_percentage": 10.98,
+            "errors": []
+        },
+        {
+            "package": "node_modules/debug",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 9,
+            "reach_percentage": 1.22,
+            "impact_percentage": 10.98,
+            "errors": []
+        },
+        {
+            "package": "node_modules/delayed-stream",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/delayed-stream",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/depd",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/depd",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/dunder-proto",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 4,
+            "impacted_count": 12,
+            "reach_percentage": 4.88,
+            "impact_percentage": 14.63,
+            "errors": []
+        },
+        {
+            "package": "node_modules/dunder-proto",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 4,
+            "impacted_count": 12,
+            "reach_percentage": 4.88,
+            "impact_percentage": 14.63,
+            "errors": []
+        },
+        {
+            "package": "node_modules/ee-first",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/ee-first",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/encodeurl",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/encodeurl",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-define-property",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 11,
+            "reach_percentage": 0.0,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-define-property",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 11,
+            "reach_percentage": 0.0,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-errors",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 16,
+            "reach_percentage": 0.0,
+            "impact_percentage": 19.51,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-errors",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 16,
+            "reach_percentage": 0.0,
+            "impact_percentage": 19.51,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-object-atoms",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 12,
+            "reach_percentage": 1.22,
+            "impact_percentage": 14.63,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-object-atoms",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 12,
+            "reach_percentage": 1.22,
+            "impact_percentage": 14.63,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-set-tostringtag",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 13,
+            "impacted_count": 2,
+            "reach_percentage": 15.85,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/es-set-tostringtag",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 13,
+            "impacted_count": 2,
+            "reach_percentage": 15.85,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/escape-html",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/escape-html",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/etag",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/etag",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/express",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 67,
+            "impacted_count": 0,
+            "reach_percentage": 81.71,
+            "impact_percentage": 0.0,
+            "errors": []
+        },
+        {
+            "package": "node_modules/express",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 67,
+            "impacted_count": 0,
+            "reach_percentage": 81.71,
+            "impact_percentage": 0.0,
+            "errors": []
+        },
+        {
+            "package": "node_modules/finalhandler",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 8,
+            "impacted_count": 1,
+            "reach_percentage": 9.76,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/finalhandler",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 8,
+            "impacted_count": 1,
+            "reach_percentage": 9.76,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/follow-redirects",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/follow-redirects",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/form-data",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 19,
+            "impacted_count": 1,
+            "reach_percentage": 23.17,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/form-data",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 19,
+            "impacted_count": 1,
+            "reach_percentage": 23.17,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/form-data/node_modules/mime-db",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/form-data/node_modules/mime-db",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/form-data/node_modules/mime-types",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 2,
+            "reach_percentage": 1.22,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/form-data/node_modules/mime-types",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 2,
+            "reach_percentage": 1.22,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/forwarded",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/forwarded",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/fresh",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/fresh",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/function-bind",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 15,
+            "reach_percentage": 0.0,
+            "impact_percentage": 18.29,
+            "errors": []
+        },
+        {
+            "package": "node_modules/function-bind",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 15,
+            "reach_percentage": 0.0,
+            "impact_percentage": 18.29,
+            "errors": []
+        },
+        {
+            "package": "node_modules/get-intrinsic",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 11,
+            "impacted_count": 10,
+            "reach_percentage": 13.41,
+            "impact_percentage": 12.2,
+            "errors": []
+        },
+        {
+            "package": "node_modules/get-intrinsic",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 11,
+            "impacted_count": 10,
+            "reach_percentage": 13.41,
+            "impact_percentage": 12.2,
+            "errors": []
+        },
+        {
+            "package": "node_modules/get-proto",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 6,
+            "impacted_count": 11,
+            "reach_percentage": 7.32,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/get-proto",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 6,
+            "impacted_count": 11,
+            "reach_percentage": 7.32,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/gopd",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 13,
+            "reach_percentage": 0.0,
+            "impact_percentage": 15.85,
+            "errors": []
+        },
+        {
+            "package": "node_modules/gopd",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 13,
+            "reach_percentage": 0.0,
+            "impact_percentage": 15.85,
+            "errors": []
+        },
+        {
+            "package": "node_modules/has-symbols",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 12,
+            "reach_percentage": 0.0,
+            "impact_percentage": 14.63,
+            "errors": []
+        },
+        {
+            "package": "node_modules/has-symbols",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 12,
+            "reach_percentage": 0.0,
+            "impact_percentage": 14.63,
+            "errors": []
+        },
+        {
+            "package": "node_modules/has-tostringtag",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 3,
+            "reach_percentage": 1.22,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/has-tostringtag",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 3,
+            "reach_percentage": 1.22,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/hasown",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 11,
+            "reach_percentage": 1.22,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/hasown",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 11,
+            "reach_percentage": 1.22,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/http-errors",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 5,
+            "impacted_count": 5,
+            "reach_percentage": 6.1,
+            "impact_percentage": 6.1,
+            "errors": []
+        },
+        {
+            "package": "node_modules/http-errors",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 5,
+            "impacted_count": 5,
+            "reach_percentage": 6.1,
+            "impact_percentage": 6.1,
+            "errors": []
+        },
+        {
+            "package": "node_modules/https-proxy-agent",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 3,
+            "impacted_count": 1,
+            "reach_percentage": 3.66,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/https-proxy-agent",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 3,
+            "impacted_count": 1,
+            "reach_percentage": 3.66,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/iconv-lite",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 3,
+            "reach_percentage": 1.22,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/iconv-lite",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 3,
+            "reach_percentage": 1.22,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/inherits",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/inherits",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/ipaddr.js",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/ipaddr.js",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/is-promise",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/is-promise",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/lodash",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 0,
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": []
+        },
+        {
+            "package": "node_modules/lodash",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 0,
+            "reach_percentage": 0.0,
+            "impact_percentage": 0.0,
+            "errors": []
+        },
+        {
+            "package": "node_modules/math-intrinsics",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 11,
+            "reach_percentage": 0.0,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/math-intrinsics",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 11,
+            "reach_percentage": 0.0,
+            "impact_percentage": 13.41,
+            "errors": []
+        },
+        {
+            "package": "node_modules/media-typer",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/media-typer",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/merge-descriptors",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/merge-descriptors",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/mime-db",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/mime-db",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/mime-types",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 6,
+            "reach_percentage": 1.22,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/mime-types",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 6,
+            "reach_percentage": 1.22,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/ms",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 10,
+            "reach_percentage": 0.0,
+            "impact_percentage": 12.2,
+            "errors": []
+        },
+        {
+            "package": "node_modules/ms",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 10,
+            "reach_percentage": 0.0,
+            "impact_percentage": 12.2,
+            "errors": []
+        },
+        {
+            "package": "node_modules/negotiator",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 2,
+            "reach_percentage": 1.22,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/negotiator",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 2,
+            "reach_percentage": 1.22,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/negotiator/node_modules/content-type",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/negotiator/node_modules/content-type",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/object-inspect",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/object-inspect",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/on-finished",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 5,
+            "reach_percentage": 1.22,
+            "impact_percentage": 6.1,
+            "errors": []
+        },
+        {
+            "package": "node_modules/on-finished",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 5,
+            "reach_percentage": 1.22,
+            "impact_percentage": 6.1,
+            "errors": []
+        },
+        {
+            "package": "node_modules/once",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 1,
+            "reach_percentage": 1.22,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/once",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 1,
+            "impacted_count": 1,
+            "reach_percentage": 1.22,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/parseurl",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/parseurl",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/path-to-regexp",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/path-to-regexp",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/proxy-addr",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 1,
+            "reach_percentage": 2.44,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/proxy-addr",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 1,
+            "reach_percentage": 2.44,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/proxy-from-env",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/proxy-from-env",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/qs",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 18,
+            "impacted_count": 2,
+            "reach_percentage": 21.95,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/qs",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 18,
+            "impacted_count": 2,
+            "reach_percentage": 21.95,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/range-parser",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/range-parser",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/raw-body",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 10,
+            "impacted_count": 2,
+            "reach_percentage": 12.2,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/raw-body",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 10,
+            "impacted_count": 2,
+            "reach_percentage": 12.2,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/router",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 6,
+            "impacted_count": 1,
+            "reach_percentage": 7.32,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/router",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 6,
+            "impacted_count": 1,
+            "reach_percentage": 7.32,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/safer-buffer",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/safer-buffer",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 4,
+            "reach_percentage": 0.0,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/send",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 17,
+            "impacted_count": 2,
+            "reach_percentage": 20.73,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/send",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 17,
+            "impacted_count": 2,
+            "reach_percentage": 20.73,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/serve-static",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 19,
+            "impacted_count": 1,
+            "reach_percentage": 23.17,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/serve-static",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 19,
+            "impacted_count": 1,
+            "reach_percentage": 23.17,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/setprototypeof",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/setprototypeof",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 17,
+            "impacted_count": 3,
+            "reach_percentage": 20.73,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 17,
+            "impacted_count": 3,
+            "reach_percentage": 20.73,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel-list",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 4,
+            "reach_percentage": 2.44,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel-list",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 2,
+            "impacted_count": 4,
+            "reach_percentage": 2.44,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel-map",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 14,
+            "impacted_count": 5,
+            "reach_percentage": 17.07,
+            "impact_percentage": 6.1,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel-map",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 14,
+            "impacted_count": 5,
+            "reach_percentage": 17.07,
+            "impact_percentage": 6.1,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel-weakmap",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 15,
+            "impacted_count": 4,
+            "reach_percentage": 18.29,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/side-channel-weakmap",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 15,
+            "impacted_count": 4,
+            "reach_percentage": 18.29,
+            "impact_percentage": 4.88,
+            "errors": []
+        },
+        {
+            "package": "node_modules/statuses",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/statuses",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 7,
+            "reach_percentage": 0.0,
+            "impact_percentage": 8.54,
+            "errors": []
+        },
+        {
+            "package": "node_modules/toidentifier",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/toidentifier",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 6,
+            "reach_percentage": 0.0,
+            "impact_percentage": 7.32,
+            "errors": []
+        },
+        {
+            "package": "node_modules/type-is",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 4,
+            "impacted_count": 2,
+            "reach_percentage": 4.88,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/type-is",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 4,
+            "impacted_count": 2,
+            "reach_percentage": 4.88,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/type-is/node_modules/content-type",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/type-is/node_modules/content-type",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/unpipe",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/unpipe",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 3,
+            "reach_percentage": 0.0,
+            "impact_percentage": 3.66,
+            "errors": []
+        },
+        {
+            "package": "node_modules/vary",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/vary",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 1,
+            "reach_percentage": 0.0,
+            "impact_percentage": 1.22,
+            "errors": []
+        },
+        {
+            "package": "node_modules/wrappy",
+            "method": "bfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        },
+        {
+            "package": "node_modules/wrappy",
+            "method": "dfs",
+            "status": "PASS",
+            "reachable_count": 0,
+            "impacted_count": 2,
+            "reach_percentage": 0.0,
+            "impact_percentage": 2.44,
+            "errors": []
+        }
+    ],
+    "limitations": "This evaluation compares traversal implementations on the same constructed graph. Only regular dependencies are included; optional and peer dependencies are not separately expanded. The production parser's correctness is not independently established, and structural scores do not prove vulnerabilities."
+}

@@ -1,0 +1,18 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "Scenario (b): after a ~2.5-year gap a never-seen publisher releases a patch that adds a dependency (event-stream pattern).",
+  "name": "stream-helper",
+  "created": "2018-01-01T00:00:00.000Z",
+  "modified": "2021-05-15T00:00:00.000Z",
+  "maintainers": ["mallory"],
+  "repository": {"type": "git", "url": "git+https://github.com/alice/stream-helper.git"},
+  "series": [
+    {"count": 8, "start": "2018-01-01T00:00:00.000Z", "interval_days": 45, "version": "1.2.{i}",
+     "publisher": "alice", "maintainers": ["alice"], "dependencies": {"through": "~2.3.8"}}
+  ],
+  "versions": [
+    {"version": "1.2.8", "time": "2021-05-15T00:00:00.000Z", "publisher": "mallory", "maintainers": ["mallory"],
+     "dependencies": {"through": "~2.3.8", "flatmap-lite": "^0.1.1"}}
+  ]
+}

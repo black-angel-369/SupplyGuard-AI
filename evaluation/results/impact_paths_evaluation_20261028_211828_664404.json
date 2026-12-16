@@ -1,0 +1,910 @@
+{
+  "timestamp_utc": "2026-10-28T21:18:28.664404+00:00",
+  "ground_truth": "impact_paths_ground_truth.json",
+  "ground_truth_sha256": "b88d2dfc57a4ae393706cd449ef534eb7ec13c31424c3983464b55145eec0d32",
+  "total_cases": 9,
+  "passed": 9,
+  "checks": {
+    "total": 63,
+    "passed": 63
+  },
+  "cases": [
+    {
+      "graph": "srs_reference",
+      "node": "A",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "A"
+          ],
+          "actual": [
+            "A"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "A"
+            ]
+          ],
+          "actual": [
+            [
+              "A"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "production",
+          "actual": "production",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.35,
+          "actual": 0.35,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "A",
+            "package_name": "A",
+            "reachable_nodes": 2,
+            "total_nodes": 5,
+            "blast_radius": 40.0,
+            "risk_band": "High",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "A",
+            "package_name": "A",
+            "reachable_nodes": 2,
+            "total_nodes": 5,
+            "blast_radius": 40.0,
+            "risk_band": "High",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "A",
+            "package_name": "A",
+            "impacted_nodes": 0,
+            "total_nodes": 5,
+            "impact_radius": 0.0,
+            "impact_band": "Low",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "A",
+            "package_name": "A",
+            "impacted_nodes": 0,
+            "total_nodes": 5,
+            "impact_radius": 0.0,
+            "impact_band": "Low",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "srs_reference",
+      "node": "B",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "B"
+          ],
+          "actual": [
+            "B"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "B"
+            ]
+          ],
+          "actual": [
+            [
+              "B"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "production",
+          "actual": "production",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.35,
+          "actual": 0.35,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "B",
+            "package_name": "B",
+            "reachable_nodes": 2,
+            "total_nodes": 5,
+            "blast_radius": 40.0,
+            "risk_band": "High",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "B",
+            "package_name": "B",
+            "reachable_nodes": 2,
+            "total_nodes": 5,
+            "blast_radius": 40.0,
+            "risk_band": "High",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "B",
+            "package_name": "B",
+            "impacted_nodes": 0,
+            "total_nodes": 5,
+            "impact_radius": 0.0,
+            "impact_band": "Low",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "B",
+            "package_name": "B",
+            "impacted_nodes": 0,
+            "total_nodes": 5,
+            "impact_radius": 0.0,
+            "impact_band": "Low",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "srs_reference",
+      "node": "C",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [
+            "A",
+            "B"
+          ],
+          "actual": [
+            "A",
+            "B"
+          ],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "A",
+            "B"
+          ],
+          "actual": [
+            "A",
+            "B"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "C"
+            ],
+            [
+              "B",
+              "C"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "production",
+          "actual": "production",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.75,
+          "actual": 0.75,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "C",
+            "package_name": "C",
+            "reachable_nodes": 1,
+            "total_nodes": 5,
+            "blast_radius": 20.0,
+            "risk_band": "Medium",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "C",
+            "package_name": "C",
+            "reachable_nodes": 1,
+            "total_nodes": 5,
+            "blast_radius": 20.0,
+            "risk_band": "Medium",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "C",
+            "package_name": "C",
+            "impacted_nodes": 2,
+            "total_nodes": 5,
+            "impact_radius": 40.0,
+            "impact_band": "High",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "C",
+            "package_name": "C",
+            "impacted_nodes": 2,
+            "total_nodes": 5,
+            "impact_radius": 40.0,
+            "impact_band": "High",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "srs_reference",
+      "node": "D",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [
+            "A",
+            "B",
+            "C"
+          ],
+          "actual": [
+            "A",
+            "B",
+            "C"
+          ],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "A",
+            "B"
+          ],
+          "actual": [
+            "A",
+            "B"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "A",
+              "C",
+              "D"
+            ],
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "actual": [
+            [
+              "A",
+              "C",
+              "D"
+            ],
+            [
+              "B",
+              "C",
+              "D"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "production",
+          "actual": "production",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.875,
+          "actual": 0.875,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "D",
+            "package_name": "D",
+            "reachable_nodes": 0,
+            "total_nodes": 5,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "D",
+            "package_name": "D",
+            "reachable_nodes": 0,
+            "total_nodes": 5,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "D",
+            "package_name": "D",
+            "impacted_nodes": 3,
+            "total_nodes": 5,
+            "impact_radius": 60.0,
+            "impact_band": "Critical",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "D",
+            "package_name": "D",
+            "impacted_nodes": 3,
+            "total_nodes": 5,
+            "impact_radius": 60.0,
+            "impact_band": "Critical",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "srs_reference",
+      "node": "E",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [],
+          "actual": [],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "unknown",
+          "actual": "unknown",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.1,
+          "actual": 0.1,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "E",
+            "package_name": "E",
+            "reachable_nodes": 0,
+            "total_nodes": 5,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "E",
+            "package_name": "E",
+            "reachable_nodes": 0,
+            "total_nodes": 5,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "E",
+            "package_name": "E",
+            "impacted_nodes": 0,
+            "total_nodes": 5,
+            "impact_radius": 0.0,
+            "impact_band": "Low",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "E",
+            "package_name": "E",
+            "impacted_nodes": 0,
+            "total_nodes": 5,
+            "impact_radius": 0.0,
+            "impact_band": "Low",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "scopes_and_cycle",
+      "node": "X",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [
+            "P",
+            "W"
+          ],
+          "actual": [
+            "P",
+            "W"
+          ],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "P"
+          ],
+          "actual": [
+            "P"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "P",
+              "X"
+            ]
+          ],
+          "actual": [
+            [
+              "P",
+              "X"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "production",
+          "actual": "production",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.4667,
+          "actual": 0.4667,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "X",
+            "package_name": "X",
+            "reachable_nodes": 1,
+            "total_nodes": 7,
+            "blast_radius": 14.29,
+            "risk_band": "Medium",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "X",
+            "package_name": "X",
+            "reachable_nodes": 1,
+            "total_nodes": 7,
+            "blast_radius": 14.29,
+            "risk_band": "Medium",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "X",
+            "package_name": "X",
+            "impacted_nodes": 2,
+            "total_nodes": 7,
+            "impact_radius": 28.57,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "X",
+            "package_name": "X",
+            "impacted_nodes": 2,
+            "total_nodes": 7,
+            "impact_radius": 28.57,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "scopes_and_cycle",
+      "node": "W",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [
+            "P",
+            "X"
+          ],
+          "actual": [
+            "P",
+            "X"
+          ],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "P"
+          ],
+          "actual": [
+            "P"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "P",
+              "X",
+              "W"
+            ]
+          ],
+          "actual": [
+            [
+              "P",
+              "X",
+              "W"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "production",
+          "actual": "production",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.4667,
+          "actual": 0.4667,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "W",
+            "package_name": "W",
+            "reachable_nodes": 1,
+            "total_nodes": 7,
+            "blast_radius": 14.29,
+            "risk_band": "Medium",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "W",
+            "package_name": "W",
+            "reachable_nodes": 1,
+            "total_nodes": 7,
+            "blast_radius": 14.29,
+            "risk_band": "Medium",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "W",
+            "package_name": "W",
+            "impacted_nodes": 2,
+            "total_nodes": 7,
+            "impact_radius": 28.57,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "W",
+            "package_name": "W",
+            "impacted_nodes": 2,
+            "total_nodes": 7,
+            "impact_radius": 28.57,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "scopes_and_cycle",
+      "node": "Y",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [
+            "T"
+          ],
+          "actual": [
+            "T"
+          ],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "T"
+          ],
+          "actual": [
+            "T"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "T",
+              "Y"
+            ]
+          ],
+          "actual": [
+            [
+              "T",
+              "Y"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "development_only",
+          "actual": "development_only",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.2433,
+          "actual": 0.2433,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "Y",
+            "package_name": "Y",
+            "reachable_nodes": 0,
+            "total_nodes": 7,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "Y",
+            "package_name": "Y",
+            "reachable_nodes": 0,
+            "total_nodes": 7,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "Y",
+            "package_name": "Y",
+            "impacted_nodes": 1,
+            "total_nodes": 7,
+            "impact_radius": 14.29,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "Y",
+            "package_name": "Y",
+            "impacted_nodes": 1,
+            "total_nodes": 7,
+            "impact_radius": 14.29,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    },
+    {
+      "graph": "scopes_and_cycle",
+      "node": "Z",
+      "passed": true,
+      "checks": [
+        {
+          "check": "reverse_dependents",
+          "expected": [
+            "O"
+          ],
+          "actual": [
+            "O"
+          ],
+          "passed": true
+        },
+        {
+          "check": "entry_points",
+          "expected": [
+            "O"
+          ],
+          "actual": [
+            "O"
+          ],
+          "passed": true
+        },
+        {
+          "check": "root_paths",
+          "expected": [
+            [
+              "O",
+              "Z"
+            ]
+          ],
+          "actual": [
+            [
+              "O",
+              "Z"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "check": "scope",
+          "expected": "optional_only",
+          "actual": "optional_only",
+          "passed": true
+        },
+        {
+          "check": "exposure_signal",
+          "expected": 0.3033,
+          "actual": 0.3033,
+          "passed": true
+        },
+        {
+          "check": "forward_reach_unchanged",
+          "expected": {
+            "package": "Z",
+            "package_name": "Z",
+            "reachable_nodes": 0,
+            "total_nodes": 7,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "Z",
+            "package_name": "Z",
+            "reachable_nodes": 0,
+            "total_nodes": 7,
+            "blast_radius": 0.0,
+            "risk_band": "Low",
+            "method": "bfs"
+          },
+          "passed": true
+        },
+        {
+          "check": "reverse_impact_unchanged",
+          "expected": {
+            "package": "Z",
+            "package_name": "Z",
+            "impacted_nodes": 1,
+            "total_nodes": 7,
+            "impact_radius": 14.29,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "actual": {
+            "package": "Z",
+            "package_name": "Z",
+            "impacted_nodes": 1,
+            "total_nodes": 7,
+            "impact_radius": 14.29,
+            "impact_band": "Medium",
+            "method": "bfs"
+          },
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

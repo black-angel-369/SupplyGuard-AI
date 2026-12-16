@@ -1,0 +1,22 @@
+{
+    "evaluation": "Production API vs Independent Graph Reconstruction",
+    "timestamp_utc": "2026-09-22T18:10:42.581766+00:00",
+    "lockfile_sha256": "d4db12393e7dc9d58cdc3162eaa491022cfcba89d613c3e05fac42a4868f75fc",
+    "api_response_sha256": "bc85b3ff1090d737c1d7c7e55c74eab8763b23ab4ee5768ec3850f97c3ca125c",
+    "expected_nodes": 82,
+    "api_nodes": 82,
+    "expected_edges": 143,
+    "api_edges": 143,
+    "missing_nodes": [],
+    "extra_nodes": [],
+    "missing_edges": [],
+    "extra_edges": [],
+    "node_metrics_checked": 82,
+    "skipped_entries": [
+        ""
+    ],
+    "unresolved_dependencies": [],
+    "mismatches": [],
+    "status": "PASS",
+    "limitations": "Graph reconstructed separately using regular dependency entries and npm-style upward lookup. This is a parser cross-check, not a complete validation of every npm resolution rule. Structural reach and impact do not prove that vulnerabilities exist."
+}

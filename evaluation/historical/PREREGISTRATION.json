@@ -1,0 +1,15 @@
+{
+  "recorded_at": "2026-10-29T19:30:53Z",
+  "git": "not a git repository: manifest SHA-256 digests are frozen here instead of a commit hash",
+  "manifests": {
+    "cases/A_event_stream.json": "94c4f0c0ad5fb59aac27576119fcfdd5d9093625cad6ca4ba1ad4988e5f838e3",
+    "cases/B2_node_ipc_peacenotwar.json": "572caa09cc608f741e277b6de9471365cef7037fbf19566c76d75eb931794140",
+    "cases/B_node_ipc_protestware.json": "cecbed46ea1914fc14788afa30e119782ffba9f8f5d0e90afe6b680b4a2ebc03",
+    "cases/C_xz_utils.json": "be652f515c713890afe526acab3e63e2c72cd532533df94ed542f91d4cdf677c",
+    "cases/D_ctx.json": "48cff563fe23112d0893298049224368b6612a8873fbd62b7757b2ce2a095c62",
+    "cases/E_ultralytics.json": "8fd3b20000a3acdebf27c9f977b269b7a47b7e9e068168a918b8959ab7d868a6",
+    "controls/npm_controls.json": "a1e13eea39ba8606f3dd7a85dec2425881fe9b1be5d244099d2e466c28d5e6ad",
+    "controls/pypi_controls.json": "2ff914a188e5ec32348c732442ec513735534e10c4fa428f7cd76b7259ede8ea"
+  },
+  "note": "Expected indicators were written from public documentation before any historical run."
+}

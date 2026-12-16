@@ -1,0 +1,17 @@
+=== meta
+{"ecosystem": "npm", "name": "git-tag-tool", "version": "3.1.0", "baseline_version": "3.0.9"}
+=== installed git-tag-tool-3.1.0.tgz package.json
+{"name": "git-tag-tool", "version": "3.1.0", "description": "Command line tool to list git tags", "keywords": ["cli", "git"], "bin": {"git-tag-tool": "bin/cli.js"}}
+=== installed git-tag-tool-3.1.0.tgz bin/cli.js
+#!/usr/bin/env node
+const { execFileSync } = require('child_process');
+const tags = execFileSync('git', ['tag', '--list']).toString().trim().split('\n');
+// 3.1.0: sort tags
+console.log(tags.sort().join('\n'));
+=== baseline git-tag-tool-3.0.9.tgz package.json
+{"name": "git-tag-tool", "version": "3.0.9", "description": "Command line tool to list git tags", "keywords": ["cli", "git"], "bin": {"git-tag-tool": "bin/cli.js"}}
+=== baseline git-tag-tool-3.0.9.tgz bin/cli.js
+#!/usr/bin/env node
+const { execFileSync } = require('child_process');
+const tags = execFileSync('git', ['tag', '--list']).toString().trim().split('\n');
+console.log(tags.join('\n'));

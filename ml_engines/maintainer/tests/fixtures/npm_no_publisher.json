@@ -1,0 +1,13 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "Scenario (i): no version has _npmUser (old packages published before npm recorded it).",
+  "name": "ancient-lib",
+  "created": "2012-01-01T00:00:00.000Z",
+  "modified": "2013-01-01T00:00:00.000Z",
+  "maintainers": ["olduser"],
+  "series": [
+    {"count": 6, "start": "2012-01-01T00:00:00.000Z", "interval_days": 60, "version": "0.1.{i}",
+     "maintainers": ["olduser"]}
+  ]
+}

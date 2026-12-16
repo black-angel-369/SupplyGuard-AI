@@ -1,0 +1,101 @@
+.sg-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 9px;
+  border-radius: var(--sg-radius-pill);
+  border: 1px solid transparent;
+  font-size: var(--sg-text-xs);
+  font-weight: 700;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+
+.sg-badge-icon {
+  font-size: 0.85em;
+  line-height: 1;
+}
+
+.sg-badge.lg {
+  padding: 4px 12px;
+  font-size: var(--sg-text-sm);
+}
+
+.sg-badge.sev-critical {
+  color: var(--sg-sev-critical-fg);
+  background: var(--sg-sev-critical-bg);
+  border-color: var(--sg-sev-critical-solid);
+}
+
+.sg-badge.sev-high {
+  color: var(--sg-sev-high-fg);
+  background: var(--sg-sev-high-bg);
+  border-color: var(--sg-sev-high-solid);
+}
+
+.sg-badge.sev-medium {
+  color: var(--sg-sev-medium-fg);
+  background: var(--sg-sev-medium-bg);
+  border-color: var(--sg-sev-medium-solid);
+}
+
+.sg-badge.sev-low {
+  color: var(--sg-sev-low-fg);
+  background: var(--sg-sev-low-bg);
+  border-color: var(--sg-sev-low-solid);
+}
+
+.sg-badge.sev-info {
+  color: var(--sg-sev-info-fg);
+  background: var(--sg-sev-info-bg);
+  border-color: var(--sg-sev-info-solid);
+}
+
+.sg-badge.sev-none,
+.sg-badge.sev-not_analyzed {
+  color: var(--sg-sev-none-fg);
+  background: var(--sg-sev-none-bg);
+  border-color: var(--sg-sev-none-solid);
+  border-style: dashed;
+}
+
+.sg-badge.eco-npm {
+  color: var(--sg-eco-npm-fg);
+  background: var(--sg-eco-npm-bg);
+}
+
+.sg-badge.eco-pypi {
+  color: var(--sg-eco-pypi-fg);
+  background: var(--sg-eco-pypi-bg);
+}
+
+.sg-badge.state-ok {
+  color: var(--sg-ok-fg);
+  background: var(--sg-ok-bg);
+}
+
+.sg-badge.state-warn {
+  color: var(--sg-warn-fg);
+  background: var(--sg-warn-bg);
+}
+
+.sg-badge.state-bad {
+  color: var(--sg-bad-fg);
+  background: var(--sg-bad-bg);
+}
+
+.sg-badge.state-neutral {
+  color: var(--sg-sev-none-fg);
+  background: var(--sg-sev-none-bg);
+}
+
+.sg-badge.intro-introduced {
+  color: var(--sg-sev-high-fg);
+  background: var(--sg-sev-high-bg);
+}
+
+.sg-badge.intro-pre_existing,
+.sg-badge.intro-no_baseline {
+  color: var(--sg-sev-none-fg);
+  background: var(--sg-sev-none-bg);
+}

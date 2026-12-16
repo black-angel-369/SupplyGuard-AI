@@ -1,0 +1,18 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "Scenario (e): the last 3 versions carry npm provenance attestations; the installed one does not.",
+  "name": "attested-lib",
+  "created": "2023-01-01T00:00:00.000Z",
+  "modified": "2023-10-01T00:00:00.000Z",
+  "maintainers": ["erin"],
+  "series": [
+    {"count": 5, "start": "2023-01-01T00:00:00.000Z", "interval_days": 30, "version": "4.0.{i}",
+     "publisher": "erin", "maintainers": ["erin"]},
+    {"count": 3, "start": "2023-06-01T00:00:00.000Z", "interval_days": 30, "version": "4.0.{i}", "offset": 5,
+     "publisher": "erin", "maintainers": ["erin"], "attestations": true}
+  ],
+  "versions": [
+    {"version": "4.0.8", "time": "2023-10-01T00:00:00.000Z", "publisher": "erin", "maintainers": ["erin"]}
+  ]
+}

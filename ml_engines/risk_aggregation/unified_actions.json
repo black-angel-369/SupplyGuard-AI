@@ -1,0 +1,155 @@
+{
+  "config_version": "1.0.0",
+  "description": "Deterministic mapping from finding (engine, category) to recommended investigation and mitigation actions. Placeholders: {package}, {version}, {baseline}, {files}, {target}. An action whose placeholder has no value for a package is not emitted. Categories accept a trailing * wildcard.",
+  "actions": [
+    {
+      "id": "pin_baseline_npm",
+      "ecosystems": ["npm"],
+      "match": [
+        {"engine": "behavioral", "categories": ["*"]},
+        {"engine": "maintainer", "categories": ["new_publisher_on_installed", "maintainer_set_changed", "sole_maintainer_new", "install_script_added", "provenance_lost", "repository_changed", "combination:*"]}
+      ],
+      "template": "Pin {package} to the baseline version {baseline} in package.json and regenerate the lockfile.",
+      "rationale": "Behavior or publishing changes appeared in {version}; the baseline {baseline} did not show them.",
+      "effort": "low"
+    },
+    {
+      "id": "pin_baseline_pypi",
+      "ecosystems": ["pypi"],
+      "match": [
+        {"engine": "behavioral", "categories": ["*"]},
+        {"engine": "maintainer", "categories": ["trusted_publisher_identity_changed", "self_declared_maintainers_changed", "sole_declared_maintainer_new", "install_hook_added", "provenance_lost", "repository_changed", "combination:*"]}
+      ],
+      "template": "Pin {package} to {baseline} in pyproject/requirements and re-lock.",
+      "rationale": "Behavior or publishing changes appeared in {version}; the baseline {baseline} did not show them.",
+      "effort": "low"
+    },
+    {
+      "id": "review_introduced_code",
+      "ecosystems": ["npm", "pypi"],
+      "match": [
+        {"engine": "behavioral", "categories": ["*"], "introduced_only": true}
+      ],
+      "template": "Review the introduced code in {files}.",
+      "rationale": "These files contain behavior that is not present in the baseline version.",
+      "effort": "medium"
+    },
+    {
+      "id": "compare_tarball_upstream",
+      "ecosystems": ["npm"],
+      "match": [
+        {"engine": "behavioral", "categories": ["combination", "obfuscation", "install_script", "minified_code", "native_binary"]},
+        {"engine": "maintainer", "categories": ["provenance_lost", "repository_changed"]},
+        {"engine": "integrity", "categories": ["*"]}
+      ],
+      "template": "Compare the {package}@{version} tarball with the upstream repository tag.",
+      "rationale": "Published package contents can differ from the source repository; a diff against the tag shows code that only exists in the registry artifact.",
+      "effort": "medium"
+    },
+    {
+      "id": "compare_sdist_wheel_upstream",
+      "ecosystems": ["pypi"],
+      "match": [
+        {"engine": "behavioral", "categories": ["combination", "obfuscation", "install_script", "import_time_execution", "release_artifact", "compiled_bytecode", "native_binary"]},
+        {"engine": "maintainer", "categories": ["provenance_lost", "repository_changed", "install_hook_added"]},
+        {"engine": "integrity", "categories": ["*"]}
+      ],
+      "template": "Compare the sdist and wheel contents of {package} {version} with the upstream repository tag.",
+      "rationale": "sdists and wheels are built separately from the repository; code that exists only in a release artifact cannot be reviewed upstream.",
+      "effort": "medium"
+    },
+    {
+      "id": "check_publisher_announcement",
+      "ecosystems": ["npm", "pypi"],
+      "match": [
+        {"engine": "maintainer", "categories": ["new_publisher_on_installed", "maintainer_set_changed", "sole_maintainer_new", "trusted_publisher_identity_changed", "self_declared_maintainers_changed", "sole_declared_maintainer_new", "combination:*"]}
+      ],
+      "template": "Check whether the publisher change for {package} is announced in the project repository.",
+      "rationale": "A legitimate maintainer handover is normally visible in the project's repository or release notes; an unannounced one is a common account-takeover indicator.",
+      "effort": "low"
+    },
+    {
+      "id": "remove_mistyped",
+      "ecosystems": ["npm", "pypi"],
+      "match": [
+        {"engine": "typosquat", "categories": ["typosquat"]}
+      ],
+      "template": "Remove {package} if the name was mistyped; the intended package is likely {target}.",
+      "rationale": "The name closely resembles the popular package {target}.",
+      "effort": "low"
+    },
+    {
+      "id": "ignore_scripts",
+      "ecosystems": ["npm"],
+      "match": [
+        {"engine": "behavioral", "categories": ["install_script", "combination"]},
+        {"engine": "maintainer", "categories": ["install_script_added"]}
+      ],
+      "template": "Run npm install with --ignore-scripts until {package}@{version} is reviewed.",
+      "rationale": "Install scripts run with the installing user's permissions before any code review is possible.",
+      "effort": "low"
+    },
+    {
+      "id": "only_binary",
+      "ecosystems": ["pypi"],
+      "match": [
+        {"engine": "behavioral", "categories": ["install_script", "release_artifact"]},
+        {"engine": "maintainer", "categories": ["install_hook_added"]}
+      ],
+      "template": "Install with --only-binary :all: to avoid building sdists until {package} {version} is reviewed (note: this does not protect against malicious wheels).",
+      "rationale": "Building an sdist runs setup.py / build-backend code at install time.",
+      "effort": "low"
+    },
+    {
+      "id": "require_hashes",
+      "ecosystems": ["pypi"],
+      "match": [
+        {"engine": "integrity", "categories": ["*"]},
+        {"engine": "maintainer", "categories": ["provenance_lost", "trusted_publisher_identity_changed"]}
+      ],
+      "template": "Use pip install --require-hashes so only the reviewed artifacts of {package} can be installed.",
+      "rationale": "Hash-pinned installs refuse any artifact whose digest differs from the reviewed one.",
+      "effort": "low"
+    },
+    {
+      "id": "remove_pth",
+      "ecosystems": ["pypi"],
+      "match": [
+        {"engine": "behavioral", "categories": ["import_time_execution"]}
+      ],
+      "template": "Remove the stray .pth file of {package} from site-packages after uninstalling it.",
+      "rationale": ".pth files with import lines run at every interpreter start and may survive an uninstall.",
+      "effort": "low"
+    },
+    {
+      "id": "rotate_ci_credentials_npm",
+      "ecosystems": ["npm"],
+      "match": [
+        {"engine": "behavioral", "categories": ["credential_access", "env_access", "combination"]}
+      ],
+      "template": "Rotate credentials exposed in CI if {package}@{version} ran in CI.",
+      "rationale": "Code with environment or credential access combined with other behavior can read CI secrets.",
+      "effort": "high"
+    },
+    {
+      "id": "rotate_ci_credentials_pypi",
+      "ecosystems": ["pypi"],
+      "match": [
+        {"engine": "behavioral", "categories": ["credential_access", "env_access", "combination", "import_time_execution"]}
+      ],
+      "template": "Rotate PyPI/CI tokens if {package} {version} was installed in CI.",
+      "rationale": "Code with environment or credential access combined with other behavior can read CI and publishing tokens.",
+      "effort": "high"
+    },
+    {
+      "id": "verify_integrity_source",
+      "ecosystems": ["npm", "pypi"],
+      "match": [
+        {"engine": "integrity", "categories": ["*"]}
+      ],
+      "template": "Re-resolve {package} {version} from the official registry and compare its digest with the lockfile before installing.",
+      "rationale": "The artifact digest did not match the recorded integrity value.",
+      "effort": "medium"
+    }
+  ]
+}

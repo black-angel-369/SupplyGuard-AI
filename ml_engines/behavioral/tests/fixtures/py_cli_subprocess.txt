@@ -1,0 +1,29 @@
+=== meta
+{"ecosystem": "pypi", "name": "gitstats-cli", "version": "4.2.0", "baseline_version": "4.1.0"}
+=== installed gitstats_cli-4.2.0-py3-none-any.whl gitstats_cli/main.py
+import subprocess as sp
+
+
+def tags():
+    output = sp.check_output(["git", "tag", "--list"], text=True)
+    # 4.2.0: sorted output
+    return sorted(output.split())
+=== installed gitstats_cli-4.2.0-py3-none-any.whl gitstats_cli-4.2.0.dist-info/METADATA
+Metadata-Version: 2.1
+Name: gitstats-cli
+Version: 4.2.0
+Summary: Command line git statistics
+Keywords: cli,git
+=== baseline gitstats_cli-4.1.0-py3-none-any.whl gitstats_cli/main.py
+import subprocess as sp
+
+
+def tags():
+    output = sp.check_output(["git", "tag", "--list"], text=True)
+    return output.split()
+=== baseline gitstats_cli-4.1.0-py3-none-any.whl gitstats_cli-4.1.0.dist-info/METADATA
+Metadata-Version: 2.1
+Name: gitstats-cli
+Version: 4.1.0
+Summary: Command line git statistics
+Keywords: cli,git

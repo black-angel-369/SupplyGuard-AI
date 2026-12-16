@@ -1,0 +1,135 @@
+{
+ "scan_id": "73f0a2497b6e4dff8fbff7409c330765",
+ "status": "running",
+ "created_at": "2026-10-29T11:24:16.242Z",
+ "updated_at": "2026-10-29T11:24:16.248Z",
+ "input_kind": "pypi",
+ "input_name": "Pipfile.lock",
+ "input_sha256": "d784b196c6e6ecceb0eb063ad0a9564f26274972f708b21be7f45adbaa5815b9",
+ "input_size": 1703,
+ "inputs": [
+  {
+   "name": "Pipfile.lock",
+   "ecosystem": "pypi",
+   "role": "lockfile",
+   "format": "Pipfile.lock",
+   "sha256": "d784b196c6e6ecceb0eb063ad0a9564f26274972f708b21be7f45adbaa5815b9",
+   "size": 1703
+  }
+ ],
+ "stages": [
+  {
+   "name": "validate",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.242Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "1 files, 1,703 bytes",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "parse",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "pypi: 4 packages",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "graph",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "pypi: 4 nodes, 0 edges",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "blast",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": "2026-10-29T11:24:16.248Z",
+   "detail": "pypi: 4 packages analyzed",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "typosquat",
+   "status": "running",
+   "started_at": "2026-10-29T11:24:16.248Z",
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "package_metadata",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "maintainer",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "package_acquisition",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "behavioral",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "exposure",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "aggregate",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "unified",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  },
+  {
+   "name": "serialize",
+   "status": "pending",
+   "started_at": null,
+   "finished_at": null,
+   "detail": null,
+   "duration_seconds": null
+  }
+ ],
+ "error_detail": null,
+ "schema_version": "3.0",
+ "links": {
+  "self": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765",
+  "result": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/result",
+  "cancel": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/cancel",
+  "report_json": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/report.json",
+  "report_pdf": "/api/v2/scans/73f0a2497b6e4dff8fbff7409c330765/report.pdf"
+ }
+}

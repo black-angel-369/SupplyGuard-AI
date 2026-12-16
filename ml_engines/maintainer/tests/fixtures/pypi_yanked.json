@@ -1,0 +1,16 @@
+{
+  "format": "compact",
+  "ecosystem": "pypi",
+  "note": "The installed release 1.3.0 was yanked by the maintainer; 1.4.0 replaced it.",
+  "name": "yankpkg",
+  "series": [
+    {"count": 3, "start": "2023-01-01T00:00:00Z", "interval_days": 30, "version": "1.{i}.0",
+     "files": ["wheel", "sdist"], "provenance": false, "requires": {}}
+  ],
+  "versions": [
+    {"version": "1.3.0", "time": "2023-04-01T00:00:00Z", "files": ["wheel", "sdist"], "provenance": false,
+     "requires": {}, "yanked": true, "yanked_reason": "Broken build, use 1.4.0"},
+    {"version": "1.4.0", "time": "2023-04-03T00:00:00Z", "files": ["wheel", "sdist"], "provenance": false,
+     "requires": {}}
+  ]
+}

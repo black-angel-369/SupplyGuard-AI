@@ -1,0 +1,37 @@
+{
+  "dataset_name": "impact_paths_ground_truth",
+  "dataset_version": 1,
+  "description": "Hand-specified expected entry points, shortest root paths, exposure scope and exposure signal (Phase 6). Graph 'srs_reference' is the graph of blast_radius_ground_truth.json; its 'Application' node models the lockfile root, which ImpactAnalyzer does not have as a node, so Application's successors are the direct dependencies. Expected exposure signals are computed by hand from the documented formula 0.5 x impacted/(total-1) + 0.3 x min(1, entries/direct) + 0.2 x scope factor.",
+  "graph_direction": "package_to_dependency",
+  "graphs": [
+    {
+      "name": "srs_reference",
+      "source": "blast_radius_ground_truth.json (Application removed; its successors A, B are direct)",
+      "nodes": ["A", "B", "C", "D", "E"],
+      "edges": [["A", "C", "prod"], ["B", "C", "prod"], ["C", "D", "prod"]],
+      "direct": ["A", "B"],
+      "dev": [],
+      "expected": {
+        "A": {"reverse_dependents": [], "entry_points": ["A"], "root_paths": [["A"]], "scope": "production", "exposure_signal": 0.35},
+        "B": {"reverse_dependents": [], "entry_points": ["B"], "root_paths": [["B"]], "scope": "production", "exposure_signal": 0.35},
+        "C": {"reverse_dependents": ["A", "B"], "entry_points": ["A", "B"], "root_paths": [["A", "C"], ["B", "C"]], "scope": "production", "exposure_signal": 0.75},
+        "D": {"reverse_dependents": ["A", "B", "C"], "entry_points": ["A", "B"], "root_paths": [["A", "C", "D"], ["B", "C", "D"]], "scope": "production", "exposure_signal": 0.875},
+        "E": {"reverse_dependents": [], "entry_points": [], "root_paths": [], "scope": "unknown", "exposure_signal": 0.1}
+      }
+    },
+    {
+      "name": "scopes_and_cycle",
+      "source": "hand-built: a production entry with a peer cycle, a development entry, an optional-only path",
+      "nodes": ["P", "T", "O", "X", "W", "Y", "Z"],
+      "edges": [["P", "X", "prod"], ["X", "W", "prod"], ["W", "X", "peer"], ["T", "Y", "prod"], ["O", "Z", "optional"]],
+      "direct": ["P", "T", "O"],
+      "dev": ["T", "Y"],
+      "expected": {
+        "X": {"reverse_dependents": ["P", "W"], "entry_points": ["P"], "root_paths": [["P", "X"]], "scope": "production", "exposure_signal": 0.4667},
+        "W": {"reverse_dependents": ["P", "X"], "entry_points": ["P"], "root_paths": [["P", "X", "W"]], "scope": "production", "exposure_signal": 0.4667},
+        "Y": {"reverse_dependents": ["T"], "entry_points": ["T"], "root_paths": [["T", "Y"]], "scope": "development_only", "exposure_signal": 0.2433},
+        "Z": {"reverse_dependents": ["O"], "entry_points": ["O"], "root_paths": [["O", "Z"]], "scope": "optional_only", "exposure_signal": 0.3033}
+      }
+    }
+  ]
+}

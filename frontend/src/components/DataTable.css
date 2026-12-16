@@ -1,0 +1,101 @@
+/* position: relative keeps absolutely positioned children (visually
+   hidden labels) inside the scroll container instead of widening the page. */
+.sg-table-wrap {
+  position: relative;
+  border: 1px solid var(--sg-border);
+  border-radius: var(--sg-radius);
+  background: var(--sg-surface);
+  overflow: hidden;
+  min-width: 0;
+}
+
+.sg-table-scroll {
+  position: relative;
+  max-height: 640px;
+  overflow: auto;
+}
+
+.sg-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--sg-text-sm);
+  color: var(--sg-text);
+}
+
+.sg-table th,
+.sg-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--sg-border);
+  text-align: left;
+  vertical-align: top;
+}
+
+.sg-table th {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--sg-surface-2);
+  color: var(--sg-text-muted);
+  font-size: var(--sg-text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.sg-table th button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  text-transform: inherit;
+  cursor: pointer;
+}
+
+.sg-table th button:focus-visible,
+.sg-table tr.clickable:focus-visible {
+  outline: 2px solid var(--sg-focus);
+  outline-offset: -2px;
+}
+
+.sg-sort-icon {
+  font-size: 10px;
+  opacity: 0.8;
+}
+
+.sg-table .right {
+  text-align: right;
+}
+
+.sg-table tbody tr:hover {
+  background: var(--sg-surface-2);
+}
+
+.sg-table tr.clickable {
+  cursor: pointer;
+}
+
+.sg-table td {
+  overflow-wrap: anywhere;
+}
+
+.sg-table-empty {
+  padding: var(--sg-space-5) !important;
+  text-align: center !important;
+  color: var(--sg-text-muted);
+}
+
+.sg-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--sg-space-3);
+  padding: var(--sg-space-2) var(--sg-space-3);
+  border-top: 1px solid var(--sg-border);
+  font-size: var(--sg-text-xs);
+  color: var(--sg-text-muted);
+}

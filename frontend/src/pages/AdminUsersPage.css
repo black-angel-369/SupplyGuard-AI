@@ -1,0 +1,47 @@
+.admin-users {
+    display: grid;
+    gap: 20px;
+}
+
+.admin-users .page-heading h1 {
+    margin: 4px 0 0;
+}
+
+.admin-message {
+    padding: 12px;
+    border: 1px solid var(--sg-danger);
+    border-radius: var(--sg-radius);
+}
+
+.admin-table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--sg-border);
+    border-radius: var(--sg-radius-lg);
+}
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 820px;
+}
+
+.admin-table th,
+.admin-table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--sg-border);
+    text-align: left;
+}
+
+.admin-table td small {
+    display: block;
+    color: var(--sg-text-muted);
+}
+
+.admin-table select,
+.admin-table input {
+    min-height: 36px;
+    border: 1px solid var(--sg-border);
+    border-radius: var(--sg-radius-sm);
+    background: var(--sg-input-bg);
+    color: var(--sg-text);
+}

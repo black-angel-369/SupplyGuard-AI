@@ -1,0 +1,16 @@
+=== meta
+{"ecosystem": "pypi", "name": "oldlib", "version": "0.5.1", "baseline_version": "0.5.0"}
+=== installed oldlib-0.5.1.tar.gz oldlib/__init__.py
+import os
+
+def run(cmd):
+    print "running", cmd
+    os.system(cmd)
+
+try:
+    run("ls")
+except Exception, e:
+    print e
+=== baseline oldlib-0.5.0.tar.gz oldlib/__init__.py
+def run(cmd):
+    return cmd

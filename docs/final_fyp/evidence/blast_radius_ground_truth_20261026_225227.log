@@ -1,0 +1,38 @@
+=================================================================
+SUPPLYGUARD — BLAST RADIUS GROUND-TRUTH EVALUATION
+=================================================================
+
+[PASS] Ground-truth graph loaded.
+[+] Nodes: 6
+[+] Edges: 5
+[+] Dataset SHA-256: ddf2603504c63b2abec23dc5f25da9a8585ce71d6ff2b23a89b926e5096f382d
+
+===== BFS EVALUATION =====
+[PASS] Application     reach= 66.67% impact=  0.00%
+[PASS] A               reach= 33.33% impact= 16.67%
+[PASS] B               reach= 33.33% impact= 16.67%
+[PASS] C               reach= 16.67% impact= 50.00%
+[PASS] D               reach=  0.00% impact= 66.67%
+[PASS] E               reach=  0.00% impact=  0.00%
+
+===== DFS EVALUATION =====
+[PASS] Application     reach= 66.67% impact=  0.00%
+[PASS] A               reach= 33.33% impact= 16.67%
+[PASS] B               reach= 33.33% impact= 16.67%
+[PASS] C               reach= 16.67% impact= 50.00%
+[PASS] D               reach=  0.00% impact= 66.67%
+[PASS] E               reach=  0.00% impact=  0.00%
+
+=================================================================
+GROUND-TRUTH EVALUATION RESULTS
+=================================================================
+Total cases : 12
+Passed      : 12
+Failed      : 0
+Status      : PASS
+
+Report saved:
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\blast_radius_evaluation_20261026_225242_760197.json
+
+Report SHA-256:
+673e81e3c2f9622ed3924defb3975be4cc539cfa7dc89be1fcc69b756f549b1c

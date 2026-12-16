@@ -1,0 +1,21 @@
+package_name,ecosystem,category,expected_label,predicted_label,classification_correct,expected_target,correct_target_found,known_reference,top_match,top_match_ecosystem,confidence,ai_similarity,detection_count,reason,attack_types,pathway,dismissed_detections,context_status
+express,npm,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+axios,npm,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+lodash,npm,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+react,npm,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+vite,npm,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+chalk,npm,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+numpy,pypi,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+requests,pypi,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+pandas,pypi,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+flask,pypi,legitimate,0,0,True,,N/A,True,,,,,0,,,,0,not_needed
+expres,npm,missing_character,1,1,True,express,True,False,express,npm,0.8,0.3677,1,One-character package-name variation targeting a popular package.,omission,legacy,0,available
+axois,npm,transposition,1,1,True,axios,True,False,axios,npm,0.85,0.4374,1,Possible character transposition typo with strong lexical similarity.,transposition,legacy,0,available
+lodahs,npm,transposition,1,1,True,lodash,True,False,lodash,npm,0.85,0.5872,1,Possible character transposition typo with strong lexical similarity.,transposition,legacy,0,available
+reatc,npm,transposition,1,1,True,react,True,False,react,npm,0.85,0.1132,2,Possible character transposition typo with strong lexical similarity.,transposition,legacy,0,partial
+vitte,npm,extra_character,1,1,True,vite,True,False,vite,npm,0.8,0.812,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,unavailable
+chlak,npm,transposition,1,1,True,chalk,True,False,chalk,npm,0.85,0.1903,1,Possible character transposition typo with strong lexical similarity.,transposition,legacy,0,available
+numppy,pypi,extra_character,1,1,True,numpy,True,False,numpy,pypi,0.8302,0.9209,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,unavailable
+reqeusts,pypi,transposition,1,1,True,requests,True,False,requests,pypi,0.85,0.3212,1,Possible character transposition typo with strong lexical similarity.,transposition,legacy,0,unavailable
+pandsa,pypi,transposition,1,1,True,pandas,True,False,pandas,pypi,0.85,0.3293,2,Possible character transposition typo with strong lexical similarity.,transposition,legacy,0,unavailable
+falsk,pypi,transposition,1,1,True,flask,True,False,flask,pypi,0.85,0.2529,1,Possible character transposition typo with strong lexical similarity.,transposition,legacy,0,unavailable

@@ -1,0 +1,142 @@
+{
+    "total_examples": 133,
+    "confusion_matrix": {
+        "true_positive": 46,
+        "true_negative": 71,
+        "false_positive": 2,
+        "false_negative": 14
+    },
+    "accuracy": 0.8797,
+    "precision": 0.9583,
+    "recall": 0.7667,
+    "f1_score": 0.8519,
+    "false_positive_rate": 0.0274,
+    "specificity": 0.9726,
+    "correct_target_found": 46,
+    "target_recall_at_5": 0.7667,
+    "evaluation_metadata": {
+        "timestamp_utc": "2026-10-28T20:54:34.040765+00:00",
+        "dataset": "typosquat_attack_types.csv",
+        "detector_options": [],
+        "dataset_type": "Small controlled dataset: legitimate reference names and synthetic typos.",
+        "model_name": "all-MiniLM-L6-v2",
+        "reference_packages": 5000,
+        "reference_packages_by_ecosystem": {
+            "npm": 5000
+        },
+        "top_k": 5,
+        "note": "These metrics describe performance on this controlled dataset only. They are not an estimate of real-world malicious-package detection accuracy."
+    },
+    "by_category": {
+        "ascii_lookalike": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 7,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 3
+            },
+            "precision": 1.0,
+            "recall": 0.7,
+            "false_positive_rate": null
+        },
+        "combosquat": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 0,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 10
+            },
+            "precision": null,
+            "recall": 0.0,
+            "false_positive_rate": null
+        },
+        "delimiter_confusion": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 10,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 10,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+            "examples": 43,
+            "confusion_matrix": {
+                "true_positive": 0,
+                "true_negative": 42,
+                "false_positive": 1,
+                "false_negative": 0
+            },
+            "precision": 0.0,
+            "recall": null,
+            "false_positive_rate": 0.0233
+        },
+        "legitimate_unfamiliar": {
+            "examples": 30,
+            "confusion_matrix": {
+                "true_positive": 0,
+                "true_negative": 29,
+                "false_positive": 1,
+                "false_negative": 0
+            },
+            "precision": 0.0,
+            "recall": null,
+            "false_positive_rate": 0.0333
+        },
+        "repetition": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 9,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 1
+            },
+            "precision": 1.0,
+            "recall": 0.9,
+            "false_positive_rate": null
+        },
+        "scope_confusion": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 10,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+        }
+    },
+    "by_ecosystem": {
+        "npm": {
+            "examples": 133,
+            "confusion_matrix": {
+                "true_positive": 46,
+                "true_negative": 71,
+                "false_positive": 2,
+                "false_negative": 14
+            },
+            "precision": 0.9583,
+            "recall": 0.7667,
+            "false_positive_rate": 0.0274
+        }
+    }
+}

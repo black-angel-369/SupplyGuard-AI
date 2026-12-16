@@ -1,0 +1,33 @@
+=== meta
+{"ecosystem": "pypi", "name": "slugtool", "version": "1.0.1", "baseline_version": "1.0.0"}
+=== installed slugtool-1.0.1-py3-none-any.whl slugtool/__init__.py
+"""Make URL slugs."""
+import re
+
+__version__ = "1.0.1"
+
+
+def slugify(text):
+    # 1.0.1: collapse repeated dashes
+    text = re.sub(r"[^a-z0-9]+", "-", text.lower())
+    return re.sub(r"-{2,}", "-", text).strip("-")
+=== installed slugtool-1.0.1-py3-none-any.whl slugtool-1.0.1.dist-info/METADATA
+Metadata-Version: 2.1
+Name: slugtool
+Version: 1.0.1
+Summary: Make URL slugs
+=== baseline slugtool-1.0.0-py3-none-any.whl slugtool/__init__.py
+"""Make URL slugs."""
+import re
+
+__version__ = "1.0.0"
+
+
+def slugify(text):
+    text = re.sub(r"[^a-z0-9]+", "-", text.lower())
+    return text.strip("-")
+=== baseline slugtool-1.0.0-py3-none-any.whl slugtool-1.0.0.dist-info/METADATA
+Metadata-Version: 2.1
+Name: slugtool
+Version: 1.0.0
+Summary: Make URL slugs

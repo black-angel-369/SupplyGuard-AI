@@ -1,0 +1,10 @@
+=== meta
+{"ecosystem": "npm", "name": "mini-util", "version": "5.0.1", "baseline_version": "5.0.0"}
+=== installed mini-util-5.0.1.tgz package.json
+{"name": "mini-util", "version": "5.0.1", "description": "Utility helpers", "main": "dist/index.min.js"}
+=== installed mini-util-5.0.1.tgz dist/index.min.js !repeat=60
+function a(n,t){return n+t}function b(n){return n*2}var c={x:1,y:2,z:"ab"};function d(n){return n.map(function(t){return a(t,1)})}
+=== baseline mini-util-5.0.0.tgz package.json
+{"name": "mini-util", "version": "5.0.0", "description": "Utility helpers", "main": "dist/index.min.js"}
+=== baseline mini-util-5.0.0.tgz dist/index.min.js
+function a(n,t){return n+t}function b(n){return n*2}

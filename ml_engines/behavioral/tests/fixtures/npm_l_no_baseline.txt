@@ -1,0 +1,9 @@
+=== meta
+{"ecosystem": "npm", "name": "fresh-pkg", "version": "0.1.0", "baseline_reason": "first_release"}
+=== installed fresh-pkg-0.1.0.tgz package.json
+{"name": "fresh-pkg", "version": "0.1.0", "main": "index.js"}
+=== installed fresh-pkg-0.1.0.tgz index.js
+const https = require('https');
+https.get('https://registry.example-cdn.net/data.json', (res) => res.resume());
+const token = process.env.NPM_TOKEN;
+module.exports = {};

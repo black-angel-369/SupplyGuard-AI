@@ -1,0 +1,94 @@
+{
+ "scan_id": "13ea960be4294946969fea2fccdf904c",
+ "status": "completed",
+ "created_at": "2026-10-29T11:24:20.304Z",
+ "updated_at": "2026-10-29T11:24:33.594Z",
+ "input_kind": "investigation",
+ "input_name": "investigation: 3 package(s) (npm, pypi)",
+ "input_sha256": "922573e16d9139132e2404ba6f58db81a5bad3507a7c2796bc0ff9e7e5e7277b",
+ "input_size": 200,
+ "inputs": [],
+ "stages": [
+  {
+   "name": "validate",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.304Z",
+   "finished_at": "2026-10-29T11:24:20.313Z",
+   "detail": "3 package(s)",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "parse",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.313Z",
+   "finished_at": "2026-10-29T11:24:20.313Z",
+   "detail": "npm: 2 packages; pypi: 1 packages",
+   "duration_seconds": 0.0
+  },
+  {
+   "name": "typosquat",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:20.319Z",
+   "finished_at": "2026-10-29T11:24:28.605Z",
+   "detail": "npm: 2 names checked, 1 suspicious; pypi: 1 names checked, 1 suspicious",
+   "duration_seconds": 8.286
+  },
+  {
+   "name": "package_metadata",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:28.605Z",
+   "finished_at": "2026-10-29T11:24:32.195Z",
+   "detail": "metadata 2/3",
+   "duration_seconds": 3.595
+  },
+  {
+   "name": "maintainer",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:32.208Z",
+   "finished_at": "2026-10-29T11:24:32.247Z",
+   "detail": "0/3 packages analyzed, 0 flagged",
+   "duration_seconds": 0.042
+  },
+  {
+   "name": "package_acquisition",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:32.247Z",
+   "finished_at": "2026-10-29T11:24:33.561Z",
+   "detail": "metadata 2/3, sources 0/3",
+   "duration_seconds": 1.31
+  },
+  {
+   "name": "behavioral",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:33.561Z",
+   "finished_at": "2026-10-29T11:24:33.577Z",
+   "detail": "0/3 packages analyzed, 0 findings",
+   "duration_seconds": 0.02
+  },
+  {
+   "name": "unified",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:33.577Z",
+   "finished_at": "2026-10-29T11:24:33.588Z",
+   "detail": "3/3 packages assessed, project medium",
+   "duration_seconds": 0.004
+  },
+  {
+   "name": "serialize",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:33.588Z",
+   "finished_at": "2026-10-29T11:24:33.588Z",
+   "detail": "2 ecosystems serialized",
+   "duration_seconds": 0.0
+  }
+ ],
+ "error_detail": null,
+ "schema_version": "3.0",
+ "links": {
+  "self": "/api/v2/scans/13ea960be4294946969fea2fccdf904c",
+  "result": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/result",
+  "cancel": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/cancel",
+  "report_json": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/report.json",
+  "report_pdf": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/report.pdf"
+ }
+}

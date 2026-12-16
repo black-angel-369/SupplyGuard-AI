@@ -1,0 +1,21 @@
+=== meta
+{"ecosystem": "pypi", "name": "mathkit", "version": "0.8.0", "baseline_version": "0.7.0"}
+=== installed mathkit-0.8.0.tar.gz setup.py
+import os
+from setuptools import setup
+
+os.environ.get("CI")
+setup(name="mathkit", version="0.8.0", packages=["mathkit"])
+=== installed mathkit-0.8.0.tar.gz mathkit/__init__.py
+def add(a, b):
+    return a + b
+=== baseline mathkit-0.7.0.tar.gz setup.py
+from setuptools import setup
+
+setup(name="mathkit", version="0.7.0", packages=["mathkit"])
+=== baseline mathkit-0.7.0.tar.gz mathkit/__init__.py
+def add(a, b):
+    return a + b
+=== baseline mathkit-0.7.0-py3-none-any.whl mathkit/__init__.py
+def add(a, b):
+    return a + b

@@ -1,0 +1,89 @@
+{
+  "model": "unified-v3",
+  "config_version": "1.0.0",
+  "description": "Expert-set (not learned) weights of the SupplyGuard unified heuristic suspicion / prioritization score. Rationale: docs/upgrade/UNIFIED_RISK_MODEL.md. This is not CVSS, not a vulnerability rating and not proof of maliciousness.",
+  "engine_weights": {
+    "behavioral": 0.9,
+    "integrity": 0.9,
+    "maintainer": 0.6,
+    "typosquat": 0.8
+  },
+  "confidence_weights": {
+    "behavioral": 0.35,
+    "maintainer": 0.25,
+    "typosquat": 0.15,
+    "integrity": 0.15,
+    "exposure": 0.1
+  },
+  "corroboration": {
+    "max_total_boost": 0.3,
+    "rules": [
+      {
+        "id": "C1",
+        "description": "Behavioral combination pattern introduced in this version, published by a new publisher (maintainer S1).",
+        "ecosystems": ["npm", "pypi"],
+        "all_of": [["behavioral:category:combination:introduced"], ["maintainer:S1"]],
+        "boost": 0.15
+      },
+      {
+        "id": "C2",
+        "description": "Typosquat suspicion on a young package (maintainer S10).",
+        "ecosystems": ["npm", "pypi"],
+        "all_of": [["typosquat:observed"], ["maintainer:S10"]],
+        "boost": 0.15
+      },
+      {
+        "id": "C3",
+        "description": "Install script behavior in the code together with an install script added in the registry metadata (maintainer S8).",
+        "ecosystems": ["npm"],
+        "all_of": [["behavioral:category:install_script:active"], ["maintainer:S8"]],
+        "boost": 0.1
+      },
+      {
+        "id": "P1",
+        "description": "Introduced setup.py command override or new .pth file, with a Trusted Publisher identity change (S1) or lost provenance (S9).",
+        "ecosystems": ["pypi"],
+        "all_of": [
+          ["behavioral:rule:py.setup.cmdclass_override:introduced", "behavioral:rule:py.pth.exec_line:introduced"],
+          ["maintainer:S1", "maintainer:S9"]
+        ],
+        "boost": 0.15
+      },
+      {
+        "id": "P2",
+        "description": "Introduced import-time network access together with bulk environment access in __init__.py.",
+        "ecosystems": ["pypi"],
+        "all_of": [["behavioral:rule:combo.import_time_exfiltration:introduced"]],
+        "boost": 0.1
+      },
+      {
+        "id": "P3",
+        "description": "sdist/wheel content divergence together with a new publisher identity (S1).",
+        "ecosystems": ["pypi"],
+        "all_of": [["behavioral:rule:release.artifact_divergence:active"], ["maintainer:S1"]],
+        "boost": 0.1
+      }
+    ]
+  },
+  "escalation_guard": {
+    "independent_engines": 2,
+    "engine_signal_threshold": 0.6,
+    "combination_confidence": 0.7
+  },
+  "priority": {
+    "base": 0.6,
+    "exposure_weight": 0.4,
+    "unknown_exposure": 1.0
+  },
+  "level_thresholds": {
+    "critical": 90,
+    "high": 70,
+    "medium": 40
+  },
+  "project": {
+    "max_weight": 0.6,
+    "top_weight": 0.4,
+    "top_n": 5
+  },
+  "ecosystem_overrides": {}
+}

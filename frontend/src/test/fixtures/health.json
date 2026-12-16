@@ -1,0 +1,17 @@
+{
+ "status": "healthy",
+ "unified_risk_detail": null,
+ "service": "SupplyGuard",
+ "engines": {
+  "typosquat": "ready",
+  "typosquat_npm": "ready",
+  "typosquat_pypi": "ready",
+  "blast_radius": "ready",
+  "dependency_graph": "ready",
+  "risk_aggregation": "ready",
+  "behavioral": "ready",
+  "maintainer": "ready",
+  "unified_risk": "ready",
+  "package_acquisition": "ready"
+ }
+}

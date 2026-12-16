@@ -1,0 +1,1017 @@
+/* ============================================================
+   SUPPLYGUARD DEPENDENCY GRAPH - FUTURISTIC CYBER THEME
+   ============================================================ */
+
+.dependency-graph-card {
+    position: relative;
+    width: 100%;
+    margin-top: 28px;
+    border-radius: 20px;
+    background:
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(56, 189, 248, 0.12), transparent 70%),
+        radial-gradient(ellipse 60% 40% at 85% 85%, rgba(255, 42, 95, 0.08), transparent 60%),
+        linear-gradient(180deg, rgba(13, 20, 36, 0.96) 0%, rgba(7, 11, 20, 0.98) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    box-shadow:
+        0 24px 60px -12px rgba(0, 0, 0, 0.7),
+        0 0 35px rgba(56, 189, 248, 0.08),
+        inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    overflow: hidden;
+    backdrop-filter: blur(24px);
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Fullscreen Mode State */
+.dependency-graph-card.is-fullscreen {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    margin: 0 !important;
+    border-radius: 0 !important;
+    z-index: 99999 !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.dependency-graph-card.is-fullscreen .dependency-graph-stage {
+    flex: 1;
+    height: 100% !important;
+    min-height: auto;
+}
+
+/* ============================================================
+   HEADER & LIVE PULSE
+   ============================================================ */
+
+.dependency-graph-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 28px;
+    padding: 26px 32px 20px;
+    border-bottom: 1px solid rgba(100, 130, 175, 0.12);
+}
+
+.header-left {
+    flex: 1;
+}
+
+.cyber-pulse-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 12px 4px 10px;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    background: rgba(56, 189, 248, 0.08);
+    border: 1px solid rgba(56, 189, 248, 0.28);
+    box-shadow: 0 0 15px rgba(56, 189, 248, 0.12);
+}
+
+.pulse-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #38bdf8;
+    box-shadow: 0 0 10px #38bdf8;
+    animation: cyber-blink 2s infinite ease-in-out;
+}
+
+@keyframes cyber-blink {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.4;
+        transform: scale(0.85);
+    }
+}
+
+.pulse-text {
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    color: #38bdf8;
+    text-transform: uppercase;
+    font-family: inherit;
+}
+
+.dependency-graph-header h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: #f8fafc;
+    background: linear-gradient(135deg, #ffffff 30%, #94a3b8 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.dependency-graph-header p {
+    max-width: 650px;
+    margin: 8px 0 0;
+    font-size: 13.5px;
+    line-height: 1.6;
+    color: #94a3b8;
+}
+
+/* Header Stat Cards */
+.dependency-graph-stats {
+    display: flex;
+    gap: 12px;
+}
+
+.graph-stat {
+    position: relative;
+    min-width: 105px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    text-align: center;
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.graph-stat:hover {
+    transform: translateY(-2px);
+    border-color: rgba(56, 189, 248, 0.4);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.stat-label {
+    display: block;
+    font-size: 9.5px;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    color: #64748b;
+    text-transform: uppercase;
+}
+
+.stat-value {
+    display: block;
+    margin-top: 4px;
+    font-size: 20px;
+    font-weight: 800;
+    color: #f1f5f9;
+    font-family: inherit;
+}
+
+.critical-text {
+    color: #ff3366 !important;
+    text-shadow: 0 0 14px rgba(255, 51, 102, 0.45);
+}
+
+/* ============================================================
+   TOOLBAR (SEARCH & FILTERS & CONTROLS)
+   ============================================================ */
+
+.dependency-graph-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 14px 32px;
+    background: rgba(10, 15, 29, 0.6);
+    border-bottom: 1px solid rgba(100, 130, 175, 0.1);
+    flex-wrap: wrap;
+}
+
+.toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Search input */
+.graph-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 250px;
+    height: 38px;
+    padding: 0 12px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(100, 130, 175, 0.25);
+    transition: all 0.2s ease;
+}
+
+.graph-search:focus-within {
+    border-color: #38bdf8;
+    box-shadow: 0 0 16px rgba(56, 189, 248, 0.2);
+    background: rgba(15, 23, 42, 0.95);
+}
+
+.search-icon {
+    font-size: 13px;
+    margin-right: 8px;
+    color: #64748b;
+    opacity: 0.8;
+}
+
+.graph-search input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #f1f5f9;
+    font-size: 12.5px;
+}
+
+.graph-search input::placeholder {
+    color: #64748b;
+}
+
+.search-clear-btn {
+    border: none;
+    background: transparent;
+    color: #94a3b8;
+    font-size: 16px;
+    cursor: pointer;
+    padding: 0 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-clear-btn:hover {
+    color: #fff;
+}
+
+/* Filter Chips */
+.risk-filter-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.filter-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #94a3b8;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.filter-chip:hover {
+    color: #e2e8f0;
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.filter-chip.active {
+    color: #fff;
+    background: rgba(56, 189, 248, 0.14);
+    border-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.22);
+}
+
+.chip-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+}
+
+.chip-count {
+    padding: 1px 5px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.35);
+    font-size: 10px;
+    opacity: 0.85;
+}
+
+.filter-chip.chip-critical.active {
+    background: rgba(255, 42, 95, 0.18);
+    border-color: #ff2a5f;
+    box-shadow: 0 0 14px rgba(255, 42, 95, 0.3);
+}
+
+.filter-chip.chip-high.active {
+    background: rgba(255, 123, 26, 0.18);
+    border-color: #ff7b1a;
+    box-shadow: 0 0 14px rgba(255, 123, 26, 0.3);
+}
+
+.filter-chip.chip-direct {
+    color: #cbd5e1;
+}
+
+.filter-chip.chip-direct .orbit-icon {
+    font-size: 12px;
+}
+
+.filter-chip.chip-direct.active {
+    border-color: #c084fc;
+    background: rgba(168, 85, 247, 0.18);
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.28);
+}
+
+/* Label Mode Toggle Chip */
+.filter-chip.chip-label-mode {
+    background: rgba(14, 165, 233, 0.08);
+    border-color: rgba(56, 189, 248, 0.25);
+    color: #38bdf8;
+}
+
+.filter-chip.chip-label-mode:hover {
+    background: rgba(14, 165, 233, 0.16);
+    border-color: #38bdf8;
+}
+
+.filter-chip.chip-label-mode strong {
+    color: #ffffff;
+}
+
+.label-icon {
+    font-size: 12px;
+}
+
+/* Control Buttons */
+.graph-controls {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.graph-controls button {
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    color: #cbd5e1;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.graph-controls button:hover {
+    background: rgba(56, 189, 248, 0.12);
+    border-color: #38bdf8;
+    color: #ffffff;
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+    transform: translateY(-1px);
+}
+
+.graph-controls .fullscreen-btn.active {
+    background: rgba(56, 189, 248, 0.2);
+    border-color: #38bdf8;
+    color: #38bdf8;
+}
+
+/* ============================================================
+   CANVAS STAGE (GRID, HUD, FORCE GRAPH)
+   ============================================================ */
+
+.dependency-graph-stage {
+    position: relative;
+    width: 100%;
+    height: 620px;
+    min-height: 500px;
+    background-color: #060a14;
+    background-image:
+        radial-gradient(ellipse 60% 60% at 50% 50%, rgba(14, 165, 233, 0.05) 0%, transparent 80%),
+        linear-gradient(rgba(56, 189, 248, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56, 189, 248, 0.04) 1px, transparent 1px);
+    background-size: 100% 100%, 36px 36px, 36px 36px;
+    overflow: hidden;
+}
+
+.dependency-graph-stage canvas {
+    outline: none !important;
+}
+
+/* Sci-fi HUD Corner Accents */
+.hud-corner {
+    position: absolute;
+    color: rgba(56, 189, 248, 0.35);
+    font-family: monospace;
+    font-size: 18px;
+    line-height: 1;
+    pointer-events: none;
+    z-index: 10;
+    user-select: none;
+}
+
+.hud-corner.top-left {
+    top: 14px;
+    left: 16px;
+}
+
+.hud-corner.top-right {
+    top: 14px;
+    right: 16px;
+}
+
+.hud-corner.bottom-left {
+    bottom: 14px;
+    left: 16px;
+}
+
+.hud-corner.bottom-right {
+    bottom: 14px;
+    right: 16px;
+}
+
+/* Stage Mini Guide Pill (Bottom Left) */
+.stage-mini-guide {
+    position: absolute;
+    bottom: 16px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(7, 12, 22, 0.88);
+    border: 1px solid rgba(148, 163, 184, 0.15);
+    backdrop-filter: blur(10px);
+    z-index: 20;
+    pointer-events: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+}
+
+.guide-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: #94a3b8;
+}
+
+.guide-bullet {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+}
+
+.bullet-direct {
+    border: 1.5px dashed #c084fc;
+    background: transparent;
+}
+
+.bullet-size {
+    background: #38bdf8;
+}
+
+.bullet-glow {
+    background: #ff2a5f;
+    box-shadow: 0 0 6px #ff2a5f;
+}
+
+/* ============================================================
+   TOOLTIP STYLING (FORCEGRAPH2D HTML TOOLTIP)
+   ============================================================ */
+
+.scene-tooltip {
+    background: transparent !important;
+    padding: 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    color: inherit !important;
+    z-index: 9999 !important;
+}
+
+.cyber-graph-tooltip {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(10, 16, 30, 0.96);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.75),
+        0 0 20px rgba(56, 189, 248, 0.2);
+    backdrop-filter: blur(16px);
+    font-family: inherit;
+    min-width: 210px;
+    pointer-events: none;
+}
+
+.cyber-graph-tooltip .tooltip-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.cyber-graph-tooltip .tooltip-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.cyber-graph-tooltip .tooltip-name {
+    font-size: 13.5px;
+    font-weight: 750;
+    color: #f8fafc;
+    flex: 1;
+    word-break: break-all;
+}
+
+.cyber-graph-tooltip .tooltip-tag {
+    font-size: 9.5px;
+    font-weight: 750;
+    padding: 2px 6px;
+    border-radius: 4px;
+    text-transform: uppercase;
+}
+
+.cyber-graph-tooltip .tooltip-tag.direct {
+    background: rgba(168, 85, 247, 0.2);
+    color: #c084fc;
+    border: 1px solid rgba(168, 85, 247, 0.4);
+}
+
+.cyber-graph-tooltip .tooltip-tag.transitive {
+    background: rgba(148, 163, 184, 0.15);
+    color: #94a3b8;
+}
+
+.cyber-graph-tooltip .tooltip-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+.cyber-graph-tooltip .tooltip-row strong {
+    color: #f1f5f9;
+}
+
+/* ============================================================
+   INSPECTED PACKAGE PANEL (FLOATING CYBER MODAL)
+   ============================================================ */
+
+.graph-selected-panel {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 300px;
+    max-height: calc(100% - 32px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 18px;
+    border-radius: 16px;
+    background: rgba(10, 16, 30, 0.94);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.6),
+        0 0 25px rgba(56, 189, 248, 0.15);
+    backdrop-filter: blur(20px);
+    z-index: 30;
+    animation: slide-in-panel 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.graph-selected-panel::-webkit-scrollbar {
+    width: 4px;
+}
+
+.graph-selected-panel::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 0.3);
+    border-radius: 4px;
+}
+
+.graph-selected-panel::-webkit-scrollbar-thumb {
+    background: rgba(56, 189, 248, 0.3);
+    border-radius: 4px;
+}
+
+.graph-selected-panel::-webkit-scrollbar-thumb:hover {
+    background: rgba(56, 189, 248, 0.6);
+}
+
+@keyframes slide-in-panel {
+    from {
+        opacity: 0;
+        transform: translateY(-8px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.panel-cyber-glow {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    filter: blur(40px);
+    opacity: 0.4;
+    pointer-events: none;
+}
+
+.graph-selected-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.selected-title-wrap {
+    flex: 1;
+    min-width: 0;
+}
+
+.selected-tag {
+    display: block;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    color: #38bdf8;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+}
+
+.graph-selected-header h3 {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 750;
+    color: #f8fafc;
+    word-break: break-all;
+    line-height: 1.3;
+}
+
+.close-panel-btn {
+    width: 26px;
+    height: 26px;
+    border-radius: 7px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.05);
+    color: #94a3b8;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s ease;
+}
+
+.close-panel-btn:hover {
+    background: rgba(255, 42, 95, 0.2);
+    border-color: #ff2a5f;
+    color: #fff;
+}
+
+/* Risk Banner */
+.graph-selected-risk {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    border: 1px solid;
+}
+
+.graph-risk-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.risk-text-wrap strong {
+    display: block;
+    font-size: 13px;
+    color: #f8fafc;
+}
+
+.risk-text-wrap span {
+    display: block;
+    font-size: 10px;
+    color: #94a3b8;
+    margin-top: 1px;
+}
+
+/* Blast Radius Gauge */
+.blast-radius-meter {
+    margin-top: 14px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: rgba(15, 23, 42, 0.6);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.meter-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #94a3b8;
+    margin-bottom: 6px;
+}
+
+.meter-label strong {
+    font-weight: 750;
+}
+
+.meter-bar-track {
+    width: 100%;
+    height: 6px;
+    border-radius: 4px;
+    background: rgba(0, 0, 0, 0.4);
+    overflow: hidden;
+}
+
+.meter-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Grid metrics */
+.graph-selected-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.grid-cell {
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(15, 23, 42, 0.5);
+    border: 1px solid rgba(148, 163, 184, 0.1);
+}
+
+.cell-label {
+    display: block;
+    font-size: 8.5px;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.06em;
+}
+
+.cell-value {
+    display: block;
+    margin-top: 3px;
+    font-size: 12px;
+    color: #e2e8f0;
+    font-weight: 600;
+    word-break: break-word;
+}
+
+.sub-val {
+    font-size: 10px;
+    color: #64748b;
+    font-weight: normal;
+}
+
+.type-tag {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.type-tag.is-direct {
+    background: rgba(168, 85, 247, 0.2);
+    color: #c084fc;
+    border: 1px solid rgba(168, 85, 247, 0.4);
+}
+
+.type-tag.is-transitive {
+    background: rgba(148, 163, 184, 0.15);
+    color: #94a3b8;
+}
+
+/* Attack Surface Intelligence */
+.graph-impact-summary {
+    margin-top: 14px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: rgba(15, 23, 42, 0.7);
+    border: 1px solid rgba(56, 189, 248, 0.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+.impact-summary-header {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 10px;
+}
+
+.impact-summary-header span {
+    font-size: 13px;
+    color: #f59e0b;
+    filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.5));
+}
+
+.impact-summary-header strong {
+    font-size: 11px;
+    font-weight: 750;
+    color: #f1f5f9;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.impact-summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.impact-item {
+    padding: 9px 10px;
+    border-radius: 8px;
+    background: rgba(8, 13, 24, 0.85);
+    border: 1px solid rgba(148, 163, 184, 0.12);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.impact-item span {
+    display: block;
+    font-size: 8px;
+    font-weight: 750;
+    color: #64748b;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    line-height: 1.2;
+}
+
+.impact-item strong {
+    display: block;
+    font-size: 17px;
+    font-weight: 800;
+    color: #38bdf8;
+    margin: 4px 0 2px;
+    line-height: 1.1;
+    font-variant-numeric: tabular-nums;
+}
+
+.impact-item:last-child strong {
+    color: #ff9b45;
+}
+
+.impact-item small {
+    display: block;
+    font-size: 9px;
+    color: #94a3b8;
+    line-height: 1.2;
+}
+
+/* Action button */
+.focus-node-btn {
+    width: 100%;
+    margin-top: 14px;
+    padding: 9px 12px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.2) 0%, rgba(99, 102, 241, 0.2) 100%);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    color: #38bdf8;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.focus-node-btn:hover {
+    background: linear-gradient(135deg, rgba(56, 189, 248, 0.35) 0%, rgba(99, 102, 241, 0.35) 100%);
+    color: #ffffff;
+    box-shadow: 0 0 16px rgba(56, 189, 248, 0.3);
+    transform: translateY(-1px);
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.dependency-graph-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 32px;
+    background: rgba(10, 15, 29, 0.7);
+    border-top: 1px solid rgba(100, 130, 175, 0.1);
+    font-size: 11.5px;
+    color: #64748b;
+}
+
+.footer-tip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #94a3b8;
+}
+
+.tip-icon {
+    color: #38bdf8;
+    font-size: 13px;
+}
+
+.footer-actions {
+    color: #64748b;
+}
+
+/* Empty state */
+.dependency-graph-empty {
+    padding: 80px 24px;
+    text-align: center;
+}
+
+.dependency-graph-empty-icon {
+    font-size: 40px;
+    color: #38bdf8;
+    margin-bottom: 12px;
+    text-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+}
+
+.dependency-graph-empty h3 {
+    margin: 0;
+    font-size: 18px;
+    color: #f1f5f9;
+}
+
+.dependency-graph-empty p {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* ============================================================
+   RESPONSIVE DESIGN
+   ============================================================ */
+
+@media (max-width: 900px) {
+    .dependency-graph-header {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .dependency-graph-stats {
+        width: 100%;
+    }
+
+    .graph-stat {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .dependency-graph-toolbar {
+        padding: 14px 20px;
+    }
+
+    .toolbar-left {
+        width: 100%;
+    }
+
+    .graph-search {
+        width: 100%;
+    }
+
+    .risk-filter-group {
+        width: 100%;
+    }
+
+    .graph-selected-panel {
+        top: auto;
+        bottom: 16px;
+        right: 16px;
+        left: 16px;
+        width: auto;
+    }
+
+    .stage-mini-guide {
+        display: none;
+    }
+
+    .dependency-graph-footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 12px 20px;
+    }
+}

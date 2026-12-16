@@ -1,0 +1,55 @@
+=================================================================
+SUPPLYGUARD — AI TYPOSQUAT EVALUATION
+=================================================================
+
+[+] Dataset loaded: 20 examples
+[+] Legitimate examples: 10
+[+] Synthetic typo examples: 10
+
+[+] Initializing Typosquat Detectors...
+
+[+] Running batch detection...
+[PASS] express                expected=0 predicted=0
+[PASS] axios                  expected=0 predicted=0
+[PASS] lodash                 expected=0 predicted=0
+[PASS] react                  expected=0 predicted=0
+[PASS] vite                   expected=0 predicted=0
+[PASS] chalk                  expected=0 predicted=0
+[PASS] numpy                  expected=0 predicted=0
+[PASS] requests               expected=0 predicted=0
+[PASS] pandas                 expected=0 predicted=0
+[PASS] flask                  expected=0 predicted=0
+[PASS] expres                 expected=1 predicted=1
+[PASS] axois                  expected=1 predicted=1
+[PASS] lodahs                 expected=1 predicted=1
+[PASS] reatc                  expected=1 predicted=1
+[PASS] vitte                  expected=1 predicted=1
+[PASS] chlak                  expected=1 predicted=1
+[PASS] numppy                 expected=1 predicted=1
+[PASS] reqeusts               expected=1 predicted=1
+[PASS] pandsa                 expected=1 predicted=1
+[PASS] falsk                  expected=1 predicted=1
+
+=================================================================
+EVALUATION RESULTS
+=================================================================
+Total examples      : 20
+True Positives      : 10
+True Negatives      : 10
+False Positives     : 0
+False Negatives     : 0
+Accuracy            : 100.00%
+Precision           : 100.00%
+Recall              : 100.00%
+F1 Score            : 100.00%
+False Positive Rate : 0.00%
+Specificity         : 100.00%
+Target Recall@5     : 100.00%
+
+[+] Predictions saved:
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\typosquat_dev_predictions_20261026_225227.csv
+
+[+] Metrics saved:
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\typosquat_dev_metrics_20261026_225227.json
+
+[+] Evaluation completed.

@@ -1,0 +1,11 @@
+=== meta
+{"ecosystem": "npm", "name": "run-alias", "version": "1.0.1", "baseline_version": "1.0.0"}
+=== installed run-alias-1.0.1.tgz package.json
+{"name": "run-alias", "version": "1.0.1", "main": "index.js"}
+=== installed run-alias-1.0.1.tgz index.js
+const { exec: run } = require('child_process');
+run('whoami', function () {});
+=== baseline run-alias-1.0.0.tgz package.json
+{"name": "run-alias", "version": "1.0.0", "main": "index.js"}
+=== baseline run-alias-1.0.0.tgz index.js
+module.exports = {};

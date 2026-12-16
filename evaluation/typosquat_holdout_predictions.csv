@@ -1,0 +1,61 @@
+package_name,ecosystem,category,expected_label,predicted_label,classification_correct,expected_target,correct_target_found,known_reference,top_match,top_match_ecosystem,confidence,ai_similarity,detection_count,reason
+workeprool,npm,transposition,1,1,True,workerpool,True,False,workerpool,npm,0.85,0.333,1,Possible character transposition typo with strong lexical similarity.
+commander,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+sucrase,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+cypress,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+contezthook,npm,substitution,1,1,True,contenthook,True,False,contenthook,npm,0.8,0.267,1,One-character package-name variation targeting a popular package.
+commnader,npm,transposition,1,1,True,commander,True,False,commander,npm,0.85,0.4029,1,Possible character transposition typo with strong lexical similarity.
+connect,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+direction,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+recoir,npm,deletion,1,1,True,rechoir,True,False,rechoir,npm,0.8,0.6482,1,One-character package-name variation targeting a popular package.
+workerpool,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+jsonppath,npm,insertion,1,1,True,jsonpath,True,False,jsonpath,pypi,0.8,0.6426,2,One-character package-name variation targeting a popular package.
+crosws,npm,deletion,1,1,True,crossws,True,False,crossws,npm,0.8,0.5269,1,One-character package-name variation targeting a popular package.
+yalilst,npm,transposition,1,1,True,yallist,True,False,yallist,npm,0.85,0.8551,1,Possible character transposition typo with strong lexical similarity.
+escoddegen,npm,insertion,1,1,True,escodegen,True,False,escodegen,npm,0.8,0.4465,1,One-character package-name variation targeting a popular package.
+conzect,npm,substitution,1,1,True,connect,True,False,connect,npm,0.8,0.2131,1,One-character package-name variation targeting a popular package.
+supergent,npm,deletion,1,1,True,superagent,True,False,superagent,npm,0.8,0.5851,1,One-character package-name variation targeting a popular package.
+xmlchhars,npm,insertion,1,1,True,xmlchars,True,False,xmlchars,npm,0.8018,0.6738,1,One-character package-name variation targeting a popular package.
+superagent,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+msgpzckr,npm,substitution,1,1,True,msgpackr,True,False,msgpackr,npm,0.8112,0.7447,1,One-character package-name variation targeting a popular package.
+filelist,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+msgpackr,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+multimmatch,npm,insertion,1,1,True,multimatch,True,False,multimatch,npm,0.8,0.524,1,One-character package-name variation targeting a popular package.
+cssstyle,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+protocols,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+proecss,npm,transposition,1,1,True,process,True,False,process,npm,0.85,0.3207,1,Possible character transposition typo with strong lexical similarity.
+cycilst,npm,transposition,1,1,True,cyclist,True,False,cyclist,npm,0.85,0.3411,1,Possible character transposition typo with strong lexical similarity.
+escodegen,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+fsteram,npm,transposition,1,1,True,fstream,True,False,fstream,npm,0.85,0.3707,1,Possible character transposition typo with strong lexical similarity.
+proise,npm,deletion,1,1,True,promise,True,False,promise,pypi,0.8,0.3228,2,One-character package-name variation targeting a popular package.
+iteare,npm,deletion,1,1,True,iterare,True,False,iterare,npm,0.8,0.6036,1,One-character package-name variation targeting a popular package.
+jsonpointer,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+iterare,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+cyperss,npm,transposition,1,1,True,cypress,True,False,cypress,npm,0.85,0.4445,1,Possible character transposition typo with strong lexical similarity.
+csssttyle,npm,insertion,1,1,True,cssstyle,True,False,cssstyle,npm,0.8,0.6405,1,One-character package-name variation targeting a popular package.
+yallist,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+compression,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+pvtsuutils,npm,insertion,1,1,True,pvtsutils,True,False,pvtsutils,npm,0.877,0.9479,1,One-character package-name variation targeting a popular package.
+debuzlog,npm,substitution,1,1,True,debuglog,True,False,debuglog,npm,0.8093,0.7373,1,One-character package-name variation targeting a popular package.
+fstream,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+patval,npm,deletion,1,1,True,pathval,True,False,pathval,npm,0.8,0.3216,1,One-character package-name variation targeting a popular package.
+jsonpath,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+debuglog,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+promise,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+suczase,npm,substitution,1,1,True,sucrase,True,False,sucrase,npm,0.8,0.6129,1,One-character package-name variation targeting a popular package.
+scheuler,npm,deletion,1,1,True,scheduler,True,False,scheduler,npm,0.8,0.3887,1,One-character package-name variation targeting a popular package.
+pvtsutils,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+direcction,npm,insertion,1,1,True,direction,True,False,direction,npm,0.8,0.3057,1,One-character package-name variation targeting a popular package.
+scheduler,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+process,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+cyclist,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+comprssion,npm,deletion,1,1,True,compression,True,False,compression,npm,0.8,0.22,1,One-character package-name variation targeting a popular package.
+jsonpzinter,npm,substitution,1,1,True,jsonpointer,True,False,jsonpointer,npm,0.8085,0.6524,3,One-character package-name variation targeting a popular package.
+xmlchars,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+filezist,npm,substitution,1,1,True,filelist,True,False,filelist,npm,0.8,0.501,1,One-character package-name variation targeting a popular package.
+crossws,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+contenthook,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+rechoir,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+pathval,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,
+protoocols,npm,insertion,1,1,True,protocols,True,False,protocols,npm,0.8,0.3357,1,One-character package-name variation targeting a popular package.
+multimatch,npm,legitimate_reference,0,0,True,,N/A,True,,,,,0,

@@ -1,0 +1,85 @@
+{
+  "schema_version": "1.0",
+  "case_id": "E_ultralytics",
+  "title": "ultralytics compromised release pipeline (PyPI, December 2024)",
+  "ecosystem": "pypi",
+  "disclosure_date": "2024-12-05",
+  "references": [
+    {
+      "url": "https://osv.dev/vulnerability/PYSEC-2024-154",
+      "description": "PYSEC-2024-154 (crypto miner in ultralytics releases; related GHSA-7x29-qqmq-v6qc)",
+      "verified": "2026-10-29 via the OSV record: range introduced 8.3.41, fixed 8.3.47; the code \"was injected into the PyPI release artifacts and was not present\" in the GitHub repository; it downloaded and executed mining software; references ultralytics/utils/downloads.py line 284 in the 8.3.41 wheel."
+    },
+    {
+      "url": "https://github.com/ultralytics/ultralytics/issues/18027",
+      "description": "Maintainer issue thread for the incident",
+      "verified": "2026-10-29: listed as a PYSEC-2024-154 reference; not read. Snyk and Socket write-ups name 8.3.41, 8.3.42, 8.3.45 and 8.3.46 as the malicious releases (OSV's range also covers 8.3.43-8.3.44)."
+    },
+    {
+      "url": "https://blog.yossarian.net/2024/12/06/zizmor-ultralytics-injection",
+      "description": "Analysis of the GitHub Actions injection behind the first malicious releases",
+      "verified": "2026-10-29: listed as a PYSEC-2024-154 reference; not read."
+    }
+  ],
+  "packages": [
+    {
+      "name": "ultralytics",
+      "malicious_version": "8.3.41",
+      "baseline_version": "8.3.40",
+      "registry_fetch_allowed": true,
+      "version_verification": "8.3.41 is the first malicious release per PYSEC-2024-154 and the Snyk / Socket write-ups; 8.3.40 is the last unaffected release.",
+      "artifact": {
+        "path": "E_ultralytics/ultralytics/8.3.41",
+        "source_description": "user-supplied archived wheel / sdist of ultralytics 8.3.41 (deleted from PyPI)"
+      },
+      "baseline_artifact": {
+        "path": "E_ultralytics/ultralytics/8.3.40",
+        "source_description": "PyPI (fetch-registry; hashes verified) if still published"
+      },
+      "repository_snapshot": {
+        "path": "E_ultralytics/ultralytics/git-v8.3.41",
+        "source_description": "user-supplied archive of the v8.3.41 git tag"
+      },
+      "metadata_snapshot": {
+        "path": null,
+        "as_of": "2024-12-04",
+        "source_description": "the live PyPI metadata cached by snapshot-metadata"
+      }
+    }
+  ],
+  "expected_indicators": [
+    {
+      "indicator_id": "E-B1",
+      "engine": "behavioral",
+      "category": ["process_execution", "network_access"],
+      "package": "ultralytics",
+      "introduced": true,
+      "file_glob": "*downloads.py",
+      "description": "Introduced download-and-execute behavior in ultralytics/utils/downloads.py.",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2024-154"
+    },
+    {
+      "indicator_id": "E-R1",
+      "engine": "release_adapter",
+      "category": ["release_differs_from_repo", "release_only_file"],
+      "package": "ultralytics",
+      "file_glob": "*downloads.py",
+      "description": "The released downloads.py differs from the repository at the tag.",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2024-154"
+    },
+    {
+      "indicator_id": "E-M1",
+      "engine": "maintainer",
+      "category": ["trusted_publisher_identity_changed", "provenance_lost"],
+      "package": "ultralytics",
+      "description": "Trusted Publisher identity change or lost provenance on the malicious release.",
+      "source_reference": "https://osv.dev/vulnerability/PYSEC-2024-154",
+      "expected_note": "Expected FN: the release ran through the project's own (compromised) CI pipeline, so the publisher identity and provenance can look normal."
+    }
+  ],
+  "notes": "Compromised build/release pipeline: the published artifacts differed from the repository source.",
+  "known_limitations": [
+    "Publisher identity is expected to be unchanged because the project's own CI pipeline produced the malicious release.",
+    "8.3.41 was deleted from PyPI; the malicious artifact must come from an archive."
+  ]
+}

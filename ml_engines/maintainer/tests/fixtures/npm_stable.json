@@ -1,0 +1,14 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "Scenario (a): one publisher, monthly releases, no changes.",
+  "name": "steady-lib",
+  "created": "2020-01-01T00:00:00.000Z",
+  "modified": "2021-01-01T00:00:00.000Z",
+  "maintainers": ["alice"],
+  "repository": {"type": "git", "url": "git+https://github.com/alice/steady-lib.git"},
+  "series": [
+    {"count": 12, "start": "2020-01-01T00:00:00.000Z", "interval_days": 30, "version": "1.0.{i}",
+     "publisher": "alice", "maintainers": ["alice"], "dependencies": {"ms": "^2.1.3"}}
+  ]
+}

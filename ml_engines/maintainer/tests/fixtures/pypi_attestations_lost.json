@@ -1,0 +1,18 @@
+{
+  "format": "compact",
+  "ecosystem": "pypi",
+  "note": "The last releases carry PEP 740 attestations; the installed one has none.",
+  "name": "steadypy",
+  "series": [
+    {"count": 8, "start": "2022-01-01T00:00:00Z", "interval_days": 60, "version": "2.{i}.0",
+     "files": ["wheel", "sdist"], "provenance": true,
+     "publishers": [{"kind": "GitHub", "repository": "steady/steadypy", "workflow": "release.yml"}],
+     "requires": {"idna": "idna>=2.5"}, "repository": "https://github.com/steady/steadypy",
+     "declared": {"author": "Ann Lee"}}
+  ],
+  "versions": [
+    {"version": "2.8.0", "time": "2023-05-01T00:00:00Z", "files": ["wheel", "sdist"], "provenance": false,
+     "requires": {"idna": "idna>=2.5"}, "repository": "https://github.com/steady/steadypy",
+     "declared": {"author": "Ann Lee"}}
+  ]
+}

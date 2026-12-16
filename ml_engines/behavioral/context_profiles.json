@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "description": "Declared-purpose profiles for context_filter.py. A package matches a profile when its name is listed, or when a profile keyword appears among the words of its package description, keywords or name. A match reduces the signal of the listed categories by the profile factor. Review and edit freely; nothing here is code.",
+  "test_path_segments": ["test", "tests", "__tests__", "__test__", "spec", "specs", "__mocks__", "example", "examples", "docs", "doc", "benchmark", "benchmarks", "bench", "fixtures", "fixture", "testing"],
+  "test_path_factor": 0.3,
+  "pre_existing_factor": 0.25,
+  "pre_existing_moved_factor": 0.3,
+  "combination_pre_existing_factor": 0.6,
+  "no_baseline_confidence_factor": 0.8,
+  "entry_point_factor": 1.15,
+  "install_time_factor": 1.3,
+  "prepare_only_factor": 0.5,
+  "platform_wheel_binary_factor": 0.2,
+  "unexpected_binary_factor": 1.6,
+  "no_target_capabilities_factor": 0.2,
+  "compiled_package_factor": 0.3,
+  "documentation_text_factor": 0.1,
+  "message_text_factor": 0.2,
+  "own_namespace_factor": 0.3,
+  "profiles": [
+    {
+      "id": "http_client",
+      "ecosystems": ["npm"],
+      "names": ["axios", "node-fetch", "got", "request", "undici", "superagent", "needle", "phin", "ky", "cross-fetch", "isomorphic-fetch", "follow-redirects", "http-proxy", "http-proxy-agent", "https-proxy-agent", "proxy-agent", "socks-proxy-agent", "agent-base", "ws", "socket.io", "socket.io-client", "engine.io", "engine.io-client", "express", "koa", "fastify", "hapi", "body-parser", "send", "serve-static", "finalhandler", "raw-body", "connect", "http-errors", "cacheable-request", "make-fetch-happen", "minipass-fetch", "npm-registry-fetch", "dns-packet", "nodemailer", "mongodb", "pg", "mysql", "mysql2", "redis", "ioredis"],
+      "keywords": ["http", "https", "request", "requests", "fetch", "client", "server", "proxy", "websocket", "socket", "download", "api", "rest", "graphql", "network", "web", "framework", "middleware", "router", "smtp", "database", "driver", "telemetry", "analytics"],
+      "categories": ["network_access"],
+      "factor": 0.4
+    },
+    {
+      "id": "cli_build_tool",
+      "ecosystems": ["npm"],
+      "names": ["execa", "cross-spawn", "shelljs", "which", "node-gyp", "prebuild-install", "node-pre-gyp", "@mapbox/node-pre-gyp", "esbuild", "webpack", "rollup", "vite", "typescript", "eslint", "prettier", "jest", "mocha", "nodemon", "concurrently", "husky", "lint-staged", "npm-run-all", "open", "opener", "clipboardy", "simple-git", "git-raw-commits", "browserslist", "update-browserslist-db", "puppeteer", "playwright", "electron", "pm2"],
+      "keywords": ["cli", "command", "commandline", "command-line", "shell", "spawn", "exec", "process", "child", "build", "bundler", "bundle", "compiler", "compile", "transpiler", "runner", "task", "git", "installer", "install", "binary", "binaries", "launcher", "browser", "test", "testing", "lint", "linter", "watch", "devtool", "tool", "tooling"],
+      "categories": ["process_execution"],
+      "factor": 0.4
+    },
+    {
+      "id": "filesystem_tool",
+      "ecosystems": ["npm"],
+      "names": ["rimraf", "del", "trash", "fs-extra", "graceful-fs", "make-dir", "mkdirp", "cpy", "copyfiles", "move-file", "tmp", "temp", "write-file-atomic", "proper-lockfile", "cacache", "tar", "unzipper", "adm-zip", "decompress", "extract-zip", "cpr", "ncp", "glob", "chokidar"],
+      "keywords": ["rm", "rimraf", "delete", "remove", "clean", "cleanup", "filesystem", "file-system", "fs", "file", "files", "directory", "mkdir", "copy", "move", "temp", "temporary", "cache", "archive", "extract", "unzip", "tar", "zip", "lockfile", "atomic"],
+      "categories": ["filesystem_destructive"],
+      "factor": 0.4
+    },
+    {
+      "id": "configuration_loader",
+      "ecosystems": ["npm", "pypi"],
+      "names": ["dotenv", "dotenv-expand", "cross-env", "env-cmd", "rc", "config", "convict", "envalid", "env-var", "python-dotenv", "environs", "django-environ", "pydantic-settings", "dynaconf", "python-decouple", "ci-info", "is-ci", "supports-color", "debug", "browserslist"],
+      "keywords": ["env", "environment", "dotenv", "config", "configuration", "settings", "ci", "color", "colors", "terminal", "debug", "logging", "logger"],
+      "categories": ["env_access"],
+      "factor": 0.4
+    },
+    {
+      "id": "template_or_code_tool",
+      "ecosystems": ["npm"],
+      "names": ["ejs", "handlebars", "pug", "nunjucks", "lodash", "lodash.template", "underscore", "mustache", "vm2", "isolated-vm", "babel", "@babel/core", "@babel/runtime", "core-js", "regenerator-runtime", "acorn", "esprima", "terser", "uglify-js", "source-map-support", "ajv", "fast-json-stringify", "depd", "es-abstract", "get-intrinsic", "function-bind", "globalthis", "tslib", "require-from-string", "import-fresh", "resolve", "module-alias", "jiti", "esm", "ts-node"],
+      "keywords": ["template", "templates", "templating", "compiler", "transpiler", "sandbox", "eval", "interpreter", "repl", "polyfill", "shim", "runtime", "loader", "plugin", "plugins", "parser", "schema", "validator", "validation", "codegen", "jit", "module", "modules", "require"],
+      "categories": ["dynamic_code_execution"],
+      "factor": 0.4
+    },
+    {
+      "id": "native_addon",
+      "ecosystems": ["npm"],
+      "names": ["esbuild", "sharp", "bcrypt", "canvas", "sqlite3", "better-sqlite3", "node-sass", "fsevents", "re2", "@swc/core", "lightningcss", "@parcel/watcher", "bufferutil", "utf-8-validate", "node-pty", "cpu-features", "ssh2"],
+      "keywords": ["native", "binding", "bindings", "addon", "napi", "n-api", "node-api", "prebuild", "prebuilt", "node-gyp", "gyp", "wasm", "webassembly", "binary", "binaries", "rust", "c++"],
+      "categories": ["native_binary", "install_script"],
+      "factor": 0.5
+    },
+    {
+      "id": "py_http_client",
+      "ecosystems": ["pypi"],
+      "names": ["requests", "httpx", "urllib3", "aiohttp", "httpcore", "requests-toolbelt", "requests-oauthlib", "pycurl", "websocket-client", "websockets", "paramiko", "boto3", "botocore", "s3transfer", "google-api-core", "google-auth", "azure-core", "msal", "pip", "certifi", "dnspython", "tornado", "twisted", "gunicorn", "uvicorn", "flask", "django", "fastapi", "starlette", "werkzeug", "sentry-sdk", "grpcio"],
+      "keywords": ["http", "https", "request", "requests", "client", "server", "web", "framework", "api", "rest", "network", "socket", "websocket", "download", "cloud", "sdk", "aws", "azure", "gcp", "oauth", "telemetry", "asgi", "wsgi"],
+      "categories": ["network_access"],
+      "factor": 0.4
+    },
+    {
+      "id": "py_process_tool",
+      "ecosystems": ["pypi"],
+      "names": ["sh", "plumbum", "invoke", "fabric", "pexpect", "ptyprocess", "sarge", "delegator.py", "psutil", "gitpython", "pre-commit", "virtualenv", "tox", "nox", "pip", "pipx", "poetry", "pdm", "hatch", "uv", "click", "typer", "ipython", "jupyter-client", "ansible", "docker", "build"],
+      "keywords": ["cli", "command", "commands", "shell", "subprocess", "process", "processes", "spawn", "exec", "task", "tasks", "automation", "git", "build", "packaging", "virtualenv", "environment", "terminal", "console"],
+      "categories": ["process_execution"],
+      "factor": 0.4
+    },
+    {
+      "id": "py_build_tool",
+      "ecosystems": ["pypi"],
+      "names": ["setuptools", "wheel", "cython", "pip", "build", "hatchling", "flit-core", "poetry-core", "pdm-backend", "scikit-build", "scikit-build-core", "meson-python", "maturin", "setuptools-scm", "pybind11", "cffi", "numpy", "distlib", "virtualenv", "installer", "auditwheel", "delocate", "cmake", "ninja"],
+      "keywords": ["build", "builder", "packaging", "package", "distutils", "setuptools", "wheel", "compiler", "compile", "extension", "extensions", "cython", "installer"],
+      "categories": ["filesystem_destructive", "process_execution", "install_script", "dynamic_code_execution", "native_binary", "import_time_execution"],
+      "factor": 0.4
+    },
+    {
+      "id": "py_test_framework",
+      "ecosystems": ["pypi"],
+      "names": ["pytest", "pytest-cov", "coverage", "tox", "nox", "hypothesis", "mock", "pytest-xdist", "pytest-mock", "nose", "nose2", "unittest2", "doctest", "behave", "robotframework", "typeguard", "beartype"],
+      "keywords": ["test", "testing", "tests", "pytest", "coverage", "mock", "fixture", "fixtures", "unittest"],
+      "categories": ["process_execution", "dynamic_code_execution", "import_time_execution", "env_access"],
+      "factor": 0.4
+    },
+    {
+      "id": "py_code_tool",
+      "ecosystems": ["pypi"],
+      "names": ["jinja2", "mako", "chameleon", "attrs", "pydantic", "dataclasses-json", "cloudpickle", "dill", "numba", "sympy", "ipython", "astroid", "pylint", "black", "jedi", "parso", "six", "future", "typing-extensions", "importlib-metadata", "pluggy", "stevedore", "decorator", "wrapt"],
+      "keywords": ["template", "templates", "templating", "compiler", "jit", "interpreter", "repl", "serialization", "pickle", "plugin", "plugins", "loader", "codegen", "ast", "parser", "compatibility", "metaprogramming"],
+      "categories": ["dynamic_code_execution"],
+      "factor": 0.4
+    }
+  ]
+}

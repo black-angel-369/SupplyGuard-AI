@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "ecosystem": "pypi",
+  "description": "Weights of the PyPI maintainer signals. Same keys and the same values as npm where the signal means the same thing; weights are NOT raised to compensate for signals PyPI does not expose (lower confidence is the honest outcome). S2/S3 are self-declared metadata and their strength is capped at thresholds.weak_signal_cap. Rationale: docs/upgrade/MAINTAINER_ENGINE.md section 5.",
+  "weights": {
+    "S1": 0.40,
+    "S2": 0.25,
+    "S3": 0.35,
+    "S4": 0.30,
+    "S5": 0.25,
+    "S6": 0.15,
+    "S7": 0.30,
+    "S8": 0.35,
+    "S9": 0.35,
+    "S10": 0.20,
+    "S11": 0.05,
+    "S13": 0.25
+  },
+  "groups": {
+    "identity": ["S1", "S2", "S3"]
+  },
+  "combinations": [
+    {"id": "new_publisher_after_dormancy", "signals": ["S1", "S4"], "boost": 0.2,
+     "label": "The Trusted Publisher identity changes on a release after a long dormancy."},
+    {"id": "new_publisher_adds_dependency", "signals": ["S1", "S13"], "boost": 0.35,
+     "label": "The Trusted Publisher identity changes and a runtime dependency is added."},
+    {"id": "new_publisher_adds_install_script", "signals": ["S1", "S8"], "boost": 0.4,
+     "label": "The Trusted Publisher identity changes and the release becomes sdist-only."},
+    {"id": "provenance_lost_new_publisher", "signals": ["S9", "S1"], "boost": 0.35,
+     "label": "Provenance stops at the same time as the publisher identity changes."}
+  ],
+  "max_combination_boost": 0.6,
+  "levels": {"medium": 20, "high": 45, "critical": 75},
+  "single_signal_level_cap": "medium",
+  "confidence": {
+    "uncertain_credit": 0.5,
+    "data_quality_penalty": 0.1,
+    "minimum_data_quality_factor": 0.5
+  },
+  "thresholds": {
+    "dormancy_days": 365,
+    "burst_count": 4,
+    "burst_window_hours": 24,
+    "burst_robust_z": 3.5,
+    "burst_min_history_intervals": 4,
+    "young_days": 30,
+    "low_downloads": 1000,
+    "provenance_lookback": 3,
+    "weak_signal_cap": 0.3
+  }
+}

@@ -1,0 +1,143 @@
+{
+ "scan_id": "e71e306cf9ad493cad6f5d92cf0a1a51",
+ "status": "completed",
+ "created_at": "2026-10-29T11:23:45.906Z",
+ "updated_at": "2026-10-29T11:24:15.424Z",
+ "input_kind": "npm+pypi",
+ "input_name": "package-lock.json, uv.lock",
+ "input_sha256": "6f7f74c474ff491a443afc6b0f566ae7ba711980a86c1c03c0e1366e652c7ae9",
+ "input_size": 39554,
+ "inputs": [
+  {
+   "name": "package-lock.json",
+   "ecosystem": "npm",
+   "role": "lockfile",
+   "format": "package-lock.json",
+   "sha256": "d4db12393e7dc9d58cdc3162eaa491022cfcba89d613c3e05fac42a4868f75fc",
+   "size": 36947
+  },
+  {
+   "name": "uv.lock",
+   "ecosystem": "pypi",
+   "role": "lockfile",
+   "format": "uv.lock",
+   "sha256": "dd9d9bf7aa552e135871d5d73690fa5b3073cf6a668fe3dd88f33fc568becae4",
+   "size": 2607
+  }
+ ],
+ "stages": [
+  {
+   "name": "validate",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:45.906Z",
+   "finished_at": "2026-10-29T11:23:45.906Z",
+   "detail": "2 files, 39,554 bytes",
+   "duration_seconds": 0.001
+  },
+  {
+   "name": "parse",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:45.906Z",
+   "finished_at": "2026-10-29T11:23:45.925Z",
+   "detail": "npm: 82 packages; pypi: 9 packages",
+   "duration_seconds": 0.009
+  },
+  {
+   "name": "graph",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:45.925Z",
+   "finished_at": "2026-10-29T11:23:45.928Z",
+   "detail": "npm: 82 nodes, 143 edges; pypi: 9 nodes, 7 edges",
+   "duration_seconds": 0.002
+  },
+  {
+   "name": "blast",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:45.928Z",
+   "finished_at": "2026-10-29T11:23:45.937Z",
+   "detail": "npm: 82 packages analyzed; pypi: 9 packages analyzed",
+   "duration_seconds": 0.006
+  },
+  {
+   "name": "typosquat",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:45.937Z",
+   "finished_at": "2026-10-29T11:23:46.355Z",
+   "detail": "npm: 77 names checked, 0 suspicious; pypi: 9 names checked, 0 suspicious",
+   "duration_seconds": 0.416
+  },
+  {
+   "name": "package_metadata",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:46.357Z",
+   "finished_at": "2026-10-29T11:23:55.788Z",
+   "detail": "metadata 86/86",
+   "duration_seconds": 9.438
+  },
+  {
+   "name": "maintainer",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:55.788Z",
+   "finished_at": "2026-10-29T11:23:56.137Z",
+   "detail": "89/89 packages analyzed, 23 flagged",
+   "duration_seconds": 0.343
+  },
+  {
+   "name": "package_acquisition",
+   "status": "completed",
+   "started_at": "2026-10-29T11:23:56.137Z",
+   "finished_at": "2026-10-29T11:24:09.971Z",
+   "detail": "metadata 86/86, sources 31/34",
+   "duration_seconds": 13.83
+  },
+  {
+   "name": "behavioral",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:09.971Z",
+   "finished_at": "2026-10-29T11:24:15.104Z",
+   "detail": "31/34 packages analyzed, 78 findings",
+   "duration_seconds": 5.133
+  },
+  {
+   "name": "exposure",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:15.104Z",
+   "finished_at": "2026-10-29T11:24:15.144Z",
+   "detail": "npm: 50 reports; pypi: 9 reports",
+   "duration_seconds": 0.038
+  },
+  {
+   "name": "aggregate",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:15.148Z",
+   "finished_at": "2026-10-29T11:24:15.152Z",
+   "detail": "npm: LOW; pypi: LOW",
+   "duration_seconds": 0.001
+  },
+  {
+   "name": "unified",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:15.152Z",
+   "finished_at": "2026-10-29T11:24:15.272Z",
+   "detail": "89/89 packages assessed, project medium",
+   "duration_seconds": 0.119
+  },
+  {
+   "name": "serialize",
+   "status": "completed",
+   "started_at": "2026-10-29T11:24:15.278Z",
+   "finished_at": "2026-10-29T11:24:15.281Z",
+   "detail": "2 ecosystems serialized",
+   "duration_seconds": 0.004
+  }
+ ],
+ "error_detail": null,
+ "schema_version": "3.0",
+ "links": {
+  "self": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51",
+  "result": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/result",
+  "cancel": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/cancel",
+  "report_json": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/report.json",
+  "report_pdf": "/api/v2/scans/e71e306cf9ad493cad6f5d92cf0a1a51/report.pdf"
+ }
+}

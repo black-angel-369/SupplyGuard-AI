@@ -1,0 +1,58 @@
+=================================================================
+SUPPLYGUARD — BLAST RADIUS EDGE-CASE EVALUATION
+=================================================================
+
+===== CYCLIC_DEPENDENCIES =====
+[PASS] BFS  A               reach=50.00% impact=50.00%
+[PASS] BFS  B               reach=50.00% impact=50.00%
+[PASS] BFS  C               reach=50.00% impact=50.00%
+[PASS] BFS  D               reach=0.00% impact=0.00%
+[PASS] DFS  A               reach=50.00% impact=50.00%
+[PASS] DFS  B               reach=50.00% impact=50.00%
+[PASS] DFS  C               reach=50.00% impact=50.00%
+[PASS] DFS  D               reach=0.00% impact=0.00%
+
+===== SHARED_DEPENDENCY =====
+[PASS] BFS  Application     reach=75.00% impact=0.00%
+[PASS] BFS  A               reach=25.00% impact=25.00%
+[PASS] BFS  B               reach=25.00% impact=25.00%
+[PASS] BFS  C               reach=0.00% impact=75.00%
+[PASS] DFS  Application     reach=75.00% impact=0.00%
+[PASS] DFS  A               reach=25.00% impact=25.00%
+[PASS] DFS  B               reach=25.00% impact=25.00%
+[PASS] DFS  C               reach=0.00% impact=75.00%
+
+===== DISCONNECTED_AND_UNKNOWN =====
+[PASS] BFS  X               reach=33.33% impact=0.00%
+[PASS] BFS  Y               reach=0.00% impact=33.33%
+[PASS] BFS  Z               reach=0.00% impact=0.00%
+[PASS] BFS  Unknown         reach=0.00% impact=0.00%
+[PASS] DFS  X               reach=33.33% impact=0.00%
+[PASS] DFS  Y               reach=0.00% impact=33.33%
+[PASS] DFS  Z               reach=0.00% impact=0.00%
+[PASS] DFS  Unknown         reach=0.00% impact=0.00%
+
+===== SELF_LOOP =====
+[PASS] BFS  A               reach=50.00% impact=0.00%
+[PASS] BFS  B               reach=0.00% impact=50.00%
+[PASS] DFS  A               reach=50.00% impact=0.00%
+[PASS] DFS  B               reach=0.00% impact=50.00%
+
+===== EMPTY_GRAPH =====
+[PASS] BFS  Unknown         reach=0.00% impact=0.00%
+[PASS] DFS  Unknown         reach=0.00% impact=0.00%
+
+=================================================================
+EDGE-CASE EVALUATION RESULTS
+=================================================================
+Scenarios   : 5
+Total cases : 30
+Passed      : 30
+Failed      : 0
+Status      : PASS
+
+Report saved:
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\blast_edge_cases_20261026_225242_776210.json
+
+SHA-256:
+3478fc84e5d1453031e44747fdcebfe9635f101c3f1d68ad4f49bf303d986767

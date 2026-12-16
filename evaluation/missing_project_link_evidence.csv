@@ -1,0 +1,5 @@
+﻿"package_name","ecosystem","project_url","evidence","review_status"
+"unplugin-imagemin","npm","https://github.com/unplugin/unplugin-imagemin","Repository README documents package and installation.","pending"
+"fastapi-plugins","pypi","https://github.com/madkote/fastapi-plugins","Repository README documents package installation.","pending"
+"pytest-insta","pypi","https://github.com/vberlier/pytest-insta","Repository documents package installation.","pending"
+"pytest-picked","pypi","https://github.com/anapaulagomes/pytest-picked","Repository documents package installation.","pending"

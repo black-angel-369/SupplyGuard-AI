@@ -1,0 +1,134 @@
+package_name,ecosystem,category,expected_label,predicted_label,classification_correct,expected_target,correct_target_found,known_reference,top_match,top_match_ecosystem,confidence,ai_similarity,detection_count,reason,attack_types,pathway,dismissed_detections,context_status
+semvver,npm,repetition,1,1,True,semver,True,False,semver,npm,0.8357,0.8858,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+minimmatch,npm,repetition,1,1,True,minimatch,True,False,minimatch,npm,0.8048,0.6592,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+debbug,npm,repetition,1,1,True,debug,True,False,debug,npm,0.8,0.3573,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+ansi-sstyles,npm,repetition,1,1,True,ansi-styles,True,False,ansi-styles,npm,0.8539,0.8338,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+brace-exxpansion,npm,repetition,1,1,True,brace-expansion,True,False,brace-expansion,npm,0.8439,0.7355,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+strip--ansi,npm,repetition,1,0,False,strip-ansi,False,False,,,,,0,,,,0,not_requested
+ansi-rregex,npm,repetition,1,1,True,ansi-regex,True,False,ansi-regex,npm,0.8,0.498,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+supportss-color,npm,repetition,1,1,True,supports-color,True,False,supports-color,npm,0.8973,0.9605,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+chaalk,npm,repetition,1,1,True,chalk,True,False,chalk,npm,0.8,0.2321,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+commaander,npm,repetition,1,1,True,commander,True,False,commander,npm,0.8,0.321,1,One-character package-name variation targeting a popular package.,insertion;repetition,legacy,0,not_requested
+ansistyles,npm,delimiter_confusion,1,1,True,ansi-styles,True,False,ansi-styles,npm,0.9007,0.6689,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+braceexpansion,npm,delimiter_confusion,1,1,True,brace-expansion,True,False,brace-expansion,npm,0.9342,0.7808,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+stripansi,npm,delimiter_confusion,1,1,True,strip-ansi,True,False,strip-ansi,npm,0.8674,0.5581,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+ansiregex,npm,delimiter_confusion,1,1,True,ansi-regex,True,False,ansi-regex,npm,0.85,0.2788,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+supportscolor,npm,delimiter_confusion,1,1,True,supports-color,True,False,supports-color,npm,0.9748,0.916,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+lrucache,npm,delimiter_confusion,1,1,True,lru-cache,True,False,lru-cache,npm,0.8821,0.607,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+stringwidth,npm,delimiter_confusion,1,1,True,string-width,True,False,string-width,npm,0.9656,0.8853,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+wrapansi,npm,delimiter_confusion,1,1,True,wrap-ansi,True,False,wrap-ansi,npm,0.8801,0.6003,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+emojiregex,npm,delimiter_confusion,1,1,True,emoji-regex,True,False,emoji-regex,npm,0.9077,0.6924,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+typefest,npm,delimiter_confusion,1,1,True,type-fest,True,False,type-fest,npm,0.9331,0.777,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+sernver,npm,ascii_lookalike,1,1,True,semver,True,False,semver,npm,0.9108,0.5365,1,Look-alike characters imitating a popular package name.,ascii_lookalike,ascii_lookalike,0,not_requested
+rninimatch,npm,ascii_lookalike,1,1,True,minimatch,True,False,minimatch,npm,0.631,0.462,1,Very small package-name difference supported by lexical and semantic similarity.,ascii_lookalike,legacy,0,not_requested
+clebug,npm,ascii_lookalike,1,1,True,debug,True,False,debug,npm,0.8649,0.1487,1,Look-alike characters imitating a popular package name.,ascii_lookalike,ascii_lookalike,0,not_requested
+ansi-sty1es,npm,ascii_lookalike,1,1,True,ansi-styles,True,False,ansi-styles,npm,0.8,0.5965,1,One-character package-name variation targeting a popular package.,substitution;ascii_lookalike,legacy,0,not_requested
+brace-expansi0n,npm,ascii_lookalike,1,1,True,brace-expansion,True,False,brace-expansion,npm,0.8291,0.688,1,One-character package-name variation targeting a popular package.,substitution;ascii_lookalike,legacy,0,not_requested
+supp0rts-color,npm,ascii_lookalike,1,1,True,supports-color,True,False,supports-color,npm,0.8024,0.5943,1,One-character package-name variation targeting a popular package.,substitution;ascii_lookalike,legacy,0,not_requested
+cha1k,npm,ascii_lookalike,1,1,True,chalk,True,False,chalk,npm,0.8,0.174,1,One-character package-name variation targeting a popular package.,substitution;ascii_lookalike,legacy,0,not_requested
+cornmander,npm,ascii_lookalike,1,1,True,commander,True,False,commander,npm,0.9018,0.3184,1,Look-alike characters imitating a popular package name.,ascii_lookalike,ascii_lookalike,0,not_requested
+1ru-cache,npm,ascii_lookalike,1,1,True,lru-cache,True,False,lru-cache,npm,0.8373,0.8491,1,One-character package-name variation targeting a popular package.,substitution;ascii_lookalike,legacy,0,not_requested
+string-vvidth,npm,ascii_lookalike,1,1,True,string-width,True,False,string-width,npm,0.659,0.4846,1,Very small package-name difference supported by lexical and semantic similarity.,ascii_lookalike,legacy,0,not_requested
+sember,npm,keyboard_adjacent,1,1,True,semver,True,False,semver,npm,0.8,0.7184,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+minijatch,npm,keyboard_adjacent,1,1,True,minimatch,True,False,minimatch,npm,0.8,0.6187,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+degug,npm,keyboard_adjacent,1,1,True,debug,True,False,debug,npm,0.8,0.5084,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+ansi-atyles,npm,keyboard_adjacent,1,1,True,ansi-styles,True,False,ansi-styles,npm,0.8032,0.6527,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+brace-ecpansion,npm,keyboard_adjacent,1,1,True,brace-expansion,True,False,brace-expansion,npm,0.8397,0.7302,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+strippansi,npm,keyboard_adjacent,1,1,True,strip-ansi,True,False,strip-ansi,npm,0.813,0.6919,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+ansi-degex,npm,keyboard_adjacent,1,1,True,ansi-regex,True,False,ansi-regex,npm,0.8,0.4873,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+supporta-color,npm,keyboard_adjacent,1,1,True,supports-color,True,False,supports-color,npm,0.8703,0.8659,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+chqlk,npm,keyboard_adjacent,1,1,True,chalk,True,False,chalk,npm,0.8,0.3063,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+commqnder,npm,keyboard_adjacent,1,1,True,commander,True,False,commander,npm,0.8,0.2723,1,One-character package-name variation targeting a popular package.,substitution;keyboard_adjacent,legacy,0,not_requested
+semver-api,npm,combosquat,1,1,True,semver,True,False,semver,npm,0.7651,0.6604,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+minimatch-cli,npm,combosquat,1,1,True,minimatch,True,False,minimatch,npm,0.8002,0.8012,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+debug-core,npm,combosquat,1,1,True,debug,True,False,debug,npm,0.7791,0.7175,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+chalk-dev,npm,combosquat,1,1,True,chalk,True,False,chalk,npm,0.8057,0.8283,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+commander-helper,npm,combosquat,1,1,True,commander,True,False,commander,npm,0.7972,0.7947,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+tslib-js,npm,combosquat,1,1,True,tslib,True,False,tslib,npm,0.7965,0.7944,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+picomatch-lib,npm,combosquat,1,1,True,picomatch,True,False,picomatch,npm,0.8027,0.8196,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+minipass-node,npm,combosquat,1,1,True,minipass,True,False,minipass,npm,0.802,0.8219,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+which-official,npm,combosquat,1,1,True,which,True,False,which,npm,0.7394,0.5738,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+yallist-plugin,npm,combosquat,1,1,True,yallist,True,False,yallist,npm,0.7872,0.7697,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+@esbuildd/linux-x64,npm,scope_confusion,1,1,True,@esbuild/linux-x64,True,False,@esbuild/linux-x64,npm,0.9082,0.9828,1,One-character package-name variation targeting a popular package.,insertion;repetition;scope_confusion,legacy,0,not_requested
+@babell/types,npm,scope_confusion,1,1,True,@babel/types,True,False,@babel/types,npm,0.8888,0.9734,1,One-character package-name variation targeting a popular package.,insertion;repetition;scope_confusion,legacy,0,not_requested
+@babell/parser,npm,scope_confusion,1,1,True,@babel/parser,True,False,@babel/parser,npm,0.8935,0.9741,1,One-character package-name variation targeting a popular package.,insertion;repetition;scope_confusion,legacy,0,not_requested
+@typess/estree,npm,scope_confusion,1,1,True,@types/estree,True,False,@types/estree,npm,0.8983,0.993,1,One-character package-name variation targeting a popular package.,insertion;repetition;scope_confusion,legacy,0,not_requested
+@babell/helper-validator-identifier,npm,scope_confusion,1,1,True,@babel/helper-validator-identifier,True,False,@babel/helper-validator-identifier,npm,0.9274,0.9869,1,One-character package-name variation targeting a popular package.,insertion;repetition;scope_confusion,legacy,0,not_requested
+esbuild-linux-x64,npm,scope_confusion,1,1,True,@esbuild/linux-x64,True,False,@esbuild/linux-x64,npm,0.974,0.9135,1,Delimiter variation targeting a popular package (potential typosquat).,substitution;omission;scope_confusion,legacy,0,not_requested
+babel-parser,npm,scope_confusion,1,1,True,@babel/parser,True,False,@babel/parser,npm,0.9433,0.8109,1,Delimiter variation targeting a popular package (potential typosquat).,substitution;omission;scope_confusion,legacy,0,not_requested
+types-estree,npm,scope_confusion,1,1,True,@types/estree,True,False,@types/estree,npm,0.9371,0.7905,1,Delimiter variation targeting a popular package (potential typosquat).,substitution;omission;scope_confusion,legacy,0,not_requested
+babel-helper-validator-identifier,npm,scope_confusion,1,1,True,@babel/helper-validator-identifier,True,False,@babel/helper-validator-identifier,npm,0.98,0.9334,1,Delimiter variation targeting a popular package (potential typosquat).,substitution;omission;scope_confusion,legacy,0,not_requested
+radix-ui-react-primitive,npm,scope_confusion,1,1,True,@radix-ui/react-primitive,True,False,@radix-ui/react-primitive,npm,0.9838,0.9461,1,Delimiter variation targeting a popular package (potential typosquat).,substitution;omission;scope_confusion,legacy,0,not_requested
+vite-plugin-inspect,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-checker,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-pwa,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-compression,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-html,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-mock,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-pages,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-eslint,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-node,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-solid,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-auto-import,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-vue-components,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-icons,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-fonts,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-turbo-console,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-vue-router,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-dts,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-imagemin,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+unplugin-swc,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-vue-devtools,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-vue-inspector,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-vue-layouts,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-svg-icons,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-static-copy,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-top-level-await,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-wasm,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-live-reload,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-federation,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vite-plugin-ssr,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,1,not_requested
+vite-plugin-singlefile,npm,legitimate_unfamiliar,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+lodash-fp,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+chalk-animation,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+axios-mock-adapter,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+express-validator,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+moment-range,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+debug-log,npm,legitimate_lookalike,0,1,False,,N/A,False,debuglog,npm,0.861,0.5368,1,Delimiter variation targeting a popular package (potential typosquat).,delimiter_confusion,legacy,0,not_requested
+uuid-random,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+nanoid-dictionary,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+colors-cli,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+rimraf-promise,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+mkdirp-promise,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+glob-promise,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+fs-extra-promise,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+dotenv-safe,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+mongoose-paginate-v2,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+redis-mock,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+jest-mock-extended,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+ts-node-dev,npm,legitimate_lookalike,0,1,False,,N/A,False,ts-node,npm,0.6775,0.8591,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+prettier-eslint,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+next-auth,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+chokidar-cli,npm,legitimate_lookalike,0,1,False,,N/A,False,chokidar,npm,0.7891,0.8058,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+pinia-plugin-persistedstate,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+yup-password,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+helmet-csp,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+cors-anywhere,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+body-parser-xml,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+cookie-session,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+jsonwebtoken-esm,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+sharp-cli,npm,legitimate_lookalike,0,1,False,,N/A,False,sharp,npm,0.7009,0.738,1,Popular package name combined with a generic affix (possible combosquat).,combosquat,combosquat,0,not_requested
+lodash-id,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+lodash-webpack-plugin,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+react-router-config,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+redux-logger,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+axios-cache-interceptor,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+express-async-handler,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+express-fileupload,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+express-http-proxy,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+moment-business-days,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+chalk-pipe,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+eslint-define-config,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+vitest-mock-extended,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+jest-extended,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested
+commander-completion,npm,legitimate_lookalike,0,0,True,,N/A,False,,,,,0,,,,0,not_requested

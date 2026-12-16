@@ -1,0 +1,128 @@
+.sg-drawer-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+}
+
+.sg-drawer-scrim {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  background: var(--sg-overlay);
+  border: 0;
+  cursor: default;
+}
+
+.sg-drawer {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  width: min(640px, 100vw);
+  background: var(--sg-bg-elevated);
+  border-left: 1px solid var(--sg-border-strong);
+  box-shadow: var(--sg-shadow-lg);
+  color: var(--sg-text);
+}
+
+.sg-drawer-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--sg-space-3);
+  padding: var(--sg-space-4) var(--sg-space-5);
+  border-bottom: 1px solid var(--sg-border);
+}
+
+.sg-drawer-head h2 {
+  margin: var(--sg-space-2) 0;
+  font-size: var(--sg-text-lg);
+  overflow-wrap: anywhere;
+}
+
+.sg-drawer-body {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sg-space-4);
+  padding: var(--sg-space-4) var(--sg-space-5) var(--sg-space-6);
+}
+
+.sg-drawer-section {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sg-space-2);
+  padding-bottom: var(--sg-space-4);
+  border-bottom: 1px solid var(--sg-border);
+  font-size: var(--sg-text-sm);
+}
+
+.sg-drawer-section > header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--sg-space-2);
+}
+
+.sg-drawer-section h3 {
+  margin: 0;
+  font-size: var(--sg-text-md);
+}
+
+.sg-drawer-section p {
+  margin: 0;
+  line-height: var(--sg-leading);
+  overflow-wrap: anywhere;
+}
+
+.sg-drawer-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--sg-space-2) var(--sg-space-4);
+  margin: 0;
+}
+
+.sg-drawer-facts dt {
+  font-size: var(--sg-text-xs);
+  color: var(--sg-text-muted);
+}
+
+.sg-drawer-facts dd {
+  margin: 2px 0 0;
+}
+
+.sg-drawer-list {
+  margin: 0;
+  padding-left: var(--sg-space-5);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow-wrap: anywhere;
+}
+
+.sg-mini-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--sg-text-xs);
+}
+
+.sg-mini-table th,
+.sg-mini-table td {
+  padding: 6px 8px;
+  border-bottom: 1px solid var(--sg-border);
+  text-align: left;
+}
+
+.sg-mini-table th {
+  color: var(--sg-text-muted);
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .sg-drawer-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

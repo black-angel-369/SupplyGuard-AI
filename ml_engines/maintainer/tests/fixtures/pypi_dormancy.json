@@ -1,0 +1,17 @@
+{
+  "format": "compact",
+  "ecosystem": "pypi",
+  "note": "No attestations (provenance not reported); a 3-year dormancy, then a release whose self-declared author changed.",
+  "name": "quietpkg",
+  "series": [
+    {"count": 6, "start": "2018-01-01T00:00:00Z", "interval_days": 90, "version": "0.{i}.0",
+     "files": ["wheel", "sdist"], "provenance": null,
+     "requires": {"six": "six>=1.10"}, "repository": "https://github.com/quiet/quietpkg",
+     "declared": {"author": "Quinn Old"}}
+  ],
+  "versions": [
+    {"version": "0.6.0", "time": "2022-04-01T00:00:00Z", "files": ["wheel", "sdist"], "provenance": null,
+     "requires": {"six": "six>=1.10"}, "repository": "https://github.com/quiet/quietpkg",
+     "declared": {"author": "Zed New"}}
+  ]
+}

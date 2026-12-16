@@ -1,0 +1,65 @@
+.sg-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sg-space-3);
+  padding: var(--sg-space-6) var(--sg-space-4);
+  border: 1px dashed var(--sg-border);
+  border-radius: var(--sg-radius-lg);
+  background: var(--sg-surface);
+  color: var(--sg-text);
+  text-align: center;
+}
+
+.sg-state h3 {
+  margin: 0;
+  font-size: var(--sg-text-md);
+}
+
+.sg-state p {
+  margin: 0;
+  max-width: 60ch;
+}
+
+.sg-state.error {
+  border-style: solid;
+  border-color: var(--sg-sev-critical-solid);
+}
+
+.sg-state-icon {
+  font-size: 28px;
+  color: var(--sg-text-faint);
+}
+
+.sg-state[aria-busy="true"] {
+  align-items: stretch;
+}
+
+.sg-skeleton {
+  height: 14px;
+  border-radius: var(--sg-radius-sm);
+  background: linear-gradient(90deg, var(--sg-surface-2) 25%, var(--sg-border) 50%, var(--sg-surface-2) 75%);
+  background-size: 200% 100%;
+  animation: sg-shimmer 1.4s ease-in-out infinite;
+}
+
+.sg-skeleton.title {
+  height: 24px;
+  width: 40%;
+}
+
+@keyframes sg-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sg-skeleton {
+    animation: none;
+  }
+}

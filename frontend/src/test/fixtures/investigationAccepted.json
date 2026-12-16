@@ -1,0 +1,11 @@
+{
+ "scan_id": "13ea960be4294946969fea2fccdf904c",
+ "status": "queued",
+ "links": {
+  "self": "/api/v2/scans/13ea960be4294946969fea2fccdf904c",
+  "result": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/result",
+  "cancel": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/cancel",
+  "report_json": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/report.json",
+  "report_pdf": "/api/v2/scans/13ea960be4294946969fea2fccdf904c/report.pdf"
+ }
+}

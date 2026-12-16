@@ -1,0 +1,69 @@
+{
+  "schema_version": "1.0",
+  "case_id": "B2_node_ipc_peacenotwar",
+  "title": "node-ipc 9.2.2 adds the peacenotwar dependency (npm, 2022)",
+  "ecosystem": "npm",
+  "disclosure_date": "2022-03-16",
+  "references": [
+    {
+      "url": "https://github.com/advisories/GHSA-8gr3-2gjw-jj7g",
+      "description": "GitHub advisory GHSA-8gr3-2gjw-jj7g (hidden functionality in node-ipc 9.2.2)",
+      "verified": "2026-10-29 via the OSV record: affected exactly 9.2.2; a dependency writes a file to disk unrelated to the package; absent before 9.2.2; published 2022-03-16."
+    }
+  ],
+  "packages": [
+    {
+      "name": "node-ipc",
+      "malicious_version": "9.2.2",
+      "baseline_version": "9.2.1",
+      "registry_fetch_allowed": true,
+      "version_verification": "9.2.2 per GHSA-8gr3-2gjw-jj7g; 9.2.1 is taken as the predecessor (to be confirmed by snapshot-metadata).",
+      "artifact": {
+        "path": "B2_node_ipc_peacenotwar/node-ipc/9.2.2",
+        "source_description": "user-supplied archived tarball node-ipc-9.2.2.tgz (reported removed from npm)"
+      },
+      "baseline_artifact": {
+        "path": "B2_node_ipc_peacenotwar/node-ipc/9.2.1",
+        "source_description": "npm registry (fetch-registry; integrity verified) if still published"
+      },
+      "metadata_snapshot": {
+        "path": "B2_node_ipc_peacenotwar/node-ipc/packument.json",
+        "as_of": "2022-03-15",
+        "source_description": "optional user-supplied archived packument; otherwise the live packument cached by snapshot-metadata"
+      }
+    }
+  ],
+  "expected_indicators": [
+    {
+      "indicator_id": "B2-B1",
+      "engine": "behavioral",
+      "category": "dependency_change",
+      "package": "node-ipc",
+      "introduced": true,
+      "description": "9.2.2 adds the peacenotwar dependency compared with 9.2.1.",
+      "source_reference": "https://github.com/advisories/GHSA-8gr3-2gjw-jj7g"
+    },
+    {
+      "indicator_id": "B2-M1",
+      "engine": "maintainer",
+      "category": "dependency_added_on_patch",
+      "package": "node-ipc",
+      "description": "A dependency was added in a patch release (S13).",
+      "source_reference": "https://github.com/advisories/GHSA-8gr3-2gjw-jj7g"
+    },
+    {
+      "indicator_id": "B2-M2",
+      "engine": "maintainer",
+      "category": "new_publisher_on_installed",
+      "package": "node-ipc",
+      "polarity": "absent",
+      "description": "Same long-standing publisher (insider): S1 must NOT be observed.",
+      "source_reference": "https://github.com/advisories/GHSA-8gr3-2gjw-jj7g"
+    }
+  ],
+  "notes": "The file-writing behavior lives in the peacenotwar dependency, not in node-ipc itself; only the dependency addition is visible in node-ipc's own diff.",
+  "known_limitations": [
+    "The behavior is in a separate package (peacenotwar), which is not part of this case's artifacts.",
+    "9.2.2 was reported removed from npm; maintainer indicators need an archived packument or are unavailable."
+  ]
+}

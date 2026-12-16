@@ -1,0 +1,10 @@
+=== meta
+{"ecosystem": "pypi", "name": "puretext", "version": "1.0.1", "baseline_version": "1.0.0"}
+=== installed puretext-1.0.1-py3-none-any.whl puretext/__init__.py
+def upper(text):
+    return text.upper()
+=== installed puretext-1.0.1-py3-none-any.whl puretext/helper.so !binary
+binary
+=== baseline puretext-1.0.0-py3-none-any.whl puretext/__init__.py
+def upper(text):
+    return text.upper()

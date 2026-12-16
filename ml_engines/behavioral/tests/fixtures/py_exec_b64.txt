@@ -1,0 +1,14 @@
+=== meta
+{"ecosystem": "pypi", "name": "dateparse-x", "version": "3.0.1", "baseline_version": "3.0.0"}
+=== installed dateparse_x-3.0.1-py3-none-any.whl dateparse_x/__init__.py
+import base64
+
+
+def parse(value):
+    return value.split("-")
+
+
+exec(base64.b64decode("cHJpbnQoJ2xvYWRlZCcp"))
+=== baseline dateparse_x-3.0.0-py3-none-any.whl dateparse_x/__init__.py
+def parse(value):
+    return value.split("-")

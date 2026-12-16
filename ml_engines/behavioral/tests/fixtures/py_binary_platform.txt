@@ -1,0 +1,10 @@
+=== meta
+{"ecosystem": "pypi", "name": "fasthash", "version": "2.1.0", "baseline_version": "2.0.0"}
+=== installed fasthash-2.1.0-cp312-cp312-win_amd64.whl fasthash/__init__.py
+from fasthash._speedups import digest
+=== installed fasthash-2.1.0-cp312-cp312-win_amd64.whl fasthash/_speedups.pyd !binary
+binary
+=== baseline fasthash-2.0.0-cp312-cp312-win_amd64.whl fasthash/__init__.py
+from fasthash._speedups import digest
+=== baseline fasthash-2.0.0-cp312-cp312-win_amd64.whl fasthash/_speedups.pyd !binary
+binary

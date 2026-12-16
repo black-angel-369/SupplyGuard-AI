@@ -1,0 +1,36 @@
+# SupplyGuard local data: job database and caches (SUPPLYGUARD_DATA_DIR /
+# SUPPLYGUARD_CACHE_DIR defaults). Never commit scan history.
+.supplyguard/
+
+# Legacy pickle cache: superseded by embeddings.npy + reference_names.json.
+# Pickle files can execute code when loaded, so it must not be shipped.
+ml_engines/typosquat/legacy/embeddings_cache.pkl
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Evaluation backups written by review_package.py / repair_invalid_review.py
+evaluation/*.backup_*
+evaluation/*.invalid_review_backup_*
+
+# Phase 9 historical validation: user-supplied (possibly malicious)
+# artifacts and the offline registry cache. Never commit them; only
+# evaluation/historical/artifacts.lock.json (hashes only) is committed.
+evaluation/historical/artifacts/
+
+# Phase 10 tool outputs: coverage data, Hypothesis example database,
+# cProfile dumps from evaluation/performance/benchmark_scan.py --profile.
+.coverage
+.coverage.*
+htmlcov/
+.hypothesis/
+evaluation/performance/results/*.pstats
+
+# Local environment files can contain credentials. Keep examples committed.
+.env
+.env.*
+!.env.example
+!**/.env.example

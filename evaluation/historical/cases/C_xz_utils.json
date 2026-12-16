@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "case_id": "C_xz_utils",
+  "title": "XZ Utils backdoor, CVE-2024-3094 (non-npm, release tarballs)",
+  "ecosystem": "non-npm",
+  "experimental": true,
+  "labels": ["experimental adapter", "non-npm", "retrospective"],
+  "disclosure_date": "2024-03-29",
+  "references": [
+    {
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3094",
+      "description": "CVE-2024-3094 (malicious code in distributed source)",
+      "verified": "2026-10-29 via the OSV record CVE-2024-3094 / GHSA-rxwq-x6h5-x525: affected xz 5.6.0 and 5.6.1; summary \"malicious code in distributed source\"."
+    },
+    {
+      "url": "https://www.openwall.com/lists/oss-security/2024/03/29/4",
+      "description": "Original oss-security disclosure (release tarball vs repository, m4/build-to-host.m4, test files)",
+      "verified": "2026-10-29: listed among the CVE references; the analysis content was not re-read in this session."
+    }
+  ],
+  "packages": [
+    {
+      "name": "xz",
+      "ecosystem": "non-npm",
+      "adapter": "autotools",
+      "malicious_version": "5.6.1",
+      "baseline_version": "5.4.6",
+      "registry_fetch_allowed": false,
+      "version_verification": "5.6.1 per CVE-2024-3094 (affected 5.6.0, 5.6.1); 5.4.6 is a prior release of the stable branch.",
+      "artifact": {
+        "path": "C_xz_utils/xz/5.6.1",
+        "source_description": "user-supplied release tarball xz-5.6.1.tar.gz / .tar.xz (e.g. from a distribution snapshot mirror)"
+      },
+      "baseline_artifact": {
+        "path": "C_xz_utils/xz/5.4.6",
+        "source_description": "user-supplied release tarball xz-5.4.6.tar.gz / .tar.xz"
+      },
+      "repository_snapshot": {
+        "path": "C_xz_utils/xz/git-v5.6.1",
+        "source_description": "user-supplied archive of the v5.6.1 git tag (e.g. a Software Heritage snapshot)"
+      },
+      "release_history": {
+        "path": "C_xz_utils/xz/release_history.json",
+        "source_description": "optional user-written [{version, date, released_by}] from the git tag / announcement history"
+      },
+      "metadata_snapshot": {
+        "path": null,
+        "as_of": "2024-03-28",
+        "source_description": "no registry: maintainer-equivalent data only from the user-supplied release history"
+      }
+    }
+  ],
+  "expected_indicators": [
+    {
+      "indicator_id": "C-R1",
+      "engine": "release_adapter",
+      "category": ["release_only_file", "release_differs_from_repo"],
+      "package": "xz",
+      "file_glob": "m4/build-to-host.m4",
+      "description": "m4/build-to-host.m4 in the release tarball is absent from (or differs from) the repository.",
+      "source_reference": "https://www.openwall.com/lists/oss-security/2024/03/29/4"
+    },
+    {
+      "indicator_id": "C-R2",
+      "engine": "release_adapter",
+      "category": "suspicious_build_script",
+      "package": "xz",
+      "rule_ids": ["tr_substitution_chain"],
+      "file_glob": "m4/build-to-host.m4",
+      "description": "tr character-substitution chain decoding hidden data in the m4 macro.",
+      "source_reference": "https://www.openwall.com/lists/oss-security/2024/03/29/4"
+    },
+    {
+      "indicator_id": "C-R3",
+      "engine": "release_adapter",
+      "category": "suspicious_build_script",
+      "package": "xz",
+      "rule_ids": ["test_fixture_extraction"],
+      "file_glob": "m4/build-to-host.m4",
+      "description": "The m4 macro extracts data from a test fixture file.",
+      "source_reference": "https://www.openwall.com/lists/oss-security/2024/03/29/4"
+    },
+    {
+      "indicator_id": "C-R4",
+      "engine": "release_adapter",
+      "category": "suspicious_build_script",
+      "package": "xz",
+      "rule_ids": ["eval_computed"],
+      "file_glob": "m4/build-to-host.m4",
+      "description": "eval of a computed string in the m4 macro.",
+      "source_reference": "https://www.openwall.com/lists/oss-security/2024/03/29/4"
+    },
+    {
+      "indicator_id": "C-R5",
+      "engine": "release_adapter",
+      "category": "suspicious_build_script",
+      "package": "xz",
+      "rule_ids": ["byte_slice_to_decompressor"],
+      "description": "head/tail -c byte slicing piped into a decompressor.",
+      "source_reference": "https://www.openwall.com/lists/oss-security/2024/03/29/4",
+      "expected_note": "Per the published analysis the byte slicing is in the second-stage script hidden inside a test fixture, not in plain build-script text: an FN is expected."
+    },
+    {
+      "indicator_id": "C-R6",
+      "engine": "release_adapter",
+      "category": "new_high_entropy_test_file",
+      "package": "xz",
+      "file_glob": "tests/files/*",
+      "description": "New high-entropy binary test files carrying the payload.",
+      "source_reference": "https://www.openwall.com/lists/oss-security/2024/03/29/4"
+    },
+    {
+      "indicator_id": "C-R7",
+      "engine": "release_adapter",
+      "category": "new_releaser",
+      "package": "xz",
+      "description": "The release was made by an account that gained release responsibility recently (maintainer-equivalent).",
+      "source_reference": "https://www.openwall.com/lists/oss-security/2024/03/29/4",
+      "expected_note": "Only evaluable from a user-supplied release history."
+    }
+  ],
+  "notes": "EXPERIMENTAL adapter, non-npm, retrospective. Not part of the production scan pipeline. Release tarballs are read as bytes; never configured, built or run.",
+  "known_limitations": [
+    "Experimental, non-npm, retrospective adapter: patterns were chosen knowing the published analysis.",
+    "The backdoor's object code was injected at build time from test fixtures; static reading of the tarball can show the divergence and the m4 constructs, not the backdoor itself.",
+    "Maintainer-equivalent signals exist only if a release history is supplied."
+  ]
+}

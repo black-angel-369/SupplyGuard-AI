@@ -1,0 +1,337 @@
+{
+ "documents": {
+  "project": {
+   "info": {
+    "author": null,
+    "home_page": null,
+    "maintainer": null,
+    "name": "Flask",
+    "project_urls": {
+     "Changes": "https://flask.palletsprojects.com/page/changes/",
+     "Chat": "https://discord.gg/pallets",
+     "Documentation": "https://flask.palletsprojects.com/",
+     "Donate": "https://palletsprojects.com/donate",
+     "Source": "https://github.com/pallets/flask/"
+    },
+    "requires_dist": [
+     "blinker>=1.9.0",
+     "click>=8.1.3",
+     "importlib-metadata>=3.6.0; python_version < \"3.10\"",
+     "itsdangerous>=2.2.0",
+     "jinja2>=3.1.2",
+     "markupsafe>=2.1.1",
+     "werkzeug>=3.1.0",
+     "asgiref>=3.2; extra == \"async\"",
+     "python-dotenv; extra == \"dotenv\""
+    ],
+    "version": "3.1.3",
+    "yanked": false,
+    "yanked_reason": null
+   },
+   "ownership": {
+    "organization": "pallets",
+    "roles": []
+   },
+   "releases": {
+    "3.0.1": [
+     {
+      "filename": "flask-3.0.1-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "ca631a507f6dfe6c278ae20112cea3ff54ff2216390bf8880f6b035a5354af13",
+      "size": 101243,
+      "upload_time_iso_8601": "2024-01-18T20:02:43.898152Z",
+      "url": "https://files.pythonhosted.org/packages/bd/0e/63738e88e981ae57c23bad6c499898314a1110a4141f77d7bd929b552fb4/flask-3.0.1-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "flask-3.0.1.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "6489f51bb3666def6f314e15f19d50a1869a19ae0e8c9a3641ffe66c77d42403",
+      "size": 675138,
+      "upload_time_iso_8601": "2024-01-18T20:02:46.031144Z",
+      "url": "https://files.pythonhosted.org/packages/b2/14/97b9137a02f57d2287f3a9731b3a339fda716d2d3a157d7d1d89c2bebf7b/flask-3.0.1.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ],
+    "3.0.2": [
+     {
+      "filename": "flask-3.0.2-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "3232e0e9c850d781933cf0207523d1ece087eb8d87b23777ae38456e2fbe7c6e",
+      "size": 101300,
+      "upload_time_iso_8601": "2024-02-03T21:11:42.661757Z",
+      "url": "https://files.pythonhosted.org/packages/93/a6/aa98bfe0eb9b8b15d36cdfd03c8ca86a03968a87f27ce224fb4f766acb23/flask-3.0.2-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "flask-3.0.2.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "822c03f4b799204250a7ee84b1eddc40665395333973dfb9deebfe425fefcb7d",
+      "size": 675248,
+      "upload_time_iso_8601": "2024-02-03T21:11:44.790102Z",
+      "url": "https://files.pythonhosted.org/packages/3f/e0/a89e8120faea1edbfca1a9b171cff7f2bf62ec860bbafcb2c2387c0317be/flask-3.0.2.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ],
+    "3.0.3": [
+     {
+      "filename": "flask-3.0.3-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "34e815dfaa43340d1d15a5c3a02b8476004037eb4840b34910c6e21679d288f3",
+      "size": 101735,
+      "upload_time_iso_8601": "2024-04-07T19:26:08.569305Z",
+      "url": "https://files.pythonhosted.org/packages/61/80/ffe1da13ad9300f87c93af113edd0638c75138c42a0994becfacac078c06/flask-3.0.3-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "flask-3.0.3.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "ceb27b0af3823ea2737928a4d99d125a06175b8512c445cbd9a9ce200ef76842",
+      "size": 676315,
+      "upload_time_iso_8601": "2024-04-07T19:26:11.035227Z",
+      "url": "https://files.pythonhosted.org/packages/41/e1/d104c83026f8d35dfd2c261df7d64738341067526406b40190bc063e829a/flask-3.0.3.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ],
+    "3.1.0": [
+     {
+      "filename": "flask-3.1.0-py3-none-any.whl",
+      "packagetype": "bdist_wheel",
+      "sha256": "d667207822eb83f1c4b50949b1623c8fc8d51f2341d65f72e1a1815397551136",
+      "size": 102979,
+      "upload_time_iso_8601": "2024-11-13T18:24:36.135982Z",
+      "url": "https://files.pythonhosted.org/packages/af/47/93213ee66ef8fae3b93b3e29206f6b251e65c97bd91d8e1c5596ef15af0a/flask-3.1.0-py3-none-any.whl",
+      "yanked": false,
+      "yanked_reason": null
+     },
+     {
+      "filename": "flask-3.1.0.tar.gz",
+      "packagetype": "sdist",
+      "sha256": "5f873c5184c897c8d9d1b05df1e3d01b14910ce69607a117bd3277098a5836ac",
+      "size": 680824,
+      "upload_time_iso_8601": "2024-11-13T18:24:38.127413Z",
+      "url": "https://files.pythonhosted.org/packages/89/50/dff6380f1c7f84135484e176e0cac8690af72fa90e932ad2a0a60e28c69b/flask-3.1.0.tar.gz",
+      "yanked": false,
+      "yanked_reason": null
+     }
+    ]
+   }
+  },
+  "provenance:flask-3.1.0-py3-none-any.whl": {
+   "publishers": [
+    {
+     "environment": "",
+     "kind": "GitHub",
+     "repository": "pallets/flask",
+     "workflow": "publish.yaml"
+    }
+   ]
+  },
+  "provenance:flask-3.1.0.tar.gz": {
+   "publishers": [
+    {
+     "environment": "",
+     "kind": "GitHub",
+     "repository": "pallets/flask",
+     "workflow": "publish.yaml"
+    }
+   ]
+  },
+  "simple": {
+   "api_version": "1.4",
+   "files": [
+    {
+     "filename": "flask-3.0.1-py3-none-any.whl",
+     "provenance": null,
+     "sha256": "ca631a507f6dfe6c278ae20112cea3ff54ff2216390bf8880f6b035a5354af13",
+     "size": 101243,
+     "upload-time": "2024-01-18T20:02:43.898152Z",
+     "url": "https://files.pythonhosted.org/packages/bd/0e/63738e88e981ae57c23bad6c499898314a1110a4141f77d7bd929b552fb4/flask-3.0.1-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "flask-3.0.1.tar.gz",
+     "provenance": null,
+     "sha256": "6489f51bb3666def6f314e15f19d50a1869a19ae0e8c9a3641ffe66c77d42403",
+     "size": 675138,
+     "upload-time": "2024-01-18T20:02:46.031144Z",
+     "url": "https://files.pythonhosted.org/packages/b2/14/97b9137a02f57d2287f3a9731b3a339fda716d2d3a157d7d1d89c2bebf7b/flask-3.0.1.tar.gz",
+     "yanked": false
+    },
+    {
+     "filename": "flask-3.0.2-py3-none-any.whl",
+     "provenance": null,
+     "sha256": "3232e0e9c850d781933cf0207523d1ece087eb8d87b23777ae38456e2fbe7c6e",
+     "size": 101300,
+     "upload-time": "2024-02-03T21:11:42.661757Z",
+     "url": "https://files.pythonhosted.org/packages/93/a6/aa98bfe0eb9b8b15d36cdfd03c8ca86a03968a87f27ce224fb4f766acb23/flask-3.0.2-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "flask-3.0.2.tar.gz",
+     "provenance": null,
+     "sha256": "822c03f4b799204250a7ee84b1eddc40665395333973dfb9deebfe425fefcb7d",
+     "size": 675248,
+     "upload-time": "2024-02-03T21:11:44.790102Z",
+     "url": "https://files.pythonhosted.org/packages/3f/e0/a89e8120faea1edbfca1a9b171cff7f2bf62ec860bbafcb2c2387c0317be/flask-3.0.2.tar.gz",
+     "yanked": false
+    },
+    {
+     "filename": "flask-3.0.3-py3-none-any.whl",
+     "provenance": null,
+     "sha256": "34e815dfaa43340d1d15a5c3a02b8476004037eb4840b34910c6e21679d288f3",
+     "size": 101735,
+     "upload-time": "2024-04-07T19:26:08.569305Z",
+     "url": "https://files.pythonhosted.org/packages/61/80/ffe1da13ad9300f87c93af113edd0638c75138c42a0994becfacac078c06/flask-3.0.3-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "flask-3.0.3.tar.gz",
+     "provenance": null,
+     "sha256": "ceb27b0af3823ea2737928a4d99d125a06175b8512c445cbd9a9ce200ef76842",
+     "size": 676315,
+     "upload-time": "2024-04-07T19:26:11.035227Z",
+     "url": "https://files.pythonhosted.org/packages/41/e1/d104c83026f8d35dfd2c261df7d64738341067526406b40190bc063e829a/flask-3.0.3.tar.gz",
+     "yanked": false
+    },
+    {
+     "filename": "flask-3.1.0-py3-none-any.whl",
+     "provenance": "https://pypi.org/integrity/flask/3.1.0/flask-3.1.0-py3-none-any.whl/provenance",
+     "sha256": "d667207822eb83f1c4b50949b1623c8fc8d51f2341d65f72e1a1815397551136",
+     "size": 102979,
+     "upload-time": "2024-11-13T18:24:36.135982Z",
+     "url": "https://files.pythonhosted.org/packages/af/47/93213ee66ef8fae3b93b3e29206f6b251e65c97bd91d8e1c5596ef15af0a/flask-3.1.0-py3-none-any.whl",
+     "yanked": false
+    },
+    {
+     "filename": "flask-3.1.0.tar.gz",
+     "provenance": "https://pypi.org/integrity/flask/3.1.0/flask-3.1.0.tar.gz/provenance",
+     "sha256": "5f873c5184c897c8d9d1b05df1e3d01b14910ce69607a117bd3277098a5836ac",
+     "size": 680824,
+     "upload-time": "2024-11-13T18:24:38.127413Z",
+     "url": "https://files.pythonhosted.org/packages/89/50/dff6380f1c7f84135484e176e0cac8690af72fa90e932ad2a0a60e28c69b/flask-3.1.0.tar.gz",
+     "yanked": false
+    }
+   ],
+   "versions": [
+    "3.0.1",
+    "3.0.2",
+    "3.0.3",
+    "3.1.0"
+   ]
+  },
+  "version:3.0.1": {
+   "info": {
+    "home_page": "",
+    "project_urls": {
+     "Changes": "https://flask.palletsprojects.com/changes/",
+     "Chat": "https://discord.gg/pallets",
+     "Documentation": "https://flask.palletsprojects.com/",
+     "Donate": "https://palletsprojects.com/donate",
+     "Issue Tracker": "https://github.com/pallets/flask/issues/",
+     "Source Code": "https://github.com/pallets/flask/"
+    },
+    "requires_dist": [
+     "Werkzeug>=3.0.0",
+     "Jinja2>=3.1.2",
+     "itsdangerous>=2.1.2",
+     "click>=8.1.3",
+     "blinker>=1.6.2",
+     "importlib-metadata>=3.6.0; python_version < '3.10'",
+     "asgiref>=3.2 ; extra == \"async\"",
+     "python-dotenv ; extra == \"dotenv\""
+    ],
+    "version": "3.0.1",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  },
+  "version:3.0.2": {
+   "info": {
+    "home_page": "",
+    "project_urls": {
+     "Changes": "https://flask.palletsprojects.com/changes/",
+     "Chat": "https://discord.gg/pallets",
+     "Documentation": "https://flask.palletsprojects.com/",
+     "Donate": "https://palletsprojects.com/donate",
+     "Issue Tracker": "https://github.com/pallets/flask/issues/",
+     "Source Code": "https://github.com/pallets/flask/"
+    },
+    "requires_dist": [
+     "Werkzeug>=3.0.0",
+     "Jinja2>=3.1.2",
+     "itsdangerous>=2.1.2",
+     "click>=8.1.3",
+     "blinker>=1.6.2",
+     "importlib-metadata>=3.6.0; python_version < '3.10'",
+     "asgiref>=3.2 ; extra == \"async\"",
+     "python-dotenv ; extra == \"dotenv\""
+    ],
+    "version": "3.0.2",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  },
+  "version:3.0.3": {
+   "info": {
+    "home_page": null,
+    "project_urls": {
+     "Changes": "https://flask.palletsprojects.com/changes/",
+     "Chat": "https://discord.gg/pallets",
+     "Documentation": "https://flask.palletsprojects.com/",
+     "Donate": "https://palletsprojects.com/donate",
+     "Source": "https://github.com/pallets/flask/"
+    },
+    "requires_dist": [
+     "Werkzeug>=3.0.0",
+     "Jinja2>=3.1.2",
+     "itsdangerous>=2.1.2",
+     "click>=8.1.3",
+     "blinker>=1.6.2",
+     "importlib-metadata>=3.6.0; python_version < \"3.10\"",
+     "asgiref>=3.2; extra == \"async\"",
+     "python-dotenv; extra == \"dotenv\""
+    ],
+    "version": "3.0.3",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  },
+  "version:3.1.0": {
+   "info": {
+    "home_page": null,
+    "project_urls": {
+     "Changes": "https://flask.palletsprojects.com/changes/",
+     "Chat": "https://discord.gg/pallets",
+     "Documentation": "https://flask.palletsprojects.com/",
+     "Donate": "https://palletsprojects.com/donate",
+     "Source": "https://github.com/pallets/flask/"
+    },
+    "requires_dist": [
+     "Werkzeug>=3.1",
+     "Jinja2>=3.1.2",
+     "itsdangerous>=2.2",
+     "click>=8.1.3",
+     "blinker>=1.9",
+     "importlib-metadata>=3.6; python_version < \"3.10\"",
+     "asgiref>=3.2; extra == \"async\"",
+     "python-dotenv; extra == \"dotenv\""
+    ],
+    "version": "3.1.0",
+    "yanked": false,
+    "yanked_reason": null
+   }
+  }
+ },
+ "ecosystem": "pypi",
+ "exported_at": "2026-10-28T11:14:37+00:00",
+ "name": "flask",
+ "note": "Trimmed, email-free registry documents exported by evaluation/tools/seed_cache.py.",
+ "version": "3.1.0"
+}

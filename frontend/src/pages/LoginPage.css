@@ -1,0 +1,86 @@
+.login-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--sg-bg);
+}
+
+.login-card {
+    width: min(420px, 100%);
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 32px;
+    border: 1px solid var(--sg-border);
+    border-radius: var(--sg-radius-lg);
+    background: var(--sg-bg-elevated);
+    box-sizing: border-box;
+}
+
+.login-card h1,
+.login-card p {
+    margin: 0;
+}
+
+.login-card p {
+    color: var(--sg-text-muted);
+}
+
+.login-card label {
+    display: grid;
+    gap: 8px;
+    color: var(--sg-text-muted);
+    font-size: var(--sg-text-sm);
+}
+
+.login-card input {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--sg-border);
+    border-radius: var(--sg-radius);
+    background: var(--sg-input-bg);
+    color: var(--sg-text);
+    box-sizing: border-box;
+}
+
+.login-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.login-brand span {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--sg-radius);
+    background: var(--sg-accent);
+    color: var(--sg-accent-contrast);
+}
+
+.login-message {
+    padding: 10px 12px;
+    border-radius: var(--sg-radius);
+    background: var(--sg-surface-2);
+    color: var(--sg-text);
+}
+
+.login-switch {
+    background: transparent;
+    color: var(--sg-accent);
+    cursor: pointer;
+}
+
+.login-account-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.login-switch:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}

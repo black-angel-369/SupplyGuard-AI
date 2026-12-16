@@ -1,0 +1,17 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "Scenario (c): the maintainer list changes, but the release is published by the long-standing maintainer alice.",
+  "name": "team-lib",
+  "created": "2021-01-01T00:00:00.000Z",
+  "modified": "2021-11-01T00:00:00.000Z",
+  "maintainers": ["alice", "carol"],
+  "repository": {"type": "git", "url": "git+https://github.com/team/team-lib.git"},
+  "series": [
+    {"count": 10, "start": "2021-01-01T00:00:00.000Z", "interval_days": 30, "version": "2.0.{i}",
+     "publisher": "alice", "maintainers": ["alice", "bob"]}
+  ],
+  "versions": [
+    {"version": "2.0.10", "time": "2021-11-01T00:00:00.000Z", "publisher": "alice", "maintainers": ["alice", "carol"]}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "Scenario (d): a 40-day release cadence, then 6 patch versions within 2.5 hours.",
+  "name": "burst-lib",
+  "created": "2022-01-01T00:00:00.000Z",
+  "modified": "2023-02-01T12:30:00.000Z",
+  "maintainers": ["dana"],
+  "series": [
+    {"count": 10, "start": "2022-01-01T00:00:00.000Z", "interval_days": 40, "version": "3.0.{i}",
+     "publisher": "dana", "maintainers": ["dana"]},
+    {"count": 6, "start": "2023-02-01T10:00:00.000Z", "interval_hours": 0.5, "version": "3.0.{i}", "offset": 10,
+     "publisher": "dana", "maintainers": ["dana"]}
+  ]
+}

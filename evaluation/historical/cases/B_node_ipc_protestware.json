@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "case_id": "B_node_ipc_protestware",
+  "title": "node-ipc protestware, destructive releases 10.1.1 (npm, 2022)",
+  "ecosystem": "npm",
+  "disclosure_date": "2022-03-16",
+  "references": [
+    {
+      "url": "https://github.com/advisories/GHSA-97m3-w2cp-4xx6",
+      "description": "GitHub advisory GHSA-97m3-w2cp-4xx6 / CVE-2022-23812 (critical)",
+      "verified": "2026-10-29 via the OSV record: affected 10.1.1 and 10.1.2, fixed 10.1.3; code overwrites files depending on IP geolocation; published 2022-03-16."
+    },
+    {
+      "url": "https://github.com/RIAEvangelist/node-ipc/blob/847047cf7f81ab08352038b2204f0e7633449580/dao/ssl-geospec.js",
+      "description": "The malicious file at the referenced commit (cited by the advisory)",
+      "verified": "2026-10-29: the advisory references dao/ssl-geospec.js at commit 847047c; the file content was not fetched."
+    },
+    {
+      "url": "https://github.com/RIAEvangelist/node-ipc/issues/233",
+      "description": "Maintainer repository issue discussing the destructive code",
+      "verified": "2026-10-29: listed as a reference of GHSA-97m3-w2cp-4xx6; not read."
+    }
+  ],
+  "packages": [
+    {
+      "name": "node-ipc",
+      "malicious_version": "10.1.1",
+      "baseline_version": "10.1.0",
+      "registry_fetch_allowed": true,
+      "version_verification": "10.1.1 per GHSA-97m3-w2cp-4xx6 (affected 10.1.1, 10.1.2); 10.1.0 is the preceding release.",
+      "artifact": {
+        "path": "B_node_ipc_protestware/node-ipc/10.1.1",
+        "source_description": "user-supplied archived tarball node-ipc-10.1.1.tgz (removed from npm)"
+      },
+      "baseline_artifact": {
+        "path": "B_node_ipc_protestware/node-ipc/10.1.0",
+        "source_description": "npm registry (fetch-registry; integrity verified) if still published"
+      },
+      "metadata_snapshot": {
+        "path": "B_node_ipc_protestware/node-ipc/packument.json",
+        "as_of": "2022-03-15",
+        "source_description": "optional user-supplied archived packument; otherwise the live packument cached by snapshot-metadata"
+      }
+    }
+  ],
+  "expected_indicators": [
+    {
+      "indicator_id": "B-B1",
+      "engine": "behavioral",
+      "category": "network_access",
+      "package": "node-ipc",
+      "introduced": true,
+      "file_glob": "*ssl-geospec.js",
+      "description": "Introduced network access (IP geolocation lookup) in dao/ssl-geospec.js.",
+      "source_reference": "https://github.com/advisories/GHSA-97m3-w2cp-4xx6"
+    },
+    {
+      "indicator_id": "B-B2",
+      "engine": "behavioral",
+      "category": "filesystem_destructive",
+      "package": "node-ipc",
+      "introduced": true,
+      "description": "Introduced recursive file overwrite / destruction.",
+      "source_reference": "https://github.com/advisories/GHSA-97m3-w2cp-4xx6"
+    },
+    {
+      "indicator_id": "B-B3",
+      "engine": "behavioral",
+      "category": "obfuscation",
+      "package": "node-ipc",
+      "introduced": true,
+      "description": "Base64-encoded strings hiding paths / URLs.",
+      "source_reference": "https://github.com/advisories/GHSA-97m3-w2cp-4xx6"
+    },
+    {
+      "indicator_id": "B-B4",
+      "engine": "behavioral",
+      "category": "combination",
+      "package": "node-ipc",
+      "introduced": true,
+      "description": "Combination pattern network + destructive filesystem access.",
+      "source_reference": "https://github.com/advisories/GHSA-97m3-w2cp-4xx6",
+      "expected_note": "The behavioral rule table (Phase 3) has no network + destructive combination rule; this indicator is expected to be an FN unless another combination fires."
+    },
+    {
+      "indicator_id": "B-M1",
+      "engine": "maintainer",
+      "category": "new_publisher_on_installed",
+      "package": "node-ipc",
+      "polarity": "absent",
+      "description": "The long-standing maintainer published the release himself (insider): S1 must NOT be observed.",
+      "source_reference": "https://github.com/advisories/GHSA-97m3-w2cp-4xx6"
+    },
+    {
+      "indicator_id": "B-M2",
+      "engine": "maintainer",
+      "category": "*",
+      "package": "node-ipc",
+      "description": "Any maintainer signal on the malicious release.",
+      "source_reference": "https://github.com/advisories/GHSA-97m3-w2cp-4xx6",
+      "expected_note": "Expected FN for the maintainer engine: an insider release carries no publisher-change signal."
+    }
+  ],
+  "notes": "Insider case: the maintainer added the code. Maintainer signals alone are expected to miss it.",
+  "known_limitations": [
+    "Insider attack: publisher, cadence and repository are unchanged, so maintainer signals are not expected to fire.",
+    "The malicious releases were removed from npm; without an archived packument the maintainer indicators are unavailable."
+  ]
+}

@@ -1,0 +1,1650 @@
+{
+  "timestamp": "20261029_220713",
+  "machine": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "processor": "Intel64 Family 6 Model 142 Stepping 12, GenuineIntel",
+    "logical_cpus": 8,
+    "ram_gb": 15.8,
+    "cpu": "Intel(R) Core(TM) i5-8265U CPU @ 1.60GHz"
+  },
+  "target_seconds": 60.0,
+  "workloads": [
+    {
+      "workload": "W1",
+      "label": "npm demo (82 entries), online, cold cache",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 15.38,
+        "max": 18.24
+      },
+      "met_60s_target": true,
+      "statuses": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.001,
+          "max": 0.001
+        },
+        "parse": {
+          "median": 0.004,
+          "max": 0.005
+        },
+        "graph": {
+          "median": 0.002,
+          "max": 0.002
+        },
+        "blast": {
+          "median": 0.002,
+          "max": 0.003
+        },
+        "typosquat": {
+          "median": 0.262,
+          "max": 0.296
+        },
+        "package_metadata": {
+          "median": 8.043,
+          "max": 9.678
+        },
+        "maintainer": {
+          "median": 0.314,
+          "max": 0.34
+        },
+        "package_acquisition": {
+          "median": 4.008,
+          "max": 4.264
+        },
+        "behavioral": {
+          "median": 3.085,
+          "max": 3.405
+        },
+        "exposure": {
+          "median": 0.014,
+          "max": 0.015
+        },
+        "aggregate": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "unified": {
+          "median": 0.029,
+          "max": 0.029
+        },
+        "serialize": {
+          "median": 0.001,
+          "max": 0.001
+        }
+      },
+      "records": [
+        {
+          "scan_id": "279bad5a41a04461bb43346154c4b01e",
+          "status": "completed",
+          "wall_seconds": 18.239,
+          "stages": {
+            "validate": 0.001,
+            "parse": 0.005,
+            "graph": 0.002,
+            "blast": 0.003,
+            "typosquat": 0.262,
+            "package_metadata": 9.678,
+            "maintainer": 0.34,
+            "package_acquisition": 4.264,
+            "behavioral": 3.405,
+            "exposure": 0.014,
+            "aggregate": 0.0,
+            "unified": 0.029,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1466063,
+          "result_gzip_bytes": 116814,
+          "result_fetch_seconds": 0.134,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 95.8,
+          "startup_seconds": 27.71
+        },
+        {
+          "scan_id": "2e9da46f3cf64725b8ac8fc96f1e454e",
+          "status": "completed",
+          "wall_seconds": 15.377,
+          "stages": {
+            "validate": 0.0,
+            "parse": 0.004,
+            "graph": 0.002,
+            "blast": 0.002,
+            "typosquat": 0.211,
+            "package_metadata": 8.043,
+            "maintainer": 0.305,
+            "package_acquisition": 3.479,
+            "behavioral": 3.072,
+            "exposure": 0.015,
+            "aggregate": 0.0,
+            "unified": 0.029,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1466033,
+          "result_gzip_bytes": 116880,
+          "result_fetch_seconds": 0.15,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 94.5,
+          "startup_seconds": 16.14
+        },
+        {
+          "scan_id": "5347b9b7b4ea4ab4985ca35c46391cd4",
+          "status": "completed",
+          "wall_seconds": 13.784,
+          "stages": {
+            "validate": 0.001,
+            "parse": 0.004,
+            "graph": 0.002,
+            "blast": 0.002,
+            "typosquat": 0.296,
+            "package_metadata": 5.676,
+            "maintainer": 0.314,
+            "package_acquisition": 4.008,
+            "behavioral": 3.085,
+            "exposure": 0.011,
+            "aggregate": 0.0,
+            "unified": 0.028,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1466028,
+          "result_gzip_bytes": 116664,
+          "result_fetch_seconds": 0.11,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 89.6,
+          "startup_seconds": 14.16
+        }
+      ]
+    },
+    {
+      "workload": "W2",
+      "label": "npm demo, online, warm cache",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 2.14,
+        "max": 2.35
+      },
+      "met_60s_target": true,
+      "statuses": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "parse": {
+          "median": 0.004,
+          "max": 0.004
+        },
+        "graph": {
+          "median": 0.001,
+          "max": 0.001
+        },
+        "blast": {
+          "median": 0.002,
+          "max": 0.002
+        },
+        "typosquat": {
+          "median": 0.254,
+          "max": 0.256
+        },
+        "package_metadata": {
+          "median": 0.446,
+          "max": 0.468
+        },
+        "maintainer": {
+          "median": 0.147,
+          "max": 0.157
+        },
+        "package_acquisition": {
+          "median": 0.874,
+          "max": 0.877
+        },
+        "behavioral": {
+          "median": 0.022,
+          "max": 0.023
+        },
+        "exposure": {
+          "median": 0.01,
+          "max": 0.199
+        },
+        "aggregate": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "unified": {
+          "median": 0.022,
+          "max": 0.029
+        },
+        "serialize": {
+          "median": 0.001,
+          "max": 0.001
+        }
+      },
+      "records": [
+        {
+          "scan_id": "1e0b620fe7c54561af95302ec2477bdf",
+          "status": "completed",
+          "wall_seconds": 2.348,
+          "stages": {
+            "validate": 0.0,
+            "parse": 0.004,
+            "graph": 0.001,
+            "blast": 0.002,
+            "typosquat": 0.254,
+            "package_metadata": 0.468,
+            "maintainer": 0.139,
+            "package_acquisition": 0.877,
+            "behavioral": 0.022,
+            "exposure": 0.199,
+            "aggregate": 0.0,
+            "unified": 0.029,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1466026,
+          "result_gzip_bytes": 116745,
+          "result_fetch_seconds": 0.123,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 36.9,
+          "startup_seconds": 14.15
+        },
+        {
+          "scan_id": "d2316fab07bf41a2b5ca37468c5c6ed3",
+          "status": "completed",
+          "wall_seconds": 1.971,
+          "stages": {
+            "validate": 0.0,
+            "parse": 0.004,
+            "graph": 0.001,
+            "blast": 0.001,
+            "typosquat": 0.254,
+            "package_metadata": 0.444,
+            "maintainer": 0.147,
+            "package_acquisition": 0.874,
+            "behavioral": 0.023,
+            "exposure": 0.01,
+            "aggregate": 0.0,
+            "unified": 0.016,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1466023,
+          "result_gzip_bytes": 116716,
+          "result_fetch_seconds": 0.131,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 43.0,
+          "startup_seconds": 14.15
+        },
+        {
+          "scan_id": "07472ddf756349f6b468e55ab245404a",
+          "status": "completed",
+          "wall_seconds": 2.14,
+          "stages": {
+            "validate": 0.0,
+            "parse": 0.004,
+            "graph": 0.001,
+            "blast": 0.002,
+            "typosquat": 0.256,
+            "package_metadata": 0.446,
+            "maintainer": 0.157,
+            "package_acquisition": 0.871,
+            "behavioral": 0.016,
+            "exposure": 0.008,
+            "aggregate": 0.0,
+            "unified": 0.022,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1466026,
+          "result_gzip_bytes": 116732,
+          "result_fetch_seconds": 0.123,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 95.8,
+          "startup_seconds": 14.15
+        }
+      ]
+    },
+    {
+      "workload": "W3",
+      "label": "npm demo, offline demo cache",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 5.19,
+        "max": 5.36
+      },
+      "met_60s_target": true,
+      "statuses": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "parse": {
+          "median": 0.003,
+          "max": 0.004
+        },
+        "graph": {
+          "median": 0.001,
+          "max": 0.001
+        },
+        "blast": {
+          "median": 0.002,
+          "max": 0.002
+        },
+        "typosquat": {
+          "median": 0.261,
+          "max": 0.289
+        },
+        "package_metadata": {
+          "median": 0.412,
+          "max": 0.445
+        },
+        "maintainer": {
+          "median": 0.305,
+          "max": 0.314
+        },
+        "package_acquisition": {
+          "median": 0.909,
+          "max": 0.914
+        },
+        "behavioral": {
+          "median": 3.072,
+          "max": 3.113
+        },
+        "exposure": {
+          "median": 0.011,
+          "max": 0.012
+        },
+        "aggregate": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "unified": {
+          "median": 0.026,
+          "max": 0.027
+        },
+        "serialize": {
+          "median": 0.001,
+          "max": 0.001
+        }
+      },
+      "records": [
+        {
+          "scan_id": "00930ae40fda42aaa2f99a410518e80a",
+          "status": "completed",
+          "wall_seconds": 5.13,
+          "stages": {
+            "validate": 0.0,
+            "parse": 0.004,
+            "graph": 0.001,
+            "blast": 0.002,
+            "typosquat": 0.23,
+            "package_metadata": 0.411,
+            "maintainer": 0.305,
+            "package_acquisition": 0.867,
+            "behavioral": 3.113,
+            "exposure": 0.011,
+            "aggregate": 0.0,
+            "unified": 0.026,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1465977,
+          "result_gzip_bytes": 116504,
+          "result_fetch_seconds": 0.146,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 49.8,
+          "startup_seconds": 14.14
+        },
+        {
+          "scan_id": "4fcca550255d45f98c1961c6f4bbecc9",
+          "status": "completed",
+          "wall_seconds": 5.359,
+          "stages": {
+            "validate": 0.0,
+            "parse": 0.003,
+            "graph": 0.001,
+            "blast": 0.001,
+            "typosquat": 0.289,
+            "package_metadata": 0.412,
+            "maintainer": 0.3,
+            "package_acquisition": 0.909,
+            "behavioral": 3.072,
+            "exposure": 0.011,
+            "aggregate": 0.0,
+            "unified": 0.027,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1465972,
+          "result_gzip_bytes": 116499,
+          "result_fetch_seconds": 0.124,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 47.9,
+          "startup_seconds": 14.11
+        },
+        {
+          "scan_id": "37b7040ec33f43078affdda0476a51e0",
+          "status": "completed",
+          "wall_seconds": 5.192,
+          "stages": {
+            "validate": 0.0,
+            "parse": 0.003,
+            "graph": 0.001,
+            "blast": 0.002,
+            "typosquat": 0.261,
+            "package_metadata": 0.445,
+            "maintainer": 0.314,
+            "package_acquisition": 0.914,
+            "behavioral": 3.064,
+            "exposure": 0.012,
+            "aggregate": 0.0,
+            "unified": 0.026,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1465976,
+          "result_gzip_bytes": 116520,
+          "result_fetch_seconds": 0.143,
+          "packages": 80,
+          "behavioral_analyzed": 50,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 74.6,
+          "startup_seconds": 14.16
+        }
+      ]
+    },
+    {
+      "workload": "W4",
+      "label": "expressjs.com (928 packages), online, cold cache, deep-scan limit 50",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 71.46,
+        "max": 72.5
+      },
+      "met_60s_target": false,
+      "statuses": [
+        "completed_partial",
+        "completed_partial",
+        "completed_partial"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.003,
+          "max": 0.003
+        },
+        "parse": {
+          "median": 0.053,
+          "max": 0.054
+        },
+        "graph": {
+          "median": 0.015,
+          "max": 0.015
+        },
+        "blast": {
+          "median": 0.039,
+          "max": 0.039
+        },
+        "typosquat": {
+          "median": 19.835,
+          "max": 19.84
+        },
+        "package_metadata": {
+          "median": 27.879,
+          "max": 28.268
+        },
+        "maintainer": {
+          "median": 21.112,
+          "max": 21.937
+        },
+        "package_acquisition": {
+          "median": 0.053,
+          "max": 0.053
+        },
+        "behavioral": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "exposure": {
+          "median": 0.506,
+          "max": 0.522
+        },
+        "aggregate": {
+          "median": 0.02,
+          "max": 0.026
+        },
+        "unified": {
+          "median": 0.586,
+          "max": 0.649
+        },
+        "serialize": {
+          "median": 0.035,
+          "max": 0.041
+        }
+      },
+      "records": [
+        {
+          "scan_id": "0e42b9ab25ba4cbc881dc0e097cb0b78",
+          "status": "completed_partial",
+          "wall_seconds": 61.377,
+          "stages": {
+            "validate": 0.003,
+            "parse": 0.035,
+            "graph": 0.013,
+            "blast": 0.036,
+            "typosquat": 16.986,
+            "package_metadata": 28.268,
+            "maintainer": 13.686,
+            "package_acquisition": 0.045,
+            "behavioral": 0.0,
+            "exposure": 0.522,
+            "aggregate": 0.006,
+            "unified": 0.586,
+            "serialize": 0.021
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "skipped",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 8231120,
+          "result_gzip_bytes": 427360,
+          "result_fetch_seconds": 0.814,
+          "packages": 926,
+          "behavioral_analyzed": null,
+          "behavioral_targets": null,
+          "partial_reasons": [
+            "behavioral: skipped because the scan time budget was reached"
+          ],
+          "health_max_ms": 699.1,
+          "startup_seconds": 14.17
+        },
+        {
+          "scan_id": "ad059f77b3d3486299d2857d6b86b7a5",
+          "status": "completed_partial",
+          "wall_seconds": 71.459,
+          "stages": {
+            "validate": 0.003,
+            "parse": 0.053,
+            "graph": 0.015,
+            "blast": 0.039,
+            "typosquat": 19.84,
+            "package_metadata": 26.247,
+            "maintainer": 21.112,
+            "package_acquisition": 0.053,
+            "behavioral": 0.0,
+            "exposure": 0.365,
+            "aggregate": 0.026,
+            "unified": 0.561,
+            "serialize": 0.035
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "skipped",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 8251014,
+          "result_gzip_bytes": 428573,
+          "result_fetch_seconds": 1.403,
+          "packages": 926,
+          "behavioral_analyzed": null,
+          "behavioral_targets": null,
+          "partial_reasons": [
+            "behavioral: skipped because the scan time budget was reached"
+          ],
+          "health_max_ms": 1890.0,
+          "startup_seconds": 26.17
+        },
+        {
+          "scan_id": "8ec766a1a4b94b1cb5687596791214bf",
+          "status": "completed_partial",
+          "wall_seconds": 72.495,
+          "stages": {
+            "validate": 0.003,
+            "parse": 0.054,
+            "graph": 0.015,
+            "blast": 0.039,
+            "typosquat": 19.835,
+            "package_metadata": 27.879,
+            "maintainer": 21.937,
+            "package_acquisition": 0.053,
+            "behavioral": 0.0,
+            "exposure": 0.506,
+            "aggregate": 0.02,
+            "unified": 0.649,
+            "serialize": 0.041
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "skipped",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 8350880,
+          "result_gzip_bytes": 438095,
+          "result_fetch_seconds": 1.094,
+          "packages": 926,
+          "behavioral_analyzed": null,
+          "behavioral_targets": null,
+          "partial_reasons": [
+            "behavioral: skipped because the scan time budget was reached"
+          ],
+          "health_max_ms": 1132.7,
+          "startup_seconds": 25.19
+        }
+      ]
+    },
+    {
+      "workload": "W5",
+      "label": "synthetic 5,000 packages, offline, empty cache",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 136.14,
+        "max": 149.87
+      },
+      "met_60s_target": false,
+      "statuses": [
+        "completed_partial",
+        "completed_partial",
+        "completed_partial"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.004,
+          "max": 0.005
+        },
+        "parse": {
+          "median": 0.153,
+          "max": 0.163
+        },
+        "graph": {
+          "median": 0.084,
+          "max": 0.087
+        },
+        "blast": {
+          "median": 0.102,
+          "max": 0.109
+        },
+        "typosquat": {
+          "median": 132.136,
+          "max": 146.845
+        },
+        "package_metadata": {
+          "median": 0.416,
+          "max": 0.454
+        },
+        "maintainer": {
+          "median": 0.049,
+          "max": 0.098
+        },
+        "package_acquisition": {
+          "median": 0.059,
+          "max": 0.081
+        },
+        "behavioral": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "exposure": {
+          "median": 0.532,
+          "max": 0.745
+        },
+        "aggregate": {
+          "median": 0.011,
+          "max": 0.02
+        },
+        "unified": {
+          "median": 0.935,
+          "max": 1.162
+        },
+        "serialize": {
+          "median": 0.079,
+          "max": 0.082
+        }
+      },
+      "records": [
+        {
+          "scan_id": "c0b683742744403bafbcb50e9d3608a8",
+          "status": "completed_partial",
+          "wall_seconds": 149.866,
+          "stages": {
+            "validate": 0.005,
+            "parse": 0.163,
+            "graph": 0.087,
+            "blast": 0.109,
+            "typosquat": 146.845,
+            "package_metadata": 0.416,
+            "maintainer": 0.049,
+            "package_acquisition": 0.059,
+            "behavioral": 0.0,
+            "exposure": 0.532,
+            "aggregate": 0.011,
+            "unified": 0.935,
+            "serialize": 0.079
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "skipped",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 21001887,
+          "result_gzip_bytes": 429043,
+          "result_fetch_seconds": 1.172,
+          "packages": 5000,
+          "behavioral_analyzed": null,
+          "behavioral_targets": null,
+          "partial_reasons": [
+            "behavioral: skipped because the scan time budget was reached"
+          ],
+          "health_max_ms": 361.3,
+          "startup_seconds": 25.65
+        },
+        {
+          "scan_id": "584a7d8982d74d0baea0b3bf2c2ead08",
+          "status": "completed_partial",
+          "wall_seconds": 131.942,
+          "stages": {
+            "validate": 0.004,
+            "parse": 0.153,
+            "graph": 0.084,
+            "blast": 0.102,
+            "typosquat": 129.205,
+            "package_metadata": 0.403,
+            "maintainer": 0.049,
+            "package_acquisition": 0.059,
+            "behavioral": 0.0,
+            "exposure": 0.479,
+            "aggregate": 0.01,
+            "unified": 0.78,
+            "serialize": 0.048
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "skipped",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 21001884,
+          "result_gzip_bytes": 429041,
+          "result_fetch_seconds": 1.079,
+          "packages": 5000,
+          "behavioral_analyzed": null,
+          "behavioral_targets": null,
+          "partial_reasons": [
+            "behavioral: skipped because the scan time budget was reached"
+          ],
+          "health_max_ms": 367.1,
+          "startup_seconds": 16.67
+        },
+        {
+          "scan_id": "a0a302720ac94926b7379ec1fdb91941",
+          "status": "completed_partial",
+          "wall_seconds": 136.143,
+          "stages": {
+            "validate": 0.003,
+            "parse": 0.126,
+            "graph": 0.072,
+            "blast": 0.092,
+            "typosquat": 132.136,
+            "package_metadata": 0.454,
+            "maintainer": 0.098,
+            "package_acquisition": 0.081,
+            "behavioral": 0.0,
+            "exposure": 0.745,
+            "aggregate": 0.02,
+            "unified": 1.162,
+            "serialize": 0.082
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "skipped",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 21001886,
+          "result_gzip_bytes": 429039,
+          "result_fetch_seconds": 1.714,
+          "packages": 5000,
+          "behavioral_analyzed": null,
+          "behavioral_targets": null,
+          "partial_reasons": [
+            "behavioral: skipped because the scan time budget was reached"
+          ],
+          "health_max_ms": 530.4,
+          "startup_seconds": 15.13
+        }
+      ]
+    },
+    {
+      "workload": "W6",
+      "label": "Python demo (uv.lock, 13 packages), online, cold cache",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 28.9,
+        "max": 31.63
+      },
+      "met_60s_target": true,
+      "statuses": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.001,
+          "max": 0.001
+        },
+        "parse": {
+          "median": 0.036,
+          "max": 0.036
+        },
+        "graph": {
+          "median": 0.001,
+          "max": 0.001
+        },
+        "blast": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "typosquat": {
+          "median": 0.072,
+          "max": 0.103
+        },
+        "package_metadata": {
+          "median": 12.199,
+          "max": 13.062
+        },
+        "maintainer": {
+          "median": 0.157,
+          "max": 0.16
+        },
+        "package_acquisition": {
+          "median": 11.481,
+          "max": 12.614
+        },
+        "behavioral": {
+          "median": 4.838,
+          "max": 5.485
+        },
+        "exposure": {
+          "median": 0.01,
+          "max": 0.011
+        },
+        "aggregate": {
+          "median": 0.0,
+          "max": 0.0
+        },
+        "unified": {
+          "median": 0.034,
+          "max": 0.037
+        },
+        "serialize": {
+          "median": 0.001,
+          "max": 0.001
+        }
+      },
+      "records": [
+        {
+          "scan_id": "94eb12576d5d4ec5849490d9da2c1bee",
+          "status": "completed",
+          "wall_seconds": 31.631,
+          "stages": {
+            "validate": 0.001,
+            "parse": 0.036,
+            "graph": 0.001,
+            "blast": 0.0,
+            "typosquat": 0.072,
+            "package_metadata": 13.062,
+            "maintainer": 0.16,
+            "package_acquisition": 12.614,
+            "behavioral": 5.485,
+            "exposure": 0.01,
+            "aggregate": 0.0,
+            "unified": 0.033,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 477264,
+          "result_gzip_bytes": 54118,
+          "result_fetch_seconds": 0.06,
+          "packages": 13,
+          "behavioral_analyzed": 13,
+          "behavioral_targets": 13,
+          "partial_reasons": [],
+          "health_max_ms": 185.2,
+          "startup_seconds": 29.17
+        },
+        {
+          "scan_id": "f950d654a36342f49b69975c90c34022",
+          "status": "completed",
+          "wall_seconds": 28.665,
+          "stages": {
+            "validate": 0.001,
+            "parse": 0.036,
+            "graph": 0.001,
+            "blast": 0.0,
+            "typosquat": 0.103,
+            "package_metadata": 12.199,
+            "maintainer": 0.157,
+            "package_acquisition": 11.013,
+            "behavioral": 4.838,
+            "exposure": 0.007,
+            "aggregate": 0.0,
+            "unified": 0.034,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 477265,
+          "result_gzip_bytes": 54242,
+          "result_fetch_seconds": 0.061,
+          "packages": 13,
+          "behavioral_analyzed": 13,
+          "behavioral_targets": 13,
+          "partial_reasons": [],
+          "health_max_ms": 200.3,
+          "startup_seconds": 25.72
+        },
+        {
+          "scan_id": "45f169cd25ab4b51acc4481f301baae5",
+          "status": "completed",
+          "wall_seconds": 28.901,
+          "stages": {
+            "validate": 0.001,
+            "parse": 0.036,
+            "graph": 0.001,
+            "blast": 0.0,
+            "typosquat": 0.071,
+            "package_metadata": 12.199,
+            "maintainer": 0.156,
+            "package_acquisition": 11.481,
+            "behavioral": 4.715,
+            "exposure": 0.011,
+            "aggregate": 0.0,
+            "unified": 0.037,
+            "serialize": 0.001
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 477264,
+          "result_gzip_bytes": 54153,
+          "result_fetch_seconds": 0.077,
+          "packages": 13,
+          "behavioral_analyzed": 13,
+          "behavioral_targets": 13,
+          "partial_reasons": [],
+          "health_max_ms": 165.0,
+          "startup_seconds": 25.67
+        }
+      ]
+    },
+    {
+      "workload": "W7",
+      "label": "pydantic uv.lock (169 packages), online, cold cache",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 43.99,
+        "max": 44.3
+      },
+      "met_60s_target": true,
+      "statuses": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.004,
+          "max": 0.005
+        },
+        "parse": {
+          "median": 0.291,
+          "max": 0.3
+        },
+        "graph": {
+          "median": 0.004,
+          "max": 0.004
+        },
+        "blast": {
+          "median": 0.004,
+          "max": 0.004
+        },
+        "typosquat": {
+          "median": 1.067,
+          "max": 1.186
+        },
+        "package_metadata": {
+          "median": 25.73,
+          "max": 27.314
+        },
+        "maintainer": {
+          "median": 7.623,
+          "max": 8.236
+        },
+        "package_acquisition": {
+          "median": 6.208,
+          "max": 6.408
+        },
+        "behavioral": {
+          "median": 1.925,
+          "max": 2.309
+        },
+        "exposure": {
+          "median": 0.079,
+          "max": 0.105
+        },
+        "aggregate": {
+          "median": 0.001,
+          "max": 0.001
+        },
+        "unified": {
+          "median": 0.111,
+          "max": 0.114
+        },
+        "serialize": {
+          "median": 0.005,
+          "max": 0.006
+        }
+      },
+      "records": [
+        {
+          "scan_id": "e6e285a3977e4ca6880916cd4e1e3f98",
+          "status": "completed",
+          "wall_seconds": 43.841,
+          "stages": {
+            "validate": 0.004,
+            "parse": 0.291,
+            "graph": 0.004,
+            "blast": 0.004,
+            "typosquat": 1.067,
+            "package_metadata": 25.73,
+            "maintainer": 7.623,
+            "package_acquisition": 6.208,
+            "behavioral": 1.925,
+            "exposure": 0.105,
+            "aggregate": 0.001,
+            "unified": 0.111,
+            "serialize": 0.005
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1778165,
+          "result_gzip_bytes": 116713,
+          "result_fetch_seconds": 0.228,
+          "packages": 165,
+          "behavioral_analyzed": 1,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 1239.1,
+          "startup_seconds": 25.64
+        },
+        {
+          "scan_id": "5a7fb9dd323b4182b3d626d7bd112f2b",
+          "status": "completed",
+          "wall_seconds": 44.3,
+          "stages": {
+            "validate": 0.004,
+            "parse": 0.287,
+            "graph": 0.004,
+            "blast": 0.004,
+            "typosquat": 1.009,
+            "package_metadata": 25.543,
+            "maintainer": 8.236,
+            "package_acquisition": 5.949,
+            "behavioral": 2.309,
+            "exposure": 0.079,
+            "aggregate": 0.001,
+            "unified": 0.106,
+            "serialize": 0.003
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1750183,
+          "result_gzip_bytes": 113564,
+          "result_fetch_seconds": 0.263,
+          "packages": 165,
+          "behavioral_analyzed": 1,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 1123.2,
+          "startup_seconds": 25.19
+        },
+        {
+          "scan_id": "76438bffacb847178e0b4a1f86184b1e",
+          "status": "completed",
+          "wall_seconds": 43.991,
+          "stages": {
+            "validate": 0.005,
+            "parse": 0.3,
+            "graph": 0.003,
+            "blast": 0.004,
+            "typosquat": 1.186,
+            "package_metadata": 27.314,
+            "maintainer": 5.901,
+            "package_acquisition": 6.408,
+            "behavioral": 1.875,
+            "exposure": 0.071,
+            "aggregate": 0.001,
+            "unified": 0.114,
+            "serialize": 0.006
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1738755,
+          "result_gzip_bytes": 113687,
+          "result_fetch_seconds": 0.231,
+          "packages": 165,
+          "behavioral_analyzed": 1,
+          "behavioral_targets": 50,
+          "partial_reasons": [],
+          "health_max_ms": 887.5,
+          "startup_seconds": 25.68
+        }
+      ]
+    },
+    {
+      "workload": "W8",
+      "label": "mixed npm demo + Python demo, online, cold cache",
+      "runs": 3,
+      "wall_seconds": {
+        "median": 44.82,
+        "max": 45.28
+      },
+      "met_60s_target": true,
+      "statuses": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "stages": {
+        "validate": {
+          "median": 0.001,
+          "max": 0.002
+        },
+        "parse": {
+          "median": 0.041,
+          "max": 0.052
+        },
+        "graph": {
+          "median": 0.002,
+          "max": 0.004
+        },
+        "blast": {
+          "median": 0.003,
+          "max": 0.005
+        },
+        "typosquat": {
+          "median": 0.373,
+          "max": 0.388
+        },
+        "package_metadata": {
+          "median": 22.141,
+          "max": 23.823
+        },
+        "maintainer": {
+          "median": 0.482,
+          "max": 0.49
+        },
+        "package_acquisition": {
+          "median": 13.664,
+          "max": 13.99
+        },
+        "behavioral": {
+          "median": 7.537,
+          "max": 7.63
+        },
+        "exposure": {
+          "median": 0.023,
+          "max": 0.035
+        },
+        "aggregate": {
+          "median": 0.001,
+          "max": 0.001
+        },
+        "unified": {
+          "median": 0.064,
+          "max": 0.304
+        },
+        "serialize": {
+          "median": 0.002,
+          "max": 0.003
+        }
+      },
+      "records": [
+        {
+          "scan_id": "d10369f705a842cc9c65e2110992e2e4",
+          "status": "completed",
+          "wall_seconds": 45.281,
+          "stages": {
+            "validate": 0.001,
+            "parse": 0.041,
+            "graph": 0.002,
+            "blast": 0.003,
+            "typosquat": 0.388,
+            "package_metadata": 23.823,
+            "maintainer": 0.482,
+            "package_acquisition": 13.025,
+            "behavioral": 7.267,
+            "exposure": 0.023,
+            "aggregate": 0.001,
+            "unified": 0.061,
+            "serialize": 0.002
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1874960,
+          "result_gzip_bytes": 160189,
+          "result_fetch_seconds": 0.168,
+          "packages": 93,
+          "behavioral_analyzed": 38,
+          "behavioral_targets": 38,
+          "partial_reasons": [],
+          "health_max_ms": 168.8,
+          "startup_seconds": 25.71
+        },
+        {
+          "scan_id": "11f51df25a12485182e790aefaeea599",
+          "status": "completed",
+          "wall_seconds": 42.437,
+          "stages": {
+            "validate": 0.002,
+            "parse": 0.052,
+            "graph": 0.004,
+            "blast": 0.005,
+            "typosquat": 0.373,
+            "package_metadata": 19.271,
+            "maintainer": 0.49,
+            "package_acquisition": 13.99,
+            "behavioral": 7.537,
+            "exposure": 0.023,
+            "aggregate": 0.001,
+            "unified": 0.304,
+            "serialize": 0.003
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1874968,
+          "result_gzip_bytes": 160612,
+          "result_fetch_seconds": 0.156,
+          "packages": 93,
+          "behavioral_analyzed": 38,
+          "behavioral_targets": 38,
+          "partial_reasons": [],
+          "health_max_ms": 193.0,
+          "startup_seconds": 25.18
+        },
+        {
+          "scan_id": "a8aed149126047839ad7210a1b0466c0",
+          "status": "completed",
+          "wall_seconds": 44.818,
+          "stages": {
+            "validate": 0.001,
+            "parse": 0.041,
+            "graph": 0.002,
+            "blast": 0.003,
+            "typosquat": 0.348,
+            "package_metadata": 22.141,
+            "maintainer": 0.471,
+            "package_acquisition": 13.664,
+            "behavioral": 7.63,
+            "exposure": 0.035,
+            "aggregate": 0.001,
+            "unified": 0.064,
+            "serialize": 0.002
+          },
+          "stage_status": {
+            "validate": "completed",
+            "parse": "completed",
+            "graph": "completed",
+            "blast": "completed",
+            "typosquat": "completed",
+            "package_metadata": "completed",
+            "maintainer": "completed",
+            "package_acquisition": "completed",
+            "behavioral": "completed",
+            "exposure": "completed",
+            "aggregate": "completed",
+            "unified": "completed",
+            "serialize": "completed"
+          },
+          "result_bytes": 1874976,
+          "result_gzip_bytes": 159883,
+          "result_fetch_seconds": 0.165,
+          "packages": 93,
+          "behavioral_analyzed": 38,
+          "behavioral_targets": 38,
+          "partial_reasons": [],
+          "health_max_ms": 130.7,
+          "startup_seconds": 25.71
+        }
+      ]
+    }
+  ]
+}

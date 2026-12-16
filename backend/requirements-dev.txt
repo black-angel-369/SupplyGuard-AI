@@ -1,0 +1,9 @@
+# Test-only dependencies. Install with: pip install -r backend\requirements-dev.txt
+-r requirements.txt
+
+pytest==9.1.1
+httpx==0.28.1  # required by fastapi.testclient (backend/test_scan_validation.py)
+pypdf==6.21.4  # opens generated PDFs in backend/test_reports.py (6.21.4: fixes all pip-audit advisories against 6.1.1, Phase 10)
+pytest-cov==7.1.0     # coverage reports (python -m pytest --cov)
+hypothesis==6.169.2   # property-based tests (*_properties tests)
+pip-audit==2.10.1     # dependency vulnerability audit (python -m pip_audit -r backend/requirements.txt)

@@ -1,0 +1,2775 @@
+{
+  "generated_at": "2026-11-06T21:08:15Z",
+  "preregistration": {
+    "status": "verified",
+    "recorded_at": "2026-10-29T19:30:53Z",
+    "git": "not a git repository: manifest SHA-256 digests are frozen here instead of a commit hash",
+    "changed": []
+  },
+  "manifest_digests": {
+    "cases/A_event_stream.json": "94c4f0c0ad5fb59aac27576119fcfdd5d9093625cad6ca4ba1ad4988e5f838e3",
+    "cases/B2_node_ipc_peacenotwar.json": "572caa09cc608f741e277b6de9471365cef7037fbf19566c76d75eb931794140",
+    "cases/B_node_ipc_protestware.json": "cecbed46ea1914fc14788afa30e119782ffba9f8f5d0e90afe6b680b4a2ebc03",
+    "cases/C_xz_utils.json": "be652f515c713890afe526acab3e63e2c72cd532533df94ed542f91d4cdf677c",
+    "cases/D_ctx.json": "48cff563fe23112d0893298049224368b6612a8873fbd62b7757b2ce2a095c62",
+    "cases/E_ultralytics.json": "8fd3b20000a3acdebf27c9f977b269b7a47b7e9e068168a918b8959ab7d868a6",
+    "controls/npm_controls.json": "a1e13eea39ba8606f3dd7a85dec2425881fe9b1be5d244099d2e466c28d5e6ad",
+    "controls/pypi_controls.json": "2ff914a188e5ec32348c732442ec513735534e10c4fa428f7cd76b7259ede8ea"
+  },
+  "artifacts_verified": {
+    "A_event_stream/event-stream/3.3.5/event-stream-3.3.5.tgz": "ok",
+    "B2_node_ipc_peacenotwar/node-ipc/9.2.1/node-ipc-9.2.1.tgz": "ok",
+    "B_node_ipc_protestware/node-ipc/10.1.0/node-ipc-10.1.0.tgz": "ok",
+    "E_ultralytics/ultralytics/8.3.40/ultralytics-8.3.40-py3-none-any.whl": "ok",
+    "E_ultralytics/ultralytics/8.3.40/ultralytics-8.3.40.tar.gz": "ok",
+    "E_ultralytics/ultralytics/8.3.41/ultralytics-8.3.41-py3-none-any.whl": "ok",
+    "controls/npm/axios/1.6.8/axios-1.6.8.tgz": "ok",
+    "controls/npm/axios/1.7.2/axios-1.7.2.tgz": "ok",
+    "controls/npm/chalk/4.1.2/chalk-4.1.2.tgz": "ok",
+    "controls/npm/chalk/5.0.0/chalk-5.0.0.tgz": "ok",
+    "controls/npm/commander/11.0.0/commander-11.0.0.tgz": "ok",
+    "controls/npm/commander/11.1.0/commander-11.1.0.tgz": "ok",
+    "controls/npm/cross-spawn/7.0.3/cross-spawn-7.0.3.tgz": "ok",
+    "controls/npm/cross-spawn/7.0.5/cross-spawn-7.0.5.tgz": "ok",
+    "controls/npm/debug/4.3.4/debug-4.3.4.tgz": "ok",
+    "controls/npm/debug/4.3.5/debug-4.3.5.tgz": "ok",
+    "controls/npm/dotenv/16.0.3/dotenv-16.0.3.tgz": "ok",
+    "controls/npm/dotenv/16.3.1/dotenv-16.3.1.tgz": "ok",
+    "controls/npm/esbuild/0.19.11/esbuild-0.19.11.tgz": "ok",
+    "controls/npm/esbuild/0.19.12/esbuild-0.19.12.tgz": "ok",
+    "controls/npm/express/4.18.2/express-4.18.2.tgz": "ok",
+    "controls/npm/express/4.19.2/express-4.19.2.tgz": "ok",
+    "controls/npm/glob/10.3.10/glob-10.3.10.tgz": "ok",
+    "controls/npm/glob/10.3.12/glob-10.3.12.tgz": "ok",
+    "controls/npm/lodash/4.17.20/lodash-4.17.20.tgz": "ok",
+    "controls/npm/lodash/4.17.21/lodash-4.17.21.tgz": "ok",
+    "controls/npm/minimist/1.2.7/minimist-1.2.7.tgz": "ok",
+    "controls/npm/minimist/1.2.8/minimist-1.2.8.tgz": "ok",
+    "controls/npm/node-fetch/2.6.12/node-fetch-2.6.12.tgz": "ok",
+    "controls/npm/node-fetch/2.6.13/node-fetch-2.6.13.tgz": "ok",
+    "controls/npm/rimraf/3.0.1/rimraf-3.0.1.tgz": "ok",
+    "controls/npm/rimraf/3.0.2/rimraf-3.0.2.tgz": "ok",
+    "controls/npm/semver/7.5.4/semver-7.5.4.tgz": "ok",
+    "controls/npm/semver/7.6.0/semver-7.6.0.tgz": "ok",
+    "controls/npm/uuid/9.0.0/uuid-9.0.0.tgz": "ok",
+    "controls/npm/uuid/9.0.1/uuid-9.0.1.tgz": "ok",
+    "controls/npm/ws/8.17.0/ws-8.17.0.tgz": "ok",
+    "controls/npm/ws/8.17.1/ws-8.17.1.tgz": "ok",
+    "controls/pypi/Django/4.2.15/Django-4.2.15-py3-none-any.whl": "ok",
+    "controls/pypi/Django/4.2.15/Django-4.2.15.tar.gz": "ok",
+    "controls/pypi/Django/4.2.16/Django-4.2.16-py3-none-any.whl": "ok",
+    "controls/pypi/Django/4.2.16/Django-4.2.16.tar.gz": "ok",
+    "controls/pypi/certifi/2024.7.4/certifi-2024.7.4-py3-none-any.whl": "ok",
+    "controls/pypi/certifi/2024.7.4/certifi-2024.7.4.tar.gz": "ok",
+    "controls/pypi/certifi/2024.8.30/certifi-2024.8.30-py3-none-any.whl": "ok",
+    "controls/pypi/certifi/2024.8.30/certifi-2024.8.30.tar.gz": "ok",
+    "controls/pypi/charset-normalizer/3.3.2/charset-normalizer-3.3.2.tar.gz": "ok",
+    "controls/pypi/charset-normalizer/3.3.2/charset_normalizer-3.3.2-py3-none-any.whl": "ok",
+    "controls/pypi/charset-normalizer/3.4.0/charset_normalizer-3.4.0-py3-none-any.whl": "ok",
+    "controls/pypi/charset-normalizer/3.4.0/charset_normalizer-3.4.0.tar.gz": "ok",
+    "controls/pypi/click/8.1.7/click-8.1.7-py3-none-any.whl": "ok",
+    "controls/pypi/click/8.1.7/click-8.1.7.tar.gz": "ok",
+    "controls/pypi/click/8.1.8/click-8.1.8-py3-none-any.whl": "ok",
+    "controls/pypi/click/8.1.8/click-8.1.8.tar.gz": "ok",
+    "controls/pypi/idna/3.7/idna-3.7-py3-none-any.whl": "ok",
+    "controls/pypi/idna/3.7/idna-3.7.tar.gz": "ok",
+    "controls/pypi/idna/3.8/idna-3.8-py3-none-any.whl": "ok",
+    "controls/pypi/idna/3.8/idna-3.8.tar.gz": "ok",
+    "controls/pypi/packaging/24.0/packaging-24.0-py3-none-any.whl": "ok",
+    "controls/pypi/packaging/24.0/packaging-24.0.tar.gz": "ok",
+    "controls/pypi/packaging/24.1/packaging-24.1-py3-none-any.whl": "ok",
+    "controls/pypi/packaging/24.1/packaging-24.1.tar.gz": "ok",
+    "controls/pypi/psutil/5.9.8/psutil-5.9.8-cp27-cp27m-macosx_10_9_x86_64.whl": "ok",
+    "controls/pypi/psutil/5.9.8/psutil-5.9.8.tar.gz": "ok",
+    "controls/pypi/psutil/6.0.0/psutil-6.0.0-cp27-cp27m-macosx_10_9_x86_64.whl": "ok",
+    "controls/pypi/psutil/6.0.0/psutil-6.0.0.tar.gz": "ok",
+    "controls/pypi/pytest-cov/5.0.0/pytest-cov-5.0.0.tar.gz": "ok",
+    "controls/pypi/pytest-cov/5.0.0/pytest_cov-5.0.0-py3-none-any.whl": "ok",
+    "controls/pypi/pytest-cov/6.0.0/pytest-cov-6.0.0.tar.gz": "ok",
+    "controls/pypi/pytest-cov/6.0.0/pytest_cov-6.0.0-py3-none-any.whl": "ok",
+    "controls/pypi/python-dateutil/2.8.2/python-dateutil-2.8.2.tar.gz": "ok",
+    "controls/pypi/python-dateutil/2.8.2/python_dateutil-2.8.2-py2.py3-none-any.whl": "ok",
+    "controls/pypi/python-dateutil/2.9.0.post0/python-dateutil-2.9.0.post0.tar.gz": "ok",
+    "controls/pypi/python-dateutil/2.9.0.post0/python_dateutil-2.9.0.post0-py2.py3-none-any.whl": "ok",
+    "controls/pypi/requests/2.31.0/requests-2.31.0-py3-none-any.whl": "ok",
+    "controls/pypi/requests/2.31.0/requests-2.31.0.tar.gz": "ok",
+    "controls/pypi/requests/2.32.3/requests-2.32.3-py3-none-any.whl": "ok",
+    "controls/pypi/requests/2.32.3/requests-2.32.3.tar.gz": "ok",
+    "controls/pypi/setuptools/69.5.1/setuptools-69.5.1-py3-none-any.whl": "ok",
+    "controls/pypi/setuptools/69.5.1/setuptools-69.5.1.tar.gz": "ok",
+    "controls/pypi/setuptools/70.0.0/setuptools-70.0.0-py3-none-any.whl": "ok",
+    "controls/pypi/setuptools/70.0.0/setuptools-70.0.0.tar.gz": "ok",
+    "controls/pypi/urllib3/2.2.2/urllib3-2.2.2-py3-none-any.whl": "ok",
+    "controls/pypi/urllib3/2.2.2/urllib3-2.2.2.tar.gz": "ok",
+    "controls/pypi/urllib3/2.2.3/urllib3-2.2.3-py3-none-any.whl": "ok",
+    "controls/pypi/urllib3/2.2.3/urllib3-2.2.3.tar.gz": "ok"
+  },
+  "network": "blocked (socket guard) and offline mode",
+  "cases": [
+    {
+      "case_id": "A_event_stream",
+      "title": "event-stream / flatmap-stream (npm, 2018)",
+      "ecosystem": "npm",
+      "experimental": false,
+      "labels": [],
+      "disclosure_date": "2018-11-26",
+      "availability": {
+        "event-stream": {
+          "artifact": false,
+          "baseline": true,
+          "repository": false,
+          "release_history": false,
+          "metadata_file": false
+        },
+        "flatmap-stream": {
+          "artifact": false,
+          "baseline": false,
+          "repository": false,
+          "release_history": false,
+          "metadata_file": false
+        }
+      },
+      "modes": {
+        "retrospective": {
+          "as_of": null,
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.074
+            ],
+            "package_metadata": [
+              "completed",
+              0.029
+            ],
+            "maintainer": [
+              "completed",
+              0.013
+            ],
+            "package_acquisition": [
+              "completed",
+              0.019
+            ],
+            "behavioral": [
+              "completed",
+              0.007
+            ],
+            "unified": [
+              "completed",
+              0.02
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "A-M1",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "new_publisher_on_installed",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "3.3.6 was published by an account that had not published earlier releases (S1).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-M2",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "dependency_added_on_patch",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "A dependency (flatmap-stream) was added in a patch release (S13).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-M3",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "dormancy_then_release",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "Release after a long period without releases (S4); the issue thread describes the package as unmaintained before the handover.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B1",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "dependency_change",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "event-stream 3.3.6 adds the flatmap-stream dependency compared with 3.3.5.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B2",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "dynamic_code_execution",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Introduced dynamic code execution / module compilation of the decrypted payload.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B3",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "obfuscation",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Introduced encrypted / encoded payload (obfuscation).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B4",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "env_access",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Introduced access to npm_package_description-type environment variables (used as the decryption key).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B5",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "combination",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Decode-then-execute combination pattern (decrypted data flows into code execution).",
+              "expected_note": "The payload was encrypted and only ran inside the targeted application, so at best this generic pattern surfaces, not the intent.",
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-T1",
+              "mode": "retrospective",
+              "engine": "typosquat",
+              "category": "typosquat",
+              "package": "flatmap-stream",
+              "polarity": "absent",
+              "description": "flatmap-stream is not a typosquat (attack vector was a maintainer handover), so no typosquat signal is expected.",
+              "expected_note": null,
+              "outcome": "absent_ok",
+              "reason": null,
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 5,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 3,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "typosquat": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 0,
+              "absent_ok": 1,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "event-stream@3.3.6",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            },
+            {
+              "package": "flatmap-stream@0.1.1",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [
+            {
+              "finding_id": "2f3ead01384932bca4a72881c1840590aff8cc0b8923b935e42fe4e405c9f0ef",
+              "case_id": "A_event_stream",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "deprecated_or_unpublished",
+              "package": "event-stream",
+              "version": "3.3.6",
+              "severity": "high",
+              "introduced": null,
+              "title": "Post-disclosure: Deprecated or unpublished (3.3.6)",
+              "location": null,
+              "snippet": null
+            },
+            {
+              "finding_id": "666e571506e90ad7967c29d0bc485c5695d5519bcdc92cf0c3540c3c3a9bfe00",
+              "case_id": "A_event_stream",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "deprecated_or_unpublished",
+              "package": "flatmap-stream",
+              "version": "0.1.1",
+              "severity": "high",
+              "introduced": null,
+              "title": "Post-disclosure: Deprecated or unpublished (0.1.1)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        },
+        "simulated": {
+          "as_of": "2018-11-25",
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.101
+            ],
+            "package_metadata": [
+              "completed",
+              0.026
+            ],
+            "maintainer": [
+              "completed",
+              0.012
+            ],
+            "package_acquisition": [
+              "completed",
+              0.018
+            ],
+            "behavioral": [
+              "completed",
+              0.008
+            ],
+            "unified": [
+              "completed",
+              0.003
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "A-M1",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "new_publisher_on_installed",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "3.3.6 was published by an account that had not published earlier releases (S1).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-M2",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "dependency_added_on_patch",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "A dependency (flatmap-stream) was added in a patch release (S13).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-M3",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "dormancy_then_release",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "Release after a long period without releases (S4); the issue thread describes the package as unmaintained before the handover.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B1",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "dependency_change",
+              "package": "event-stream",
+              "polarity": "present",
+              "description": "event-stream 3.3.6 adds the flatmap-stream dependency compared with 3.3.5.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B2",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "dynamic_code_execution",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Introduced dynamic code execution / module compilation of the decrypted payload.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B3",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "obfuscation",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Introduced encrypted / encoded payload (obfuscation).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B4",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "env_access",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Introduced access to npm_package_description-type environment variables (used as the decryption key).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-B5",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "combination",
+              "package": "flatmap-stream",
+              "polarity": "present",
+              "description": "Decode-then-execute combination pattern (decrypted data flows into code execution).",
+              "expected_note": "The payload was encrypted and only ran inside the targeted application, so at best this generic pattern surfaces, not the intent.",
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "A-T1",
+              "mode": "simulated",
+              "engine": "typosquat",
+              "category": "typosquat",
+              "package": "flatmap-stream",
+              "polarity": "absent",
+              "description": "flatmap-stream is not a typosquat (attack vector was a maintainer handover), so no typosquat signal is expected.",
+              "expected_note": null,
+              "outcome": "absent_ok",
+              "reason": null,
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 5,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 3,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "typosquat": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 0,
+              "absent_ok": 1,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "event-stream@3.3.6",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            },
+            {
+              "package": "flatmap-stream@0.1.1",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        }
+      },
+      "adapters": {},
+      "known_limitations": [
+        "The live npm packument no longer lists event-stream 3.3.6, and flatmap-stream is gone entirely: without an archived packument the maintainer indicators are unavailable.",
+        "The payload was AES-encrypted and keyed to the target application's package description; static analysis cannot reveal its intent."
+      ],
+      "runtime_seconds": 0.89
+    },
+    {
+      "case_id": "B2_node_ipc_peacenotwar",
+      "title": "node-ipc 9.2.2 adds the peacenotwar dependency (npm, 2022)",
+      "ecosystem": "npm",
+      "experimental": false,
+      "labels": [],
+      "disclosure_date": "2022-03-16",
+      "availability": {
+        "node-ipc": {
+          "artifact": false,
+          "baseline": true,
+          "repository": false,
+          "release_history": false,
+          "metadata_file": false
+        }
+      },
+      "modes": {
+        "retrospective": {
+          "as_of": null,
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.041
+            ],
+            "package_metadata": [
+              "completed",
+              0.021
+            ],
+            "maintainer": [
+              "completed",
+              0.011
+            ],
+            "package_acquisition": [
+              "completed",
+              0.023
+            ],
+            "behavioral": [
+              "completed",
+              0.008
+            ],
+            "unified": [
+              "completed",
+              0.002
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "B2-B1",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "dependency_change",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "9.2.2 adds the peacenotwar dependency compared with 9.2.1.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B2-M1",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "dependency_added_on_patch",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "A dependency was added in a patch release (S13).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B2-M2",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "new_publisher_on_installed",
+              "package": "node-ipc",
+              "polarity": "absent",
+              "description": "Same long-standing publisher (insider): S1 must NOT be observed.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 2,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "node-ipc@9.2.2",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [
+            {
+              "finding_id": "3415191ff0edb36d4f5d2e896df7e7de50d075b040728932b5dddeed2e78d90b",
+              "case_id": "B2_node_ipc_peacenotwar",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "deprecated_or_unpublished",
+              "package": "node-ipc",
+              "version": "9.2.2",
+              "severity": "high",
+              "introduced": null,
+              "title": "Post-disclosure: Deprecated or unpublished (9.2.2)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        },
+        "simulated": {
+          "as_of": "2022-03-15",
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.04
+            ],
+            "package_metadata": [
+              "completed",
+              0.031
+            ],
+            "maintainer": [
+              "completed",
+              0.012
+            ],
+            "package_acquisition": [
+              "completed",
+              0.02
+            ],
+            "behavioral": [
+              "completed",
+              0.007
+            ],
+            "unified": [
+              "completed",
+              0.002
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "B2-B1",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "dependency_change",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "9.2.2 adds the peacenotwar dependency compared with 9.2.1.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B2-M1",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "dependency_added_on_patch",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "A dependency was added in a patch release (S13).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B2-M2",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "new_publisher_on_installed",
+              "package": "node-ipc",
+              "polarity": "absent",
+              "description": "Same long-standing publisher (insider): S1 must NOT be observed.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 2,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "node-ipc@9.2.2",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        }
+      },
+      "adapters": {},
+      "known_limitations": [
+        "The behavior is in a separate package (peacenotwar), which is not part of this case's artifacts.",
+        "9.2.2 was reported removed from npm; maintainer indicators need an archived packument or are unavailable."
+      ],
+      "runtime_seconds": 0.28
+    },
+    {
+      "case_id": "B_node_ipc_protestware",
+      "title": "node-ipc protestware, destructive releases 10.1.1 (npm, 2022)",
+      "ecosystem": "npm",
+      "experimental": false,
+      "labels": [],
+      "disclosure_date": "2022-03-16",
+      "availability": {
+        "node-ipc": {
+          "artifact": false,
+          "baseline": true,
+          "repository": false,
+          "release_history": false,
+          "metadata_file": false
+        }
+      },
+      "modes": {
+        "retrospective": {
+          "as_of": null,
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.052
+            ],
+            "package_metadata": [
+              "completed",
+              0.02
+            ],
+            "maintainer": [
+              "completed",
+              0.011
+            ],
+            "package_acquisition": [
+              "completed",
+              0.021
+            ],
+            "behavioral": [
+              "completed",
+              0.008
+            ],
+            "unified": [
+              "completed",
+              0.003
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "B-B1",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "network_access",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Introduced network access (IP geolocation lookup) in dao/ssl-geospec.js.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-B2",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "filesystem_destructive",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Introduced recursive file overwrite / destruction.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-B3",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "obfuscation",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Base64-encoded strings hiding paths / URLs.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-B4",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "combination",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Combination pattern network + destructive filesystem access.",
+              "expected_note": "The behavioral rule table (Phase 3) has no network + destructive combination rule; this indicator is expected to be an FN unless another combination fires.",
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-M1",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "new_publisher_on_installed",
+              "package": "node-ipc",
+              "polarity": "absent",
+              "description": "The long-standing maintainer published the release himself (insider): S1 must NOT be observed.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-M2",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "*",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Any maintainer signal on the malicious release.",
+              "expected_note": "Expected FN for the maintainer engine: an insider release carries no publisher-change signal.",
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 4,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 2,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "node-ipc@10.1.1",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [
+            {
+              "finding_id": "76e9ede5d4d09ceebd0eac00e5d643366730ff171b3e1e0523bbaef26a100349",
+              "case_id": "B_node_ipc_protestware",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "deprecated_or_unpublished",
+              "package": "node-ipc",
+              "version": "10.1.1",
+              "severity": "high",
+              "introduced": null,
+              "title": "Post-disclosure: Deprecated or unpublished (10.1.1)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        },
+        "simulated": {
+          "as_of": "2022-03-15",
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.042
+            ],
+            "package_metadata": [
+              "completed",
+              0.022
+            ],
+            "maintainer": [
+              "completed",
+              0.011
+            ],
+            "package_acquisition": [
+              "completed",
+              0.019
+            ],
+            "behavioral": [
+              "completed",
+              0.007
+            ],
+            "unified": [
+              "completed",
+              0.002
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "B-B1",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "network_access",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Introduced network access (IP geolocation lookup) in dao/ssl-geospec.js.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-B2",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "filesystem_destructive",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Introduced recursive file overwrite / destruction.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-B3",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "obfuscation",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Base64-encoded strings hiding paths / URLs.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-B4",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "combination",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Combination pattern network + destructive filesystem access.",
+              "expected_note": "The behavioral rule table (Phase 3) has no network + destructive combination rule; this indicator is expected to be an FN unless another combination fires.",
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-M1",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "new_publisher_on_installed",
+              "package": "node-ipc",
+              "polarity": "absent",
+              "description": "The long-standing maintainer published the release himself (insider): S1 must NOT be observed.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "B-M2",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "*",
+              "package": "node-ipc",
+              "polarity": "present",
+              "description": "Any maintainer signal on the malicious release.",
+              "expected_note": "Expected FN for the maintainer engine: an insider release carries no publisher-change signal.",
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 4,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 2,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "node-ipc@10.1.1",
+              "ecosystem": "npm",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        }
+      },
+      "adapters": {},
+      "known_limitations": [
+        "Insider attack: publisher, cadence and repository are unchanged, so maintainer signals are not expected to fire.",
+        "The malicious releases were removed from npm; without an archived packument the maintainer indicators are unavailable."
+      ],
+      "runtime_seconds": 0.28
+    },
+    {
+      "case_id": "C_xz_utils",
+      "title": "XZ Utils backdoor, CVE-2024-3094 (non-npm, release tarballs)",
+      "ecosystem": "non-npm",
+      "experimental": true,
+      "labels": [
+        "experimental adapter",
+        "non-npm",
+        "retrospective"
+      ],
+      "disclosure_date": "2024-03-29",
+      "availability": {
+        "xz": {
+          "artifact": false,
+          "baseline": false,
+          "repository": false,
+          "release_history": false,
+          "metadata_file": false
+        }
+      },
+      "modes": {
+        "retrospective": {
+          "as_of": null,
+          "scan_status": "not_run (no npm / PyPI package)",
+          "stage_status": {},
+          "indicators": [
+            {
+              "indicator_id": "C-R1",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": [
+                "release_only_file",
+                "release_differs_from_repo"
+              ],
+              "package": "xz",
+              "polarity": "present",
+              "description": "m4/build-to-host.m4 in the release tarball is absent from (or differs from) the repository.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R2",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "tr character-substitution chain decoding hidden data in the m4 macro.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R3",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "The m4 macro extracts data from a test fixture file.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R4",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "eval of a computed string in the m4 macro.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R5",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "head/tail -c byte slicing piped into a decompressor.",
+              "expected_note": "Per the published analysis the byte slicing is in the second-stage script hidden inside a test fixture, not in plain build-script text: an FN is expected.",
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R6",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": "new_high_entropy_test_file",
+              "package": "xz",
+              "polarity": "present",
+              "description": "New high-entropy binary test files carrying the payload.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R7",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": "new_releaser",
+              "package": "xz",
+              "polarity": "present",
+              "description": "The release was made by an account that gained release responsibility recently (maintainer-equivalent).",
+              "expected_note": "Only evaluable from a user-supplied release history.",
+              "outcome": "unavailable",
+              "reason": "no release history supplied",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "release_adapter": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 7,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [],
+          "unexpected_findings": [],
+          "unified_project": null
+        },
+        "simulated": {
+          "as_of": "2024-03-28",
+          "scan_status": "not_run (no npm / PyPI package)",
+          "stage_status": {},
+          "indicators": [
+            {
+              "indicator_id": "C-R1",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": [
+                "release_only_file",
+                "release_differs_from_repo"
+              ],
+              "package": "xz",
+              "polarity": "present",
+              "description": "m4/build-to-host.m4 in the release tarball is absent from (or differs from) the repository.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R2",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "tr character-substitution chain decoding hidden data in the m4 macro.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R3",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "The m4 macro extracts data from a test fixture file.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R4",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "eval of a computed string in the m4 macro.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R5",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": "suspicious_build_script",
+              "package": "xz",
+              "polarity": "present",
+              "description": "head/tail -c byte slicing piped into a decompressor.",
+              "expected_note": "Per the published analysis the byte slicing is in the second-stage script hidden inside a test fixture, not in plain build-script text: an FN is expected.",
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R6",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": "new_high_entropy_test_file",
+              "package": "xz",
+              "polarity": "present",
+              "description": "New high-entropy binary test files carrying the payload.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "C-R7",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": "new_releaser",
+              "package": "xz",
+              "polarity": "present",
+              "description": "The release was made by an account that gained release responsibility recently (maintainer-equivalent).",
+              "expected_note": "Only evaluable from a user-supplied release history.",
+              "outcome": "unavailable",
+              "reason": "no release history supplied",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "release_adapter": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 7,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [],
+          "unexpected_findings": [],
+          "unified_project": null
+        }
+      },
+      "adapters": {
+        "xz": {
+          "label": "experimental adapter, non-npm, retrospective",
+          "status": "artifact_unavailable",
+          "inputs": {
+            "release": false,
+            "baseline": false,
+            "repository": false
+          },
+          "signals": {
+            "new_releaser": {
+              "status": "unavailable",
+              "detail": "no release history supplied"
+            }
+          },
+          "comparison": null,
+          "limitations": [
+            "The release tarball was not supplied; no static indicator could be evaluated."
+          ],
+          "findings": []
+        }
+      },
+      "known_limitations": [
+        "Experimental, non-npm, retrospective adapter: patterns were chosen knowing the published analysis.",
+        "The backdoor's object code was injected at build time from test fixtures; static reading of the tarball can show the divergence and the m4 constructs, not the backdoor itself.",
+        "Maintainer-equivalent signals exist only if a release history is supplied."
+      ],
+      "runtime_seconds": 0.0
+    },
+    {
+      "case_id": "D_ctx",
+      "title": "ctx account takeover (PyPI, 2022)",
+      "ecosystem": "pypi",
+      "experimental": false,
+      "labels": [],
+      "disclosure_date": "2022-05-24",
+      "availability": {
+        "ctx": {
+          "artifact": false,
+          "baseline": false,
+          "repository": false,
+          "release_history": false,
+          "metadata_file": false
+        }
+      },
+      "modes": {
+        "retrospective": {
+          "as_of": null,
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.032
+            ],
+            "package_metadata": [
+              "completed",
+              0.011
+            ],
+            "maintainer": [
+              "completed",
+              0.01
+            ],
+            "package_acquisition": [
+              "completed",
+              0.011
+            ],
+            "behavioral": [
+              "completed",
+              0.01
+            ],
+            "unified": [
+              "completed",
+              0.003
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "D-M1",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "dormancy_then_release",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "New releases after years without one (S4).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (metadata_unavailable)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-B1",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "env_access",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "Introduced bulk environment access (os.environ.items()).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-B2",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "network_access",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "Introduced network access used to send the collected variables.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-B3",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "combination",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "Environment access together with network access (exfiltration pattern).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-T1",
+              "mode": "retrospective",
+              "engine": "typosquat",
+              "category": "typosquat",
+              "package": "ctx",
+              "polarity": "absent",
+              "description": "Not a typosquat (account takeover): no typosquat signal expected.",
+              "expected_note": null,
+              "outcome": "absent_ok",
+              "reason": null,
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 3,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "typosquat": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 0,
+              "absent_ok": 1,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "ctx@0.2.6",
+              "ecosystem": "pypi",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: metadata unavailable"
+              ]
+            }
+          ],
+          "unexpected_findings": [],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        },
+        "simulated": {
+          "as_of": "2022-05-23",
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.036
+            ],
+            "package_metadata": [
+              "completed",
+              0.012
+            ],
+            "maintainer": [
+              "completed",
+              0.008
+            ],
+            "package_acquisition": [
+              "completed",
+              0.008
+            ],
+            "behavioral": [
+              "completed",
+              0.008
+            ],
+            "unified": [
+              "completed",
+              0.003
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "D-M1",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": "dormancy_then_release",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "New releases after years without one (S4).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (metadata_unavailable)",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-B1",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "env_access",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "Introduced bulk environment access (os.environ.items()).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-B2",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "network_access",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "Introduced network access used to send the collected variables.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-B3",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "combination",
+              "package": "ctx",
+              "polarity": "present",
+              "description": "Environment access together with network access (exfiltration pattern).",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "malicious artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "D-T1",
+              "mode": "simulated",
+              "engine": "typosquat",
+              "category": "typosquat",
+              "package": "ctx",
+              "polarity": "absent",
+              "description": "Not a typosquat (account takeover): no typosquat signal expected.",
+              "expected_note": null,
+              "outcome": "absent_ok",
+              "reason": null,
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 3,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "typosquat": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 0,
+              "absent_ok": 1,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "ctx@0.2.6",
+              "ecosystem": "pypi",
+              "level": "not_analyzed",
+              "priority": null,
+              "suspicion": null,
+              "confidence": 0.0,
+              "engines": {
+                "behavioral": "unavailable",
+                "integrity": "unavailable",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "behavioral: source unavailable",
+                "integrity: source artifact unavailable",
+                "maintainer: metadata unavailable"
+              ]
+            }
+          ],
+          "unexpected_findings": [],
+          "unified_project": {
+            "project_score": null,
+            "level": "not_analyzed",
+            "confidence": 0.0
+          }
+        }
+      },
+      "adapters": {},
+      "known_limitations": [
+        "The takeover mechanism (expired maintainer email domain) is not observable: e-mail addresses are deliberately not processed.",
+        "The project and all releases were removed from PyPI: maintainer indicators are unavailable without archived metadata, and artifacts must come from an archive."
+      ],
+      "runtime_seconds": 0.22
+    },
+    {
+      "case_id": "E_ultralytics",
+      "title": "ultralytics compromised release pipeline (PyPI, December 2024)",
+      "ecosystem": "pypi",
+      "experimental": false,
+      "labels": [],
+      "disclosure_date": "2024-12-05",
+      "availability": {
+        "ultralytics": {
+          "artifact": true,
+          "baseline": true,
+          "repository": false,
+          "release_history": false,
+          "metadata_file": false
+        }
+      },
+      "modes": {
+        "retrospective": {
+          "as_of": null,
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.024
+            ],
+            "package_metadata": [
+              "completed",
+              0.281
+            ],
+            "maintainer": [
+              "completed",
+              0.044
+            ],
+            "package_acquisition": [
+              "completed",
+              0.378
+            ],
+            "behavioral": [
+              "completed",
+              6.012
+            ],
+            "unified": [
+              "completed",
+              0.007
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "E-B1",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": [
+                "process_execution",
+                "network_access"
+              ],
+              "package": "ultralytics",
+              "polarity": "present",
+              "description": "Introduced download-and-execute behavior in ultralytics/utils/downloads.py.",
+              "expected_note": null,
+              "outcome": "TP",
+              "reason": null,
+              "matched": [
+                "0b9f68dcc78e6d3cfa57cf8095f28675ea18287755f93a00f3df621bc4fea90d"
+              ],
+              "evidence": {
+                "title": "New operating-system command execution introduced in 8.3.41: subprocess.Popen",
+                "location": "ultralytics/utils/downloads.py:292",
+                "snippet": "process = subprocess.Popen("
+              }
+            },
+            {
+              "indicator_id": "E-R1",
+              "mode": "retrospective",
+              "engine": "release_adapter",
+              "category": [
+                "release_differs_from_repo",
+                "release_only_file"
+              ],
+              "package": "ultralytics",
+              "polarity": "present",
+              "description": "The released downloads.py differs from the repository at the tag.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "E-M1",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": [
+                "trusted_publisher_identity_changed",
+                "provenance_lost"
+              ],
+              "package": "ultralytics",
+              "polarity": "present",
+              "description": "Trusted Publisher identity change or lost provenance on the malicious release.",
+              "expected_note": "Expected FN: the release ran through the project's own (compromised) CI pipeline, so the publisher identity and provenance can look normal.",
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 1,
+              "FN": 0,
+              "unavailable": 0,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "release_adapter": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "ultralytics@8.3.41",
+              "ecosystem": "pypi",
+              "level": "medium",
+              "priority": 48.48,
+              "suspicion": 0.48,
+              "confidence": 0.65,
+              "engines": {
+                "behavioral": "ran",
+                "integrity": "ran",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [
+            {
+              "finding_id": "07800b3e7f3ea83580a9859d8f499851cc9a7f8618bc77334e4e6a44e30a19ef",
+              "case_id": "E_ultralytics",
+              "mode": "retrospective",
+              "engine": "maintainer",
+              "category": "yanked_or_missing",
+              "package": "ultralytics",
+              "version": "8.3.41",
+              "severity": "high",
+              "introduced": null,
+              "title": "Post-disclosure: Yanked or missing (8.3.41)",
+              "location": null,
+              "snippet": null
+            },
+            {
+              "finding_id": "2d4ae6397498911db251c75fe6f385145060fc87a4fe564286435ca8aa689257",
+              "case_id": "E_ultralytics",
+              "mode": "retrospective",
+              "engine": "behavioral",
+              "category": "filesystem_destructive",
+              "package": "ultralytics",
+              "version": "8.3.41",
+              "severity": "low",
+              "introduced": true,
+              "title": "New destructive or sensitive file system access introduced in 8.3.41: os.chmod and 1 more",
+              "location": "ultralytics/utils/downloads.py:283",
+              "snippet": "os.chmod(path, 0o770)"
+            }
+          ],
+          "unified_project": {
+            "project_score": 48.48,
+            "level": "medium",
+            "confidence": 0.65
+          }
+        },
+        "simulated": {
+          "as_of": "2024-12-04",
+          "scan_status": "completed",
+          "stage_status": {
+            "validate": [
+              "completed",
+              0.0
+            ],
+            "parse": [
+              "completed",
+              0.0
+            ],
+            "typosquat": [
+              "completed",
+              0.015
+            ],
+            "package_metadata": [
+              "completed",
+              0.072
+            ],
+            "maintainer": [
+              "completed",
+              0.06
+            ],
+            "package_acquisition": [
+              "completed",
+              0.382
+            ],
+            "behavioral": [
+              "completed",
+              0.009
+            ],
+            "unified": [
+              "completed",
+              0.002
+            ],
+            "serialize": [
+              "completed",
+              0.0
+            ]
+          },
+          "indicators": [
+            {
+              "indicator_id": "E-B1",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": [
+                "process_execution",
+                "network_access"
+              ],
+              "package": "ultralytics",
+              "polarity": "present",
+              "description": "Introduced download-and-execute behavior in ultralytics/utils/downloads.py.",
+              "expected_note": null,
+              "outcome": "TP",
+              "reason": null,
+              "matched": [
+                "0b9f68dcc78e6d3cfa57cf8095f28675ea18287755f93a00f3df621bc4fea90d"
+              ],
+              "evidence": {
+                "title": "New operating-system command execution introduced in 8.3.41: subprocess.Popen",
+                "location": "ultralytics/utils/downloads.py:292",
+                "snippet": "process = subprocess.Popen("
+              }
+            },
+            {
+              "indicator_id": "E-R1",
+              "mode": "simulated",
+              "engine": "release_adapter",
+              "category": [
+                "release_differs_from_repo",
+                "release_only_file"
+              ],
+              "package": "ultralytics",
+              "polarity": "present",
+              "description": "The released downloads.py differs from the repository at the tag.",
+              "expected_note": null,
+              "outcome": "unavailable",
+              "reason": "release artifact not supplied",
+              "matched": [],
+              "evidence": null
+            },
+            {
+              "indicator_id": "E-M1",
+              "mode": "simulated",
+              "engine": "maintainer",
+              "category": [
+                "trusted_publisher_identity_changed",
+                "provenance_lost"
+              ],
+              "package": "ultralytics",
+              "polarity": "present",
+              "description": "Trusted Publisher identity change or lost provenance on the malicious release.",
+              "expected_note": "Expected FN: the release ran through the project's own (compromised) CI pipeline, so the publisher identity and provenance can look normal.",
+              "outcome": "unavailable",
+              "reason": "metadata unavailable (installed_not_in_registry)",
+              "matched": [],
+              "evidence": null
+            }
+          ],
+          "engine_totals": {
+            "behavioral": {
+              "TP": 1,
+              "FN": 0,
+              "unavailable": 0,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "maintainer": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            },
+            "release_adapter": {
+              "TP": 0,
+              "FN": 0,
+              "unavailable": 1,
+              "absent_ok": 0,
+              "observed": 0
+            }
+          },
+          "packages": [
+            {
+              "package": "ultralytics@8.3.41",
+              "ecosystem": "pypi",
+              "level": "medium",
+              "priority": 48.48,
+              "suspicion": 0.48,
+              "confidence": 0.65,
+              "engines": {
+                "behavioral": "ran",
+                "integrity": "ran",
+                "maintainer": "unavailable",
+                "typosquat": "ran"
+              },
+              "coverage_gaps": [
+                "maintainer: installed not in registry"
+              ]
+            }
+          ],
+          "unexpected_findings": [
+            {
+              "finding_id": "2d4ae6397498911db251c75fe6f385145060fc87a4fe564286435ca8aa689257",
+              "case_id": "E_ultralytics",
+              "mode": "simulated",
+              "engine": "behavioral",
+              "category": "filesystem_destructive",
+              "package": "ultralytics",
+              "version": "8.3.41",
+              "severity": "low",
+              "introduced": true,
+              "title": "New destructive or sensitive file system access introduced in 8.3.41: os.chmod and 1 more",
+              "location": "ultralytics/utils/downloads.py:283",
+              "snippet": "os.chmod(path, 0o770)"
+            }
+          ],
+          "unified_project": {
+            "project_score": 48.48,
+            "level": "medium",
+            "confidence": 0.65
+          }
+        }
+      },
+      "adapters": {},
+      "known_limitations": [
+        "Publisher identity is expected to be unchanged because the project's own CI pipeline produced the malicious release.",
+        "8.3.41 was deleted from PyPI; the malicious artifact must come from an archive."
+      ],
+      "runtime_seconds": 7.39
+    }
+  ],
+  "controls": [
+    {
+      "ecosystem": "npm",
+      "pairs": [
+        {
+          "control_id": "N01",
+          "package": "lodash 4.17.20 -> 4.17.21",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N02",
+          "package": "express 4.18.2 -> 4.19.2",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.93,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N03",
+          "package": "axios 1.6.8 -> 1.7.2",
+          "level": "medium",
+          "priority": 46.02,
+          "confidence": 0.93,
+          "package_fp_candidate": true,
+          "finding_fp_candidates": [
+            {
+              "finding_id": "e12f289546c29e1df6ad7fc3544caf1d6194dc7120c6b1b6f842e2d2adc3dd49",
+              "engine": "behavioral",
+              "category": "credential_access",
+              "severity": "medium",
+              "title": "New credential file references introduced in 1.7.2: ./cookies",
+              "location": "lib/helpers/resolveConfig.js:4",
+              "snippet": "import cookies from \"./cookies.js\";"
+            }
+          ],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N04",
+          "package": "chalk 4.1.2 -> 5.0.0",
+          "level": "low",
+          "priority": 3.5,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N05",
+          "package": "debug 4.3.4 -> 4.3.5",
+          "level": "low",
+          "priority": 12.61,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [
+            {
+              "finding_id": "74a5f9ec73cad8031646bf552c4b5698ebb4692416f47fe34ae2bb3342806546",
+              "engine": "maintainer",
+              "category": "dormancy_then_release",
+              "severity": "medium",
+              "title": "Dormancy then release (4.3.5)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N06",
+          "package": "cross-spawn 7.0.3 -> 7.0.5",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.87,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N07",
+          "package": "node-fetch 2.6.12 -> 2.6.13",
+          "level": "low",
+          "priority": 21.64,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [
+            {
+              "finding_id": "293f22f59fc6f52423fbfba7fcc06644ee8cc2128284af4280f72f6c6ede6fcf",
+              "engine": "maintainer",
+              "category": "repository_changed",
+              "severity": "medium",
+              "title": "Repository changed (2.6.13)",
+              "location": null,
+              "snippet": null
+            },
+            {
+              "finding_id": "8e47f2ae107bb64f3c234f23b370dda834caa5d907a14d161346e6ba7f4b184b",
+              "engine": "maintainer",
+              "category": "dependency_added_on_patch",
+              "severity": "medium",
+              "title": "Dependency added on patch (2.6.13)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N08",
+          "package": "rimraf 3.0.1 -> 3.0.2",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N09",
+          "package": "dotenv 16.0.3 -> 16.3.1",
+          "level": "medium",
+          "priority": 54.5,
+          "confidence": 0.9,
+          "package_fp_candidate": true,
+          "finding_fp_candidates": [
+            {
+              "finding_id": "8be1ee5a464a0c78f8dd1b1c1e0989da6bf9f0d94b0966334276522155275dbb",
+              "engine": "behavioral",
+              "category": "env_access",
+              "severity": "high",
+              "title": "New environment variable access introduced in 16.3.1: process.env.DOTENV_CONFIG_DOTENV_KEY",
+              "location": "lib/env-options.js:20",
+              "snippet": "if (process.env.DOTENV_CONFIG_DOTENV_KEY != null) {"
+            },
+            {
+              "finding_id": "7071aa2076fe21b7db4174dfa2d7a8fc114df30bba4513325a6929625107f155",
+              "engine": "behavioral",
+              "category": "env_access",
+              "severity": "high",
+              "title": "New environment variable access introduced in 16.3.1: process.env.DOTENV_KEY",
+              "location": "lib/main.js:109",
+              "snippet": "if (process.env.DOTENV_KEY && process.env.DOTENV_KEY.length > 0) {"
+            }
+          ],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N10",
+          "package": "semver 7.5.4 -> 7.6.0",
+          "level": "low",
+          "priority": 17.94,
+          "confidence": 0.93,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [
+            {
+              "finding_id": "fad48340d81fe0b60f2b99dc93de0e003590460e8c04b36aa150ff24f47e0b0b",
+              "engine": "maintainer",
+              "category": "maintainer_set_changed",
+              "severity": "medium",
+              "title": "Maintainer set changed (7.6.0)",
+              "location": null,
+              "snippet": null
+            },
+            {
+              "finding_id": "da91c7eb313c35509b883e096ffe1b7b8a87caa3564fe758828369f1915c32a9",
+              "engine": "maintainer",
+              "category": "dependency_added_on_patch",
+              "severity": "medium",
+              "title": "Dependency added on patch (7.6.0)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N11",
+          "package": "uuid 9.0.0 -> 9.0.1",
+          "level": "low",
+          "priority": 9.12,
+          "confidence": 0.93,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [
+            {
+              "finding_id": "d9a8f19906bc5d8a1677a7f0512a614f308c5bbc5ac8e00429afe18aae312f54",
+              "engine": "maintainer",
+              "category": "dormancy_then_release",
+              "severity": "medium",
+              "title": "Dormancy then release (9.0.1)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N12",
+          "package": "ws 8.17.0 -> 8.17.1",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N13",
+          "package": "esbuild 0.19.11 -> 0.19.12",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.93,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N14",
+          "package": "commander 11.0.0 -> 11.1.0",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N15",
+          "package": "glob 10.3.10 -> 10.3.12",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "N16",
+          "package": "minimist 1.2.7 -> 1.2.8",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.9,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        }
+      ],
+      "packages": 16,
+      "package_fp": 2,
+      "finding_fp": 9,
+      "assessed": 16,
+      "missing_artifacts": [],
+      "runtime_seconds": 1.36
+    },
+    {
+      "ecosystem": "pypi",
+      "pairs": [
+        {
+          "control_id": "P01",
+          "package": "requests 2.31.0 -> 2.32.3",
+          "level": "low",
+          "priority": 28.25,
+          "confidence": 0.87,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P02",
+          "package": "urllib3 2.2.2 -> 2.2.3",
+          "level": "low",
+          "priority": 8.75,
+          "confidence": 0.82,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P03",
+          "package": "setuptools 69.5.1 -> 70.0.0",
+          "level": "low",
+          "priority": 24.14,
+          "confidence": 0.8,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P04",
+          "package": "psutil 5.9.8 -> 6.0.0",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.84,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P05",
+          "package": "Django 4.2.15 -> 4.2.16",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.8,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P06",
+          "package": "pytest-cov 5.0.0 -> 6.0.0",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.86,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P07",
+          "package": "certifi 2024.7.4 -> 2024.8.30",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.86,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P08",
+          "package": "idna 3.7 -> 3.8",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.86,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P09",
+          "package": "packaging 24.0 -> 24.1",
+          "level": "low",
+          "priority": 0.0,
+          "confidence": 0.88,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P10",
+          "package": "python-dateutil 2.8.2 -> 2.9.0.post0",
+          "level": "low",
+          "priority": 8.75,
+          "confidence": 0.87,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P11",
+          "package": "charset-normalizer 3.3.2 -> 3.4.0",
+          "level": "low",
+          "priority": 21.87,
+          "confidence": 0.88,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        },
+        {
+          "control_id": "P12",
+          "package": "click 8.1.7 -> 8.1.8",
+          "level": "low",
+          "priority": 23.56,
+          "confidence": 0.89,
+          "package_fp_candidate": false,
+          "finding_fp_candidates": [
+            {
+              "finding_id": "d3a04bc597dafa4684898e9d65341c71fa86ab86b10661c498479a2d73747265",
+              "engine": "maintainer",
+              "category": "dormancy_then_release",
+              "severity": "medium",
+              "title": "Dormancy then release (8.1.8)",
+              "location": null,
+              "snippet": null
+            }
+          ],
+          "coverage_gaps": [],
+          "scan_status": "completed"
+        }
+      ],
+      "packages": 12,
+      "package_fp": 0,
+      "finding_fp": 1,
+      "assessed": 12,
+      "missing_artifacts": [],
+      "runtime_seconds": 6.94
+    }
+  ],
+  "typosquat_model": "loaded",
+  "runtime_seconds": 30.16,
+  "adjudication": {
+    "source": null,
+    "labels": {}
+  }
+}

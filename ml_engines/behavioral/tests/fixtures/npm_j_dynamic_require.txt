@@ -1,0 +1,14 @@
+=== meta
+{"ecosystem": "npm", "name": "plugin-host", "version": "2.2.0", "baseline_version": "2.1.0"}
+=== installed plugin-host-2.2.0.tgz package.json
+{"name": "plugin-host", "version": "2.2.0", "main": "index.js"}
+=== installed plugin-host-2.2.0.tgz index.js
+function load(name) {
+  const moduleName = 'plugin-' + name;
+  return require(moduleName);
+}
+module.exports = load;
+=== baseline plugin-host-2.1.0.tgz package.json
+{"name": "plugin-host", "version": "2.1.0", "main": "index.js"}
+=== baseline plugin-host-2.1.0.tgz index.js
+module.exports = function load() { return null; };

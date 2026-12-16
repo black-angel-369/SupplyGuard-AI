@@ -1,0 +1,88 @@
+.sg-gauge {
+  margin: 0 auto;
+  width: 100%;
+  text-align: center;
+}
+
+.sg-gauge-chart {
+  position: relative;
+  width: 100%;
+}
+
+.sg-gauge figcaption {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-top: -36px;
+}
+
+.sg-gauge figcaption strong {
+  font-size: var(--sg-text-2xl);
+  color: var(--sg-text);
+  line-height: 1.1;
+}
+
+.sg-gauge figcaption small {
+  font-size: var(--sg-text-xs);
+}
+
+.sg-meter {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 120px;
+}
+
+.sg-meter-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sg-space-2);
+  font-size: var(--sg-text-sm);
+  color: var(--sg-text);
+}
+
+.sg-meter-track {
+  position: relative;
+  flex: 1;
+  height: 6px;
+  border-radius: var(--sg-radius-pill);
+  background: var(--sg-surface-2);
+  border: 1px solid var(--sg-border);
+  overflow: hidden;
+}
+
+.sg-meter-fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  background: var(--sg-accent);
+}
+
+.sg-meter-why {
+  position: relative;
+}
+
+.sg-meter-why > button {
+  font-size: var(--sg-text-xs);
+}
+
+.sg-meter-popover {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 6px);
+  left: 0;
+  width: min(340px, 80vw);
+  padding: var(--sg-space-3);
+  border: 1px solid var(--sg-border-strong);
+  border-radius: var(--sg-radius);
+  background: var(--sg-bg-elevated);
+  color: var(--sg-text);
+  box-shadow: var(--sg-shadow-lg);
+  font-size: var(--sg-text-xs);
+  text-align: left;
+}
+
+.sg-meter-popover ul {
+  margin: var(--sg-space-2) 0 0;
+  padding-left: var(--sg-space-4);
+}

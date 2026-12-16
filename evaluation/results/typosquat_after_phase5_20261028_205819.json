@@ -1,0 +1,1425 @@
+{
+  "generated_at": "2026-10-28T20:58:19+00:00",
+  "runs": {
+    "dev_before_phase5": {
+      "source": "dev_before_phase5_metrics_20261028_202142.json",
+      "overall": {
+        "total_examples": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "true_positive": 10,
+          "true_negative": 10,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "by_category": null,
+      "by_ecosystem": null
+    },
+    "dev_phase5_legacy": {
+      "source": "dev_phase5_legacy_metrics_20261028_205143.json",
+      "overall": {
+        "total_examples": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "true_positive": 10,
+          "true_negative": 10,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "by_category": {
+        "extra_character": {
+          "examples": 2,
+          "confusion_matrix": {
+            "true_positive": 2,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 10,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "missing_character": {
+          "examples": 1,
+          "confusion_matrix": {
+            "true_positive": 1,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "transposition": {
+          "examples": 7,
+          "confusion_matrix": {
+            "true_positive": 7,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "npm": {
+          "examples": 12,
+          "confusion_matrix": {
+            "true_positive": 6,
+            "true_negative": 6,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "pypi": {
+          "examples": 8,
+          "confusion_matrix": {
+            "true_positive": 4,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0
+        }
+      }
+    },
+    "dev_phase5_extended": {
+      "source": "dev_phase5_extended_metrics_20261028_205206.json",
+      "overall": {
+        "total_examples": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "true_positive": 10,
+          "true_negative": 10,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "by_category": {
+        "extra_character": {
+          "examples": 2,
+          "confusion_matrix": {
+            "true_positive": 2,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 10,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "missing_character": {
+          "examples": 1,
+          "confusion_matrix": {
+            "true_positive": 1,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "transposition": {
+          "examples": 7,
+          "confusion_matrix": {
+            "true_positive": 7,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "npm": {
+          "examples": 12,
+          "confusion_matrix": {
+            "true_positive": 6,
+            "true_negative": 6,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "pypi": {
+          "examples": 8,
+          "confusion_matrix": {
+            "true_positive": 4,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0
+        }
+      }
+    },
+    "dev_phase5_extended_context": {
+      "source": "dev_phase5_extended_context_metrics_20261028_205234.json",
+      "overall": {
+        "total_examples": 20,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "true_positive": 10,
+          "true_negative": 10,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "by_category": {
+        "extra_character": {
+          "examples": 2,
+          "confusion_matrix": {
+            "true_positive": 2,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 10,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "missing_character": {
+          "examples": 1,
+          "confusion_matrix": {
+            "true_positive": 1,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "transposition": {
+          "examples": 7,
+          "confusion_matrix": {
+            "true_positive": 7,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "npm": {
+          "examples": 12,
+          "confusion_matrix": {
+            "true_positive": 6,
+            "true_negative": 6,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0
+        },
+        "pypi": {
+          "examples": 8,
+          "confusion_matrix": {
+            "true_positive": 4,
+            "true_negative": 4,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": 0.0
+        }
+      }
+    },
+    "holdout_before_phase5": {
+      "source": "holdout_before_phase5_metrics_20261028_202203.json",
+      "overall": {
+        "total_examples": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "true_positive": 30,
+          "true_negative": 30,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "by_category": null,
+      "by_ecosystem": null
+    },
+    "holdout_phase5_legacy": {
+      "source": "holdout_phase5_legacy_metrics_20261028_205743.json",
+      "overall": {
+        "total_examples": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "true_positive": 30,
+          "true_negative": 30,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "by_category": null,
+      "by_ecosystem": null
+    },
+    "holdout_phase5_extended": {
+      "source": "holdout_phase5_extended_metrics_20261028_205758.json",
+      "overall": {
+        "total_examples": 60,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "false_positive_rate": 0.0,
+        "confusion_matrix": {
+          "true_positive": 30,
+          "true_negative": 30,
+          "false_positive": 0,
+          "false_negative": 0
+        }
+      },
+      "by_category": null,
+      "by_ecosystem": null
+    },
+    "attack_npm_phase4": {
+      "source": "attack_npm_phase4_metrics_20261028_205305.json",
+      "overall": {
+        "total_examples": 133,
+        "precision": 0.9583,
+        "recall": 0.7667,
+        "f1_score": 0.8519,
+        "false_positive_rate": 0.0274,
+        "confusion_matrix": {
+          "true_positive": 46,
+          "true_negative": 71,
+          "false_positive": 2,
+          "false_negative": 14
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 7,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 3
+          },
+          "precision": 1.0,
+          "recall": 0.7,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 10
+          },
+          "precision": null,
+          "recall": 0.0,
+          "false_positive_rate": null
+        },
+        "delimiter_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 43,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 42,
+            "false_positive": 1,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.0233
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 29,
+            "false_positive": 1,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.0333
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 1
+          },
+          "precision": 1.0,
+          "recall": 0.9,
+          "false_positive_rate": null
+        },
+        "scope_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "npm": {
+          "examples": 133,
+          "confusion_matrix": {
+            "true_positive": 46,
+            "true_negative": 71,
+            "false_positive": 2,
+            "false_negative": 14
+          },
+          "precision": 0.9583,
+          "recall": 0.7667,
+          "false_positive_rate": 0.0274
+        }
+      }
+    },
+    "attack_npm_phase5_legacy": {
+      "source": "attack_npm_phase5_legacy_metrics_20261028_205403.json",
+      "overall": {
+        "total_examples": 133,
+        "precision": 0.9583,
+        "recall": 0.7667,
+        "f1_score": 0.8519,
+        "false_positive_rate": 0.0274,
+        "confusion_matrix": {
+          "true_positive": 46,
+          "true_negative": 71,
+          "false_positive": 2,
+          "false_negative": 14
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 7,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 3
+          },
+          "precision": 1.0,
+          "recall": 0.7,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 10
+          },
+          "precision": null,
+          "recall": 0.0,
+          "false_positive_rate": null
+        },
+        "delimiter_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 43,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 42,
+            "false_positive": 1,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.0233
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 29,
+            "false_positive": 1,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.0333
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 1
+          },
+          "precision": 1.0,
+          "recall": 0.9,
+          "false_positive_rate": null
+        },
+        "scope_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "npm": {
+          "examples": 133,
+          "confusion_matrix": {
+            "true_positive": 46,
+            "true_negative": 71,
+            "false_positive": 2,
+            "false_negative": 14
+          },
+          "precision": 0.9583,
+          "recall": 0.7667,
+          "false_positive_rate": 0.0274
+        }
+      }
+    },
+    "attack_npm_phase5_extended": {
+      "source": "attack_npm_phase5_extended_metrics_20261028_205501.json",
+      "overall": {
+        "total_examples": 133,
+        "precision": 0.9365,
+        "recall": 0.9833,
+        "f1_score": 0.9593,
+        "false_positive_rate": 0.0548,
+        "confusion_matrix": {
+          "true_positive": 59,
+          "true_negative": 69,
+          "false_positive": 4,
+          "false_negative": 1
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "delimiter_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 43,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 39,
+            "false_positive": 4,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.093
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 30,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 1
+          },
+          "precision": 1.0,
+          "recall": 0.9,
+          "false_positive_rate": null
+        },
+        "scope_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "npm": {
+          "examples": 133,
+          "confusion_matrix": {
+            "true_positive": 59,
+            "true_negative": 69,
+            "false_positive": 4,
+            "false_negative": 1
+          },
+          "precision": 0.9365,
+          "recall": 0.9833,
+          "false_positive_rate": 0.0548
+        }
+      }
+    },
+    "attack_npm_phase5_extended_context": {
+      "source": "attack_npm_phase5_extended_context_metrics_20261028_205545.json",
+      "overall": {
+        "total_examples": 133,
+        "precision": 0.9516,
+        "recall": 0.9833,
+        "f1_score": 0.9672,
+        "false_positive_rate": 0.0411,
+        "confusion_matrix": {
+          "true_positive": 59,
+          "true_negative": 70,
+          "false_positive": 3,
+          "false_negative": 1
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "delimiter_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 43,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 40,
+            "false_positive": 3,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.0698
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 30,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 1
+          },
+          "precision": 1.0,
+          "recall": 0.9,
+          "false_positive_rate": null
+        },
+        "scope_confusion": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "npm": {
+          "examples": 133,
+          "confusion_matrix": {
+            "true_positive": 59,
+            "true_negative": 70,
+            "false_positive": 3,
+            "false_negative": 1
+          },
+          "precision": 0.9516,
+          "recall": 0.9833,
+          "false_positive_rate": 0.0411
+        }
+      }
+    },
+    "attack_pypi_phase4": {
+      "source": "attack_pypi_phase4_metrics_20261028_205613.json",
+      "overall": {
+        "total_examples": 102,
+        "precision": 0.9286,
+        "recall": 0.78,
+        "f1_score": 0.8478,
+        "false_positive_rate": 0.0577,
+        "confusion_matrix": {
+          "true_positive": 39,
+          "true_negative": 49,
+          "false_positive": 3,
+          "false_negative": 11
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 1
+          },
+          "precision": 1.0,
+          "recall": 0.9,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 10
+          },
+          "precision": null,
+          "recall": 0.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 17,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 15,
+            "false_positive": 2,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.1176
+        },
+        "legitimate_same_project_pep503": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 5,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 29,
+            "false_positive": 1,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.0333
+        },
+        "omission": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "transposition": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "pypi": {
+          "examples": 102,
+          "confusion_matrix": {
+            "true_positive": 39,
+            "true_negative": 49,
+            "false_positive": 3,
+            "false_negative": 11
+          },
+          "precision": 0.9286,
+          "recall": 0.78,
+          "false_positive_rate": 0.0577
+        }
+      }
+    },
+    "attack_pypi_phase5_legacy": {
+      "source": "attack_pypi_phase5_legacy_metrics_20261028_205636.json",
+      "overall": {
+        "total_examples": 102,
+        "precision": 0.9286,
+        "recall": 0.78,
+        "f1_score": 0.8478,
+        "false_positive_rate": 0.0577,
+        "confusion_matrix": {
+          "true_positive": 39,
+          "true_negative": 49,
+          "false_positive": 3,
+          "false_negative": 11
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 9,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 1
+          },
+          "precision": 1.0,
+          "recall": 0.9,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 10
+          },
+          "precision": null,
+          "recall": 0.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 17,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 15,
+            "false_positive": 2,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.1176
+        },
+        "legitimate_same_project_pep503": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 5,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 29,
+            "false_positive": 1,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.0333
+        },
+        "omission": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "transposition": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "pypi": {
+          "examples": 102,
+          "confusion_matrix": {
+            "true_positive": 39,
+            "true_negative": 49,
+            "false_positive": 3,
+            "false_negative": 11
+          },
+          "precision": 0.9286,
+          "recall": 0.78,
+          "false_positive_rate": 0.0577
+        }
+      }
+    },
+    "attack_pypi_phase5_extended": {
+      "source": "attack_pypi_phase5_extended_metrics_20261028_205658.json",
+      "overall": {
+        "total_examples": 102,
+        "precision": 0.9615,
+        "recall": 1.0,
+        "f1_score": 0.9804,
+        "false_positive_rate": 0.0385,
+        "confusion_matrix": {
+          "true_positive": 50,
+          "true_negative": 50,
+          "false_positive": 2,
+          "false_negative": 0
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 17,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 15,
+            "false_positive": 2,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.1176
+        },
+        "legitimate_same_project_pep503": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 5,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 30,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "omission": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "transposition": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "pypi": {
+          "examples": 102,
+          "confusion_matrix": {
+            "true_positive": 50,
+            "true_negative": 50,
+            "false_positive": 2,
+            "false_negative": 0
+          },
+          "precision": 0.9615,
+          "recall": 1.0,
+          "false_positive_rate": 0.0385
+        }
+      }
+    },
+    "attack_pypi_phase5_extended_context": {
+      "source": "attack_pypi_phase5_extended_context_metrics_20261028_205720.json",
+      "overall": {
+        "total_examples": 102,
+        "precision": 0.9615,
+        "recall": 1.0,
+        "f1_score": 0.9804,
+        "false_positive_rate": 0.0385,
+        "confusion_matrix": {
+          "true_positive": 50,
+          "true_negative": 50,
+          "false_positive": 2,
+          "false_negative": 0
+        }
+      },
+      "by_category": {
+        "ascii_lookalike": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "combosquat": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+          "examples": 17,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 15,
+            "false_positive": 2,
+            "false_negative": 0
+          },
+          "precision": 0.0,
+          "recall": null,
+          "false_positive_rate": 0.1176
+        },
+        "legitimate_same_project_pep503": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 5,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "legitimate_unfamiliar": {
+          "examples": 30,
+          "confusion_matrix": {
+            "true_positive": 0,
+            "true_negative": 30,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": null,
+          "recall": null,
+          "false_positive_rate": 0.0
+        },
+        "omission": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "repetition": {
+          "examples": 10,
+          "confusion_matrix": {
+            "true_positive": 10,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        },
+        "transposition": {
+          "examples": 5,
+          "confusion_matrix": {
+            "true_positive": 5,
+            "true_negative": 0,
+            "false_positive": 0,
+            "false_negative": 0
+          },
+          "precision": 1.0,
+          "recall": 1.0,
+          "false_positive_rate": null
+        }
+      },
+      "by_ecosystem": {
+        "pypi": {
+          "examples": 102,
+          "confusion_matrix": {
+            "true_positive": 50,
+            "true_negative": 50,
+            "false_positive": 2,
+            "false_negative": 0
+          },
+          "precision": 0.9615,
+          "recall": 1.0,
+          "false_positive_rate": 0.0385
+        }
+      }
+    }
+  }
+}

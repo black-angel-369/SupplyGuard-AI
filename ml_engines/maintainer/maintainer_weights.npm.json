@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "ecosystem": "npm",
+  "description": "Weights of the npm maintainer signals. risk = 1 - prod(1 - weight x strength) over observed scored signals, plus bounded combination boosts. The rationale of every value is documented in docs/upgrade/MAINTAINER_ENGINE.md section 5; edit both together.",
+  "weights": {
+    "S1": 0.40,
+    "S2": 0.25,
+    "S3": 0.35,
+    "S4": 0.30,
+    "S5": 0.25,
+    "S6": 0.15,
+    "S7": 0.30,
+    "S8": 0.35,
+    "S9": 0.35,
+    "S10": 0.20,
+    "S11": 0.05,
+    "S13": 0.25
+  },
+  "groups": {
+    "identity": ["S1", "S2", "S3"]
+  },
+  "combinations": [
+    {"id": "new_publisher_after_dormancy", "signals": ["S1", "S4"], "boost": 0.2,
+     "label": "A publisher who never released this package before releases it after a long dormancy (event-stream 3.3.5 pattern)."},
+    {"id": "new_publisher_adds_dependency", "signals": ["S1", "S13"], "boost": 0.35,
+     "label": "A new publisher adds a runtime dependency (event-stream / flatmap-stream pattern)."},
+    {"id": "new_publisher_adds_install_script", "signals": ["S1", "S8"], "boost": 0.4,
+     "label": "A new publisher adds an install-time lifecycle script."},
+    {"id": "provenance_lost_new_publisher", "signals": ["S9", "S1"], "boost": 0.35,
+     "label": "Provenance stops at the same time as the publisher changes (release no longer from the usual CI)."}
+  ],
+  "max_combination_boost": 0.6,
+  "levels": {"medium": 20, "high": 45, "critical": 75},
+  "single_signal_level_cap": "medium",
+  "confidence": {
+    "uncertain_credit": 0.5,
+    "data_quality_penalty": 0.1,
+    "minimum_data_quality_factor": 0.5
+  },
+  "thresholds": {
+    "dormancy_days": 365,
+    "burst_count": 4,
+    "burst_window_hours": 24,
+    "burst_robust_z": 3.5,
+    "burst_min_history_intervals": 4,
+    "young_days": 30,
+    "low_downloads": 1000,
+    "provenance_lookback": 3,
+    "weak_signal_cap": 0.3
+  }
+}

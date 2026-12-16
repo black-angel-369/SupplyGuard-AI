@@ -1,0 +1,28 @@
+# Phase 10: keep test fixtures and demo data byte-exact on Windows clones
+# (core.autocrlf would otherwise rewrite line endings, changing sizes and
+# SHA-256 digests that tests and manifests record).
+* text=auto
+
+*.bat text eol=crlf
+
+# Lockfiles and fixtures: exact bytes.
+package-lock.json -text
+uv.lock -text
+poetry.lock -text
+Pipfile.lock -text
+**/fixtures/** -text
+evaluation/performance/inputs/** -text
+evaluation/historical/cases/** -text
+evaluation/historical/controls/** -text
+evaluation/historical/PREREGISTRATION.json -text
+evaluation/historical/artifacts.lock.json -text
+
+# Binary data.
+demo/offline_cache/** binary
+*.npy binary
+*.db binary
+*.tgz binary
+*.whl binary
+*.gz binary
+*.pdf binary
+*.png binary

@@ -1,0 +1,154 @@
+{
+    "total_examples": 102,
+    "confusion_matrix": {
+        "true_positive": 39,
+        "true_negative": 49,
+        "false_positive": 3,
+        "false_negative": 11
+    },
+    "accuracy": 0.8627,
+    "precision": 0.9286,
+    "recall": 0.78,
+    "f1_score": 0.8478,
+    "false_positive_rate": 0.0577,
+    "specificity": 0.9423,
+    "correct_target_found": 39,
+    "target_recall_at_5": 0.78,
+    "evaluation_metadata": {
+        "timestamp_utc": "2026-10-28T20:56:22.878446+00:00",
+        "dataset": "typosquat_attack_types_pypi.csv",
+        "detector_options": [],
+        "dataset_type": "Small controlled dataset: legitimate reference names and synthetic typos.",
+        "model_name": "all-MiniLM-L6-v2",
+        "reference_packages": 5000,
+        "reference_packages_by_ecosystem": {
+            "pypi": 5000
+        },
+        "top_k": 5,
+        "note": "These metrics describe performance on this controlled dataset only. They are not an estimate of real-world malicious-package detection accuracy."
+    },
+    "by_category": {
+        "ascii_lookalike": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 9,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 1
+            },
+            "precision": 1.0,
+            "recall": 0.9,
+            "false_positive_rate": null
+        },
+        "combosquat": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 0,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 10
+            },
+            "precision": null,
+            "recall": 0.0,
+            "false_positive_rate": null
+        },
+        "keyboard_adjacent": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 10,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+        },
+        "legitimate_lookalike": {
+            "examples": 17,
+            "confusion_matrix": {
+                "true_positive": 0,
+                "true_negative": 15,
+                "false_positive": 2,
+                "false_negative": 0
+            },
+            "precision": 0.0,
+            "recall": null,
+            "false_positive_rate": 0.1176
+        },
+        "legitimate_same_project_pep503": {
+            "examples": 5,
+            "confusion_matrix": {
+                "true_positive": 0,
+                "true_negative": 5,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": null,
+            "recall": null,
+            "false_positive_rate": 0.0
+        },
+        "legitimate_unfamiliar": {
+            "examples": 30,
+            "confusion_matrix": {
+                "true_positive": 0,
+                "true_negative": 29,
+                "false_positive": 1,
+                "false_negative": 0
+            },
+            "precision": 0.0,
+            "recall": null,
+            "false_positive_rate": 0.0333
+        },
+        "omission": {
+            "examples": 5,
+            "confusion_matrix": {
+                "true_positive": 5,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+        },
+        "repetition": {
+            "examples": 10,
+            "confusion_matrix": {
+                "true_positive": 10,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+        },
+        "transposition": {
+            "examples": 5,
+            "confusion_matrix": {
+                "true_positive": 5,
+                "true_negative": 0,
+                "false_positive": 0,
+                "false_negative": 0
+            },
+            "precision": 1.0,
+            "recall": 1.0,
+            "false_positive_rate": null
+        }
+    },
+    "by_ecosystem": {
+        "pypi": {
+            "examples": 102,
+            "confusion_matrix": {
+                "true_positive": 39,
+                "true_negative": 49,
+                "false_positive": 3,
+                "false_negative": 11
+            },
+            "precision": 0.9286,
+            "recall": 0.78,
+            "false_positive_rate": 0.0577
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+  "format": "compact",
+  "ecosystem": "npm",
+  "note": "A new publisher adds a postinstall script in a patch release and moves the repository.",
+  "name": "color-names-x",
+  "created": "2019-01-01T00:00:00.000Z",
+  "modified": "2019-12-01T00:00:00.000Z",
+  "maintainers": ["gina", "hank"],
+  "series": [
+    {"count": 10, "start": "2019-01-01T00:00:00.000Z", "interval_days": 30, "version": "1.4.{i}",
+     "publisher": "gina", "maintainers": ["gina"],
+     "repository": {"type": "git", "url": "git+https://github.com/gina/color-names-x.git"}}
+  ],
+  "versions": [
+    {"version": "1.4.10", "time": "2019-12-01T00:00:00.000Z", "publisher": "hank", "maintainers": ["gina", "hank"],
+     "scripts": {"postinstall": "node scripts/setup.js", "test": "mocha"},
+     "repository": {"type": "git", "url": "git+https://github.com/hank-tools/color-names-x.git"}}
+  ]
+}

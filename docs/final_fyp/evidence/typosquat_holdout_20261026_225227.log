@@ -1,0 +1,94 @@
+=================================================================
+SUPPLYGUARD — FROZEN HOLDOUT EVALUATION
+=================================================================
+
+[PASS] Dataset SHA-256 verified.
+[+] Total examples: 60
+[+] Legitimate examples: 30
+[+] Synthetic typo examples: 30
+
+[+] Loading detector...
+
+[+] Running holdout detection...
+[PASS] workeprool             expected=1 predicted=1
+[PASS] commander              expected=0 predicted=0
+[PASS] sucrase                expected=0 predicted=0
+[PASS] cypress                expected=0 predicted=0
+[PASS] contezthook            expected=1 predicted=1
+[PASS] commnader              expected=1 predicted=1
+[PASS] connect                expected=0 predicted=0
+[PASS] direction              expected=0 predicted=0
+[PASS] recoir                 expected=1 predicted=1
+[PASS] workerpool             expected=0 predicted=0
+[PASS] jsonppath              expected=1 predicted=1
+[PASS] crosws                 expected=1 predicted=1
+[PASS] yalilst                expected=1 predicted=1
+[PASS] escoddegen             expected=1 predicted=1
+[PASS] conzect                expected=1 predicted=1
+[PASS] supergent              expected=1 predicted=1
+[PASS] xmlchhars              expected=1 predicted=1
+[PASS] superagent             expected=0 predicted=0
+[PASS] msgpzckr               expected=1 predicted=1
+[PASS] filelist               expected=0 predicted=0
+[PASS] msgpackr               expected=0 predicted=0
+[PASS] multimmatch            expected=1 predicted=1
+[PASS] cssstyle               expected=0 predicted=0
+[PASS] protocols              expected=0 predicted=0
+[PASS] proecss                expected=1 predicted=1
+[PASS] cycilst                expected=1 predicted=1
+[PASS] escodegen              expected=0 predicted=0
+[PASS] fsteram                expected=1 predicted=1
+[PASS] proise                 expected=1 predicted=1
+[PASS] iteare                 expected=1 predicted=1
+[PASS] jsonpointer            expected=0 predicted=0
+[PASS] iterare                expected=0 predicted=0
+[PASS] cyperss                expected=1 predicted=1
+[PASS] csssttyle              expected=1 predicted=1
+[PASS] yallist                expected=0 predicted=0
+[PASS] compression            expected=0 predicted=0
+[PASS] pvtsuutils             expected=1 predicted=1
+[PASS] debuzlog               expected=1 predicted=1
+[PASS] fstream                expected=0 predicted=0
+[PASS] patval                 expected=1 predicted=1
+[PASS] jsonpath               expected=0 predicted=0
+[PASS] debuglog               expected=0 predicted=0
+[PASS] promise                expected=0 predicted=0
+[PASS] suczase                expected=1 predicted=1
+[PASS] scheuler               expected=1 predicted=1
+[PASS] pvtsutils              expected=0 predicted=0
+[PASS] direcction             expected=1 predicted=1
+[PASS] scheduler              expected=0 predicted=0
+[PASS] process                expected=0 predicted=0
+[PASS] cyclist                expected=0 predicted=0
+[PASS] comprssion             expected=1 predicted=1
+[PASS] jsonpzinter            expected=1 predicted=1
+[PASS] xmlchars               expected=0 predicted=0
+[PASS] filezist               expected=1 predicted=1
+[PASS] crossws                expected=0 predicted=0
+[PASS] contenthook            expected=0 predicted=0
+[PASS] rechoir                expected=0 predicted=0
+[PASS] pathval                expected=0 predicted=0
+[PASS] protoocols             expected=1 predicted=1
+[PASS] multimatch             expected=0 predicted=0
+
+=================================================================
+HOLDOUT EVALUATION RESULTS
+=================================================================
+Total examples      : 60
+True Positives      : 30
+True Negatives      : 30
+False Positives     : 0
+False Negatives     : 0
+Accuracy            : 100.00%
+Precision           : 100.00%
+Recall              : 100.00%
+F1 Score            : 100.00%
+False Positive Rate : 0.00%
+Specificity         : 100.00%
+Target Recall@5     : 100.00%
+
+[PASS] Results saved separately.
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\typosquat_holdout_predictions_20261026_225227.csv
+C:\Users\MH\Desktop\final work strt - Copy\final work strt\SupplyGuard\docs\final_fyp\evidence\typosquat_holdout_metrics_20261026_225227.json
+
+[+] Holdout evaluation completed.

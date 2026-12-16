@@ -1,0 +1,261 @@
+{
+    "evaluation_name": "SupplyGuard Blast Radius Ground Truth",
+    "timestamp_utc": "2026-10-26T22:52:42.760197+00:00",
+    "dataset": "blast_radius_ground_truth.json",
+    "dataset_sha256": "ddf2603504c63b2abec23dc5f25da9a8585ce71d6ff2b23a89b926e5096f382d",
+    "graph": {
+        "total_nodes": 6,
+        "total_dependencies": 5
+    },
+    "evaluation_cases": 12,
+    "passed": 12,
+    "failed": 0,
+    "status": "PASS",
+    "results": [
+        {
+            "package": "Application",
+            "method": "bfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "dependency_reach_count": 4,
+                "dependency_reach_percentage": 66.67,
+                "dependency_reach_band": "Critical",
+                "impacted_dependents": [],
+                "reverse_impact_count": 0,
+                "reverse_impact_percentage": 0.0,
+                "reverse_impact_band": "Low"
+            },
+            "errors": []
+        },
+        {
+            "package": "A",
+            "method": "bfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "C",
+                    "D"
+                ],
+                "dependency_reach_count": 2,
+                "dependency_reach_percentage": 33.33,
+                "dependency_reach_band": "High",
+                "impacted_dependents": [
+                    "Application"
+                ],
+                "reverse_impact_count": 1,
+                "reverse_impact_percentage": 16.67,
+                "reverse_impact_band": "Medium"
+            },
+            "errors": []
+        },
+        {
+            "package": "B",
+            "method": "bfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "C",
+                    "D"
+                ],
+                "dependency_reach_count": 2,
+                "dependency_reach_percentage": 33.33,
+                "dependency_reach_band": "High",
+                "impacted_dependents": [
+                    "Application"
+                ],
+                "reverse_impact_count": 1,
+                "reverse_impact_percentage": 16.67,
+                "reverse_impact_band": "Medium"
+            },
+            "errors": []
+        },
+        {
+            "package": "C",
+            "method": "bfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "D"
+                ],
+                "dependency_reach_count": 1,
+                "dependency_reach_percentage": 16.67,
+                "dependency_reach_band": "Medium",
+                "impacted_dependents": [
+                    "A",
+                    "Application",
+                    "B"
+                ],
+                "reverse_impact_count": 3,
+                "reverse_impact_percentage": 50.0,
+                "reverse_impact_band": "High"
+            },
+            "errors": []
+        },
+        {
+            "package": "D",
+            "method": "bfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [],
+                "dependency_reach_count": 0,
+                "dependency_reach_percentage": 0.0,
+                "dependency_reach_band": "Low",
+                "impacted_dependents": [
+                    "A",
+                    "Application",
+                    "B",
+                    "C"
+                ],
+                "reverse_impact_count": 4,
+                "reverse_impact_percentage": 66.67,
+                "reverse_impact_band": "Critical"
+            },
+            "errors": []
+        },
+        {
+            "package": "E",
+            "method": "bfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [],
+                "dependency_reach_count": 0,
+                "dependency_reach_percentage": 0.0,
+                "dependency_reach_band": "Low",
+                "impacted_dependents": [],
+                "reverse_impact_count": 0,
+                "reverse_impact_percentage": 0.0,
+                "reverse_impact_band": "Low"
+            },
+            "errors": []
+        },
+        {
+            "package": "Application",
+            "method": "dfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "A",
+                    "B",
+                    "C",
+                    "D"
+                ],
+                "dependency_reach_count": 4,
+                "dependency_reach_percentage": 66.67,
+                "dependency_reach_band": "Critical",
+                "impacted_dependents": [],
+                "reverse_impact_count": 0,
+                "reverse_impact_percentage": 0.0,
+                "reverse_impact_band": "Low"
+            },
+            "errors": []
+        },
+        {
+            "package": "A",
+            "method": "dfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "C",
+                    "D"
+                ],
+                "dependency_reach_count": 2,
+                "dependency_reach_percentage": 33.33,
+                "dependency_reach_band": "High",
+                "impacted_dependents": [
+                    "Application"
+                ],
+                "reverse_impact_count": 1,
+                "reverse_impact_percentage": 16.67,
+                "reverse_impact_band": "Medium"
+            },
+            "errors": []
+        },
+        {
+            "package": "B",
+            "method": "dfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "C",
+                    "D"
+                ],
+                "dependency_reach_count": 2,
+                "dependency_reach_percentage": 33.33,
+                "dependency_reach_band": "High",
+                "impacted_dependents": [
+                    "Application"
+                ],
+                "reverse_impact_count": 1,
+                "reverse_impact_percentage": 16.67,
+                "reverse_impact_band": "Medium"
+            },
+            "errors": []
+        },
+        {
+            "package": "C",
+            "method": "dfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [
+                    "D"
+                ],
+                "dependency_reach_count": 1,
+                "dependency_reach_percentage": 16.67,
+                "dependency_reach_band": "Medium",
+                "impacted_dependents": [
+                    "A",
+                    "Application",
+                    "B"
+                ],
+                "reverse_impact_count": 3,
+                "reverse_impact_percentage": 50.0,
+                "reverse_impact_band": "High"
+            },
+            "errors": []
+        },
+        {
+            "package": "D",
+            "method": "dfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [],
+                "dependency_reach_count": 0,
+                "dependency_reach_percentage": 0.0,
+                "dependency_reach_band": "Low",
+                "impacted_dependents": [
+                    "A",
+                    "Application",
+                    "B",
+                    "C"
+                ],
+                "reverse_impact_count": 4,
+                "reverse_impact_percentage": 66.67,
+                "reverse_impact_band": "Critical"
+            },
+            "errors": []
+        },
+        {
+            "package": "E",
+            "method": "dfs",
+            "status": "PASS",
+            "actual": {
+                "reachable_dependencies": [],
+                "dependency_reach_count": 0,
+                "dependency_reach_percentage": 0.0,
+                "dependency_reach_band": "Low",
+                "impacted_dependents": [],
+                "reverse_impact_count": 0,
+                "reverse_impact_percentage": 0.0,
+                "reverse_impact_band": "Low"
+            },
+            "errors": []
+        }
+    ],
+    "limitations": "This evaluation verifies structural graph calculations on a small synthetic graph. It does not establish the presence of vulnerabilities or malicious packages."
+}

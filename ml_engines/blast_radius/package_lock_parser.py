@@ -1,0 +1,808 @@
+import json
+import re
+from pathlib import Path
+
+
+# Phase 10 upload hardening: a lockfile never needs deeper nesting or
+# longer strings than this; checked before json.loads so a hostile
+# upload cannot exhaust the parser.
+MAX_JSON_DEPTH = 64
+
+MAX_JSON_STRING_BYTES = 1024 * 1024
+
+# A JSON string token (escapes included) or a bracket.
+JSON_TOKENS = re.compile(r'"[^"\\]*(?:\\.[^"\\]*)*"|[\[\]{}]')
+
+
+def check_json_structure(text, max_depth=MAX_JSON_DEPTH, max_string_bytes=MAX_JSON_STRING_BYTES):
+    """
+    Raise ValueError if the JSON text nests deeper than max_depth or
+    holds a string longer than max_string_bytes. One regex pass over
+    strings and brackets; messages never contain file content.
+    """
+
+    depth = 0
+
+    for match in JSON_TOKENS.finditer(text):
+
+        token = match.group()
+
+        if token[0] == '"':
+            if len(token) - 2 > max_string_bytes:
+                raise ValueError(
+                    "Invalid package-lock.json: a string value is longer than "
+                    f"{max_string_bytes // (1024 * 1024)} MB."
+                )
+        elif token in "[{":
+            depth += 1
+
+            if depth > max_depth:
+                raise ValueError(
+                    f"Invalid package-lock.json: nesting is deeper than {max_depth} levels."
+                )
+        else:
+            depth -= 1
+
+
+def get_package_name_from_path(package_path):
+    """
+    Extract the actual npm package name from a package-lock.json
+    package path.
+
+    Examples:
+        node_modules/express
+            -> express
+
+        node_modules/form-data/node_modules/mime-types
+            -> mime-types
+
+        node_modules/@scope/package
+            -> @scope/package
+    """
+
+    parts = package_path.split("node_modules/")
+
+    package_name = parts[-1].strip("/")
+
+    return package_name
+
+
+def get_dependency_map(package_info, key):
+    """
+    Return package_info[key] if it is a JSON object, else {}.
+    """
+
+    dependency_map = package_info.get(
+        key,
+        {}
+    )
+
+    if not isinstance(
+        dependency_map,
+        dict
+    ):
+
+        return {}
+
+    return dependency_map
+
+
+def get_string_field(info, key, default):
+    """
+    Return info[key] if it is a non-empty string, else default.
+    """
+
+    value = info.get(key)
+
+    if isinstance(value, str) and value:
+        return value
+
+    return default
+
+
+def get_flag(info, key):
+    """
+    npm writes flags such as "dev" as true or omits them;
+    anything other than JSON true counts as false.
+    """
+
+    return info.get(key) is True
+
+
+def get_license(info):
+    """
+    The "license" string npm copies from package.json, or None.
+    Legacy object/array forms are not normalized.
+    """
+
+    value = info.get("license")
+
+    if isinstance(value, str) and value:
+        return value
+
+    return None
+
+
+def has_bin(info):
+    """
+    True if the entry declares executables ("bin" as a non-empty
+    path string or name -> path map). Only presence is recorded.
+    """
+
+    value = info.get("bin")
+
+    return isinstance(value, (str, dict)) and bool(value)
+
+
+def get_engines(info):
+    """
+    "engines" as a {name: range} dict of strings, else {}.
+    """
+
+    value = info.get("engines")
+
+    if not isinstance(value, dict):
+        return {}
+
+    return {
+        key: range_value
+        for key, range_value in value.items()
+        if isinstance(key, str) and isinstance(range_value, str)
+    }
+
+
+def parse_package_lock(file_path, max_packages=None):
+    """
+    Parse an npm package-lock.json file from disk.
+
+    See parse_package_lock_data for the returned structure.
+    """
+
+    path = Path(file_path)
+
+    # =========================================================
+    # 1. VALIDATE FILE
+    # =========================================================
+
+    if not path.exists():
+
+        raise FileNotFoundError(
+            f"package-lock.json not found: {file_path}"
+        )
+
+    if path.name != "package-lock.json":
+
+        raise ValueError(
+            "Input file must be named package-lock.json."
+        )
+
+    return parse_package_lock_bytes(
+        path.read_bytes(),
+        max_packages=max_packages,
+    )
+
+
+def parse_package_lock_bytes(content, max_packages=None):
+    """
+    Parse raw package-lock.json bytes (e.g. an in-memory upload).
+
+    See parse_package_lock_data for the returned structure.
+    """
+
+    # =========================================================
+    # 2. LOAD JSON
+    # =========================================================
+
+    try:
+
+        text = content.decode("utf-8")
+        check_json_structure(text)
+        data = json.loads(text)
+
+    # UnicodeDecodeError is a ValueError subclass; replace its raw
+    # codec message with a user-facing one.
+    except UnicodeDecodeError as exc:
+
+        raise ValueError(
+            "package-lock.json is not valid UTF-8 text. "
+            "Please upload the package-lock.json generated by npm."
+        ) from exc
+
+    except json.JSONDecodeError as exc:
+
+        raise ValueError(
+            f"Invalid package-lock.json: {exc}"
+        ) from exc
+
+    return parse_package_lock_data(
+        data,
+        max_packages=max_packages,
+    )
+
+
+def parse_package_lock_data(data, max_packages=None):
+    """
+    Parse already-loaded package-lock.json content.
+
+    max_packages:
+        If set, reject lockfiles with more installed package
+        entries (excluding the root "") than this limit.
+
+    Currently supports:
+        lockfileVersion 3
+
+    Returns structured information containing:
+
+        project_name
+        lockfile_version
+        packages
+        dependencies
+        package_metadata
+
+    Package metadata includes:
+
+        name
+        version
+        resolved
+        integrity
+        dev
+        optional
+        dev_optional
+        direct
+        dependency_type
+        package_path
+        has_install_script  (lockfile "hasInstallScript": true)
+        license             (string or None)
+        has_bin             ("bin" present; contents not kept)
+        engines             ({name: range} strings)
+
+    The has_install_script / license / has_bin / engines keys are
+    for the security engines only; the v1 scan response does not
+    include them.
+    """
+
+    # =========================================================
+    # 3. VALIDATE JSON STRUCTURE
+    # =========================================================
+
+    if not isinstance(data, dict):
+
+        raise ValueError(
+            "package-lock.json must contain a JSON object."
+        )
+
+    # =========================================================
+    # 4. CHECK LOCKFILE VERSION
+    # =========================================================
+
+    lockfile_version = data.get(
+        "lockfileVersion"
+    )
+
+    if lockfile_version != 3:
+
+        raise ValueError(
+            f"Unsupported lockfileVersion: {lockfile_version}. "
+            "This parser currently supports version 3 only."
+        )
+
+    # =========================================================
+    # 5. GET PACKAGES SECTION
+    # =========================================================
+
+    if "packages" not in data:
+
+        raise ValueError(
+            "package-lock.json is missing the 'packages' section."
+        )
+
+    packages = data["packages"]
+
+    if not isinstance(packages, dict):
+
+        raise ValueError(
+            "'packages' must be a JSON object."
+        )
+
+    installed_package_count = sum(
+        1
+        for package_path in packages
+        if package_path != ""
+    )
+
+    if (
+        max_packages is not None
+        and installed_package_count > max_packages
+    ):
+
+        raise ValueError(
+            f"package-lock.json lists {installed_package_count} "
+            f"packages, which exceeds the limit of {max_packages}."
+        )
+
+    # =========================================================
+    # 6. GET PROJECT INFORMATION
+    # =========================================================
+
+    project_info = packages.get(
+        "",
+        {}
+    )
+
+    if not isinstance(project_info, dict):
+
+        project_info = {}
+
+    project_name = get_string_field(
+        project_info,
+        "name",
+        get_string_field(
+            data,
+            "name",
+            "unknown-project"
+        )
+    )
+
+    # =========================================================
+    # 7. IDENTIFY DIRECT DEPENDENCIES
+    # =========================================================
+    #
+    # package-lock.json root package may contain:
+    #
+    #   dependencies
+    #   devDependencies
+    #   optionalDependencies
+    #
+    # These packages are considered direct dependencies.
+    #
+    # We also keep track of their dependency type.
+    # =========================================================
+
+    root_dependencies = project_info.get(
+        "dependencies",
+        {}
+    )
+
+    root_dev_dependencies = project_info.get(
+        "devDependencies",
+        {}
+    )
+
+    root_optional_dependencies = project_info.get(
+        "optionalDependencies",
+        {}
+    )
+
+    if not isinstance(
+        root_dependencies,
+        dict
+    ):
+
+        root_dependencies = {}
+
+    if not isinstance(
+        root_dev_dependencies,
+        dict
+    ):
+
+        root_dev_dependencies = {}
+
+    if not isinstance(
+        root_optional_dependencies,
+        dict
+    ):
+
+        root_optional_dependencies = {}
+
+    direct_dependency_names = set()
+
+    dependency_types = {}
+
+    # ---------------------------------------------------------
+    # Production dependencies
+    # ---------------------------------------------------------
+
+    for dependency_name in root_dependencies:
+
+        direct_dependency_names.add(
+            dependency_name
+        )
+
+        dependency_types[
+            dependency_name
+        ] = "production"
+
+    # ---------------------------------------------------------
+    # Development dependencies
+    # ---------------------------------------------------------
+
+    for dependency_name in root_dev_dependencies:
+
+        direct_dependency_names.add(
+            dependency_name
+        )
+
+        dependency_types[
+            dependency_name
+        ] = "development"
+
+    # ---------------------------------------------------------
+    # Optional dependencies
+    # ---------------------------------------------------------
+
+    for dependency_name in root_optional_dependencies:
+
+        direct_dependency_names.add(
+            dependency_name
+        )
+
+        dependency_types[
+            dependency_name
+        ] = "optional"
+
+    # =========================================================
+    # 8. CREATE DEPENDENCY STRUCTURES
+    # =========================================================
+
+    dependencies = {}
+
+    package_metadata = {}
+
+    # =========================================================
+    # 9. PROCESS EVERY INSTALLED PACKAGE
+    # =========================================================
+
+    for package_path, package_info in packages.items():
+
+        # Root project is not treated as an installed package.
+        if package_path == "":
+
+            continue
+
+        if not isinstance(
+            package_info,
+            dict
+        ):
+
+            continue
+
+        # -----------------------------------------------------
+        # Package name
+        # -----------------------------------------------------
+
+        package_name = get_package_name_from_path(
+            package_path
+        )
+
+        # -----------------------------------------------------
+        # Package dependencies
+        # -----------------------------------------------------
+        #
+        # npm stores these as separate maps on each entry:
+        #
+        #   dependencies           -> prod edges
+        #   optionalDependencies   -> optional edges
+        #   peerDependencies       -> peer edges
+        # -----------------------------------------------------
+
+        package_dependencies = get_dependency_map(
+            package_info,
+            "dependencies"
+        )
+
+        package_optional_dependencies = get_dependency_map(
+            package_info,
+            "optionalDependencies"
+        )
+
+        package_peer_dependencies = get_dependency_map(
+            package_info,
+            "peerDependencies"
+        )
+
+        # -----------------------------------------------------
+        # Determine whether package is direct
+        # -----------------------------------------------------
+
+        is_direct = (
+            package_name
+            in direct_dependency_names
+            and "/node_modules/" not in package_path
+        )
+
+        # -----------------------------------------------------
+        # Determine dependency type
+        # -----------------------------------------------------
+
+        if is_direct:
+
+            dependency_type = dependency_types.get(
+                package_name,
+                "production"
+            )
+
+        else:
+
+            dependency_type = "transitive"
+
+        # -----------------------------------------------------
+        # Dependency graph information
+        # -----------------------------------------------------
+
+        dependencies[package_path] = {
+
+            "package_name": package_name,
+
+            "dependencies": list(
+                package_dependencies.keys()
+            ),
+
+            "optional_dependencies": list(
+                package_optional_dependencies.keys()
+            ),
+
+            "peer_dependencies": list(
+                package_peer_dependencies.keys()
+            ),
+
+        }
+
+        # -----------------------------------------------------
+        # Package metadata
+        # -----------------------------------------------------
+
+        package_metadata[package_path] = {
+
+            "name": package_name,
+
+            "version": get_string_field(
+                package_info,
+                "version",
+                "unknown"
+            ),
+
+            "resolved": package_info.get(
+                "resolved"
+            ),
+
+            "integrity": package_info.get(
+                "integrity"
+            ),
+
+            "dev": get_flag(
+                package_info,
+                "dev"
+            ),
+
+            "optional": get_flag(
+                package_info,
+                "optional"
+            ),
+
+            "dev_optional": get_flag(
+                package_info,
+                "devOptional"
+            ),
+
+            "direct": is_direct,
+
+            "dependency_type": dependency_type,
+
+            "package_path": package_path,
+
+            "has_install_script": get_flag(
+                package_info,
+                "hasInstallScript"
+            ),
+
+            "license": get_license(
+                package_info
+            ),
+
+            "has_bin": has_bin(
+                package_info
+            ),
+
+            "engines": get_engines(
+                package_info
+            ),
+
+        }
+
+    # =========================================================
+    # 10. REQUIRE AT LEAST ONE INSTALLED PACKAGE
+    # =========================================================
+    #
+    # Only the root "" entry (or no usable entries) means there
+    # is no dependency graph to analyze.
+    # =========================================================
+
+    if not dependencies:
+
+        raise ValueError(
+            "package-lock.json does not contain any installed "
+            "packages. Run 'npm install' and upload the "
+            "updated package-lock.json."
+        )
+
+    # =========================================================
+    # 11. RETURN PARSED RESULT
+    # =========================================================
+
+    return {
+
+        "project_name": project_name,
+
+        "lockfile_version": lockfile_version,
+
+        "packages": packages,
+
+        "dependencies": dependencies,
+
+        "package_metadata": package_metadata,
+
+        "direct_dependencies": sorted(
+            direct_dependency_names
+        ),
+
+    }
+
+
+def print_dependency_tree(result):
+    """
+    Print extracted npm dependency relationships
+    and package metadata.
+    """
+
+    print(
+        "=" * 90
+    )
+
+    print(
+        "SupplyGuard - package-lock.json Parser"
+    )
+
+    print(
+        "=" * 90
+    )
+
+    print(
+        f"\n[+] Project Name: "
+        f"{result['project_name']}"
+    )
+
+    print(
+        f"[+] Lockfile Version: "
+        f"{result['lockfile_version']}"
+    )
+
+    print(
+        f"[+] Packages Discovered: "
+        f"{len(result['dependencies'])}"
+    )
+
+    print(
+        f"[+] Direct Dependencies: "
+        f"{len(result['direct_dependencies'])}"
+    )
+
+    # =========================================================
+    # DEPENDENCY RELATIONSHIPS
+    # =========================================================
+
+    print(
+        "\n[+] Dependency Relationships"
+    )
+
+    print(
+        "-" * 90
+    )
+
+    relationship_count = 0
+
+    for package_path, info in result[
+        "dependencies"
+    ].items():
+
+        package_name = info[
+            "package_name"
+        ]
+
+        package_dependencies = info[
+            "dependencies"
+        ]
+
+        if package_dependencies:
+
+            print(
+                f"\n    {package_name}"
+                f" [{package_path}]"
+            )
+
+            for dependency in package_dependencies:
+
+                print(
+                    f"        └── {dependency}"
+                )
+
+                relationship_count += 1
+
+    # =========================================================
+    # SUMMARY
+    # =========================================================
+
+    print(
+        "\n[+] Summary"
+    )
+
+    print(
+        "-" * 90
+    )
+
+    print(
+        f"    Packages discovered: "
+        f"{len(result['dependencies'])}"
+    )
+
+    print(
+        f"    Direct dependencies: "
+        f"{len(result['direct_dependencies'])}"
+    )
+
+    print(
+        f"    Dependency relationships: "
+        f"{relationship_count}"
+    )
+
+    # =========================================================
+    # PACKAGE METADATA
+    # =========================================================
+
+    print(
+        "\n[+] Sample Package Metadata"
+    )
+
+    print(
+        "-" * 90
+    )
+
+    sample_count = 0
+
+    for package_path, metadata in result[
+        "package_metadata"
+    ].items():
+
+        direct_status = (
+            "Direct"
+            if metadata["direct"]
+            else "Transitive"
+        )
+
+        print(
+            f"    {metadata['name']:<25} "
+            f"version={metadata['version']:<15} "
+            f"type={direct_status:<10} "
+            f"dependency={metadata['dependency_type']}"
+        )
+
+        sample_count += 1
+
+        if sample_count >= 15:
+
+            break
+
+    print(
+        "\n"
+        + "=" * 90
+    )
+
+
+if __name__ == "__main__":
+
+    print(
+        "SupplyGuard package-lock.json parser module"
+    )
+
+    print(
+        "Import this module to parse a package-lock.json file."
+    )

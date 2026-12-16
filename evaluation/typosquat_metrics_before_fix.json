@@ -1,0 +1,26 @@
+{
+    "total_examples": 20,
+    "confusion_matrix": {
+        "true_positive": 9,
+        "true_negative": 10,
+        "false_positive": 0,
+        "false_negative": 1
+    },
+    "accuracy": 0.95,
+    "precision": 1.0,
+    "recall": 0.9,
+    "f1_score": 0.9474,
+    "false_positive_rate": 0.0,
+    "specificity": 1.0,
+    "correct_target_found": 8,
+    "target_recall_at_5": 0.8,
+    "evaluation_metadata": {
+        "timestamp_utc": "2026-09-18T19:11:43.917858+00:00",
+        "dataset": "typosquat_dataset.csv",
+        "dataset_type": "Small controlled dataset: legitimate reference names and synthetic typos.",
+        "model_name": "all-MiniLM-L6-v2",
+        "reference_packages": 10000,
+        "top_k": 5,
+        "note": "These metrics describe performance on this controlled dataset only. They are not an estimate of real-world malicious-package detection accuracy."
+    }
+}
